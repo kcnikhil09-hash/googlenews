@@ -1,88 +1,60 @@
 {
   "Cybersecurity": [
     {
-      "title": "Cybersecurity Stock Craze Goes Global. Some Names to Watch. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVpMYU9ESktOd2Znb1pLVEFob1NSMEJ4UHBTQWFPcDNWUHU5anQydUI0TnRUUkJXNDgzTjR6bTdHcVlsbUlwQnZxSGwxVXlHYzVhdHZrQlFHbnZNWExJZDQ1cmxVOWJUZjgyYXVGU0J4eXlGd2dYcFVIYlowdk9BNnowQQ?oc=5",
-      "source": "Barron's",
-      "published": "Thu, 10 Dec 2026 16:58:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVpMYU9ESktOd2Znb1pLVEFob1NSMEJ4UHBTQWFPcDNWUHU5anQydUI0TnRUUkJXNDgzTjR6bTdHcVlsbUlwQnZxSGwxVXlHYzVhdHZrQlFHbnZNWExJZDQ1cmxVOWJUZjgyYXVGU0J4eXlGd2dYcFVIYlowdk9BNnowQQ?oc=5\" target=\"_blank\">Cybersecurity Stock Craze Goes Global. Some Names to Watch.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>"
-    },
-    {
-      "title": "AI hacking fears lead Wall Street rush into cybersecurity stocks. It's a risky trade - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjNWbF80ZmRKWFA3ZkN3WEZzWE1NSWtRTDEwMkJXNlZBei1sM1g5dEFkUk9PRGlDaUNGWVpVRy10TXpUekNvZGc5eldoNWJwOW1nQUIzQ043UXktOUd5M3JSRkYxQzAzTTl6V3E4MDk5YmQ3VW5sbHZMTXhLQ2F0RDZBeUU2UdIBiwFBVV95cUxPYk9ZOTNuOGtfb01aLVRNejR3cW1WcE9vZy1RaGwzUGhPMDFYaHlHNkdhZGJQTWpTYl9kZkNrSUNmOTBYYndFR2o4SllHUUhtVmV2T1dxWEs1YVNOTUdMbk9sbzFlRWwyTThZVnE0RnFRNFFzRXlSdjlhdjZaZVhoSEUwSHdJaVBPUlNZ?oc=5",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWxvdkJzTHJaM3ZUcFVQcGhzVUNGd3hJQVduQnEzUDNpU01xeUhCQ2xBLU5TNkN2UWZaZWdWT0xWZjZHUTA3SEotUWFGX2huUnhVOHg4VDJpWXRxdHJKRXV3aHdpYjk1VEx1aktSNHJXSWlHdG1vNDJCV2I0TElwWGxleVZyNzgt0gGOAUFVX3lxTFBPNkRyZHN4MllUMW9qNXJWb1ZqUl9OVUtwaXdYbU1XanRZX2U0S0lXMk84Q3k2bkRFNnVjNVpHamFDWjJvOUFocGtKNlRqQU5OSHZ6TVVucjcyV3Z6SFFEVmFFZUc0UnoyMElySFVIVGl2dDZDM3ZBTERJdFB1ZXV3OWpmVDlicE1tWUFwTEE?oc=5",
       "source": "CNBC",
-      "published": "Wed, 09 Dec 2026 15:05:14 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxObjNWbF80ZmRKWFA3ZkN3WEZzWE1NSWtRTDEwMkJXNlZBei1sM1g5dEFkUk9PRGlDaUNGWVpVRy10TXpUekNvZGc5eldoNWJwOW1nQUIzQ043UXktOUd5M3JSRkYxQzAzTTl6V3E4MDk5YmQ3VW5sbHZMTXhLQ2F0RDZBeUU2UdIBiwFBVV95cUxPYk9ZOTNuOGtfb01aLVRNejR3cW1WcE9vZy1RaGwzUGhPMDFYaHlHNkdhZGJQTWpTYl9kZkNrSUNmOTBYYndFR2o4SllHUUhtVmV2T1dxWEs1YVNOTUdMbk9sbzFlRWwyTThZVnE0RnFRNFFzRXlSdjlhdjZaZVhoSEUwSHdJaVBPUlNZ?oc=5\" target=\"_blank\">AI hacking fears lead Wall Street rush into cybersecurity stocks. It's a risky trade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
+      "published": "Fri, 11 Dec 2026 10:58:42 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWxvdkJzTHJaM3ZUcFVQcGhzVUNGd3hJQVduQnEzUDNpU01xeUhCQ2xBLU5TNkN2UWZaZWdWT0xWZjZHUTA3SEotUWFGX2huUnhVOHg4VDJpWXRxdHJKRXV3aHdpYjk1VEx1aktSNHJXSWlHdG1vNDJCV2I0TElwWGxleVZyNzgt0gGOAUFVX3lxTFBPNkRyZHN4MllUMW9qNXJWb1ZqUl9OVUtwaXdYbU1XanRZX2U0S0lXMk84Q3k2bkRFNnVjNVpHamFDWjJvOUFocGtKNlRqQU5OSHZ6TVVucjcyV3Z6SFFEVmFFZUc0UnoyMElySFVIVGl2dDZDM3ZBTERJdFB1ZXV3OWpmVDlicE1tWUFwTEE?oc=5\" target=\"_blank\">Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
     },
     {
-      "title": "'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQel9Ob3BYWHdMUWhDeV93ZVBHVmZkOThiY01DYmY4Nk8yTDg0ZGZvOWcweTM3eV9NelRaVUpKbjFNU2ZMYWJfWThQekFuRzhUemRlWWtqSnBuYWhmV2ZyN0lsX2xVSk9wOUlCNEJJTFBRN0x1MWZwT0toVHNQbW9BMkVTSlVTMWlCZzZzVDJvRWNValBxM25DVWRHR3BGMXNzRk9oaWozN0MteGk4Q0FIdC05aHlfMXFzRmkwaFNXRnZBUkJQWWtwSFVXblFDMzRrbmpVQ2JOR0w0UktYN2FKYm9POWU?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 08 Dec 2026 22:58:50 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQel9Ob3BYWHdMUWhDeV93ZVBHVmZkOThiY01DYmY4Nk8yTDg0ZGZvOWcweTM3eV9NelRaVUpKbjFNU2ZMYWJfWThQekFuRzhUemRlWWtqSnBuYWhmV2ZyN0lsX2xVSk9wOUlCNEJJTFBRN0x1MWZwT0toVHNQbW9BMkVTSlVTMWlCZzZzVDJvRWNValBxM25DVWRHR3BGMXNzRk9oaWozN0MteGk4Q0FIdC05aHlfMXFzRmkwaFNXRnZBUkJQWWtwSFVXblFDMzRrbmpVQ2JOR0w0UktYN2FKYm9POWU?oc=5\" target=\"_blank\">'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>"
+      "title": "1.7M Travelers’ Passport Data Exposed in ‘Cybersecurity Incident’ at One of the Busiest Airports in the World - People.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZk9jX0pndGVkbm0yOHBtNVlMY0Z4T28xVkprSE9BZlFfYXpZTFpMbjlVemMtRTJWS2pHcWxidHFZVEUyYjVUVGVISmw1VENKcThWQWI2b08yZEFzQXM5ZzFTY2NQRjBBejgyN3Y1ckpqZjlYak9sMThYUXlEdlJUcHB3M2phR3pMWFZKVFhOaVAxeEFnZ0hOd3dzalZrUllhbUs5ZDUxbTNHRkEzMGQ4NHByejF0U2hzU3BETFd3?oc=5",
+      "source": "People.com",
+      "published": "Thu, 10 Dec 2026 23:37:24 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNZk9jX0pndGVkbm0yOHBtNVlMY0Z4T28xVkprSE9BZlFfYXpZTFpMbjlVemMtRTJWS2pHcWxidHFZVEUyYjVUVGVISmw1VENKcThWQWI2b08yZEFzQXM5ZzFTY2NQRjBBejgyN3Y1ckpqZjlYak9sMThYUXlEdlJUcHB3M2phR3pMWFZKVFhOaVAxeEFnZ0hOd3dzalZrUllhbUs5ZDUxbTNHRkEzMGQ4NHByejF0U2hzU3BETFd3?oc=5\" target=\"_blank\">1.7M Travelers’ Passport Data Exposed in ‘Cybersecurity Incident’ at One of the Busiest Airports in the World</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">People.com</font>"
     },
     {
-      "title": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion - CTech",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU?oc=5",
-      "source": "CTech",
-      "published": "Thu, 10 Dec 2026 10:49:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU?oc=5\" target=\"_blank\">Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CTech</font>"
+      "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGxGVVVfSGlXaVlVN2JZN1NXOTUtZjRnY2NfbENjOW1wY21aZUN3a3p0WmRuMmtnaEJBaW16UFNGRGY3bW05Yl9Nai1oQm9xRTVNYVc4VEtoSGtoQXM1SDAyb0dfc0dabmpmTUNfT0Q4ZVMyRkJQWTU2emExVUNGMjVKOG5kamJuQllLNXJ5TXFkUmNSSnc4dWFiSnhFcEhiZXdiNlRSc24zNmlnSGl2TmgwTdIBuAFBVV95cUxPVThSZy0yS1Blb3VyLXRxT3cyN2NMakQybWRQdzRvdTlrbldGTmpCc19UREJ5WDVicmF0QURQakVzaF9XMTIzdVB5WkloWFRpaFRQVVRsQ2EwTmVXVURBM2ZHTGR1MTNhSk1lbi1aMzA5YjBTUjF2Qnpta2hfNklBYThVdDB4YndrMWFHSFZnREFaOGhhWFJzUXRnQzdMc1pUZEg1WGRick1TMkxhc2VDMXdyVzdXQTJO?oc=5",
+      "source": "Al Jazeera",
+      "published": "Fri, 11 Dec 2026 18:50:47 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGxGVVVfSGlXaVlVN2JZN1NXOTUtZjRnY2NfbENjOW1wY21aZUN3a3p0WmRuMmtnaEJBaW16UFNGRGY3bW05Yl9Nai1oQm9xRTVNYVc4VEtoSGtoQXM1SDAyb0dfc0dabmpmTUNfT0Q4ZVMyRkJQWTU2emExVUNGMjVKOG5kamJuQllLNXJ5TXFkUmNSSnc4dWFiSnhFcEhiZXdiNlRSc24zNmlnSGl2TmgwTdIBuAFBVV95cUxPVThSZy0yS1Blb3VyLXRxT3cyN2NMakQybWRQdzRvdTlrbldGTmpCc19UREJ5WDVicmF0QURQakVzaF9XMTIzdVB5WkloWFRpaFRQVVRsQ2EwTmVXVURBM2ZHTGR1MTNhSk1lbi1aMzA5YjBTUjF2Qnpta2hfNklBYThVdDB4YndrMWFHSFZnREFaOGhhWFJzUXRnQzdMc1pUZEg1WGRick1TMkxhc2VDMXdyVzdXQTJO?oc=5\" target=\"_blank\">Prince Harry, Meghan, Modi and Altman named in massive passport data leak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>"
     },
     {
-      "title": "Government websites down amid cybersecurity incidents - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnFUQ24wN3BFWWxOVG5UTXpSZFpNRHhBY0kyU0E3S25HemVBTVRzWHoxb045OFFNM0J1Wk90bUZTTmk0WGZhbjFfWmZYOGlxVnJzMTIzVDhiaFpWcE42a25QaVMzYV92c0FsN2hWTFBjdHc5UE8zQ21TNlNnbkN2SnlzUnBRbWRCQkdWdzhaS3hpNEJzc2FPeml5X0VGYnBVM1R4M3Rn?oc=5",
-      "source": "NBC News",
-      "published": "Fri, 11 Dec 2026 03:17:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnFUQ24wN3BFWWxOVG5UTXpSZFpNRHhBY0kyU0E3S25HemVBTVRzWHoxb045OFFNM0J1Wk90bUZTTmk0WGZhbjFfWmZYOGlxVnJzMTIzVDhiaFpWcE42a25QaVMzYV92c0FsN2hWTFBjdHc5UE8zQ21TNlNnbkN2SnlzUnBRbWRCQkdWdzhaS3hpNEJzc2FPeml5X0VGYnBVM1R4M3Rn?oc=5\" target=\"_blank\">Government websites down amid cybersecurity incidents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>"
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security - AP News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ?oc=5",
+      "source": "AP News",
+      "published": "Fri, 11 Dec 2026 18:57:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ?oc=5\" target=\"_blank\">Cyberattacks are hitting state agencies. Many have lost grant funding for web security</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>"
     },
     {
-      "title": "RBNZ Website Offline Due to Potential Cybersecurity Threat - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUVWdDllQVR1T2VMSmMyTmp0blhiUWItblJFY2xQOTBpRlBkcEh6dkkxNkhNSVdmS2ZIY0xRcm9ibE0yekF3eEQ3SlBBWWpXRHF0UjFwbkdPc2ZFMk4yOVJDTnhOMFlYbGw0RjNsN1JqZHQtc0FpQkplcGZ2ek1nNnZoZjRta1NaUDdJQl9wTWF1VVJwT0xvMXI2bmNPS0d3ZTdUeV9PNWd1SXRmOUE?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Fri, 11 Dec 2026 03:11:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUVWdDllQVR1T2VMSmMyTmp0blhiUWItblJFY2xQOTBpRlBkcEh6dkkxNkhNSVdmS2ZIY0xRcm9ibE0yekF3eEQ3SlBBWWpXRHF0UjFwbkdPc2ZFMk4yOVJDTnhOMFlYbGw0RjNsN1JqZHQtc0FpQkplcGZ2ek1nNnZoZjRta1NaUDdJQl9wTWF1VVJwT0xvMXI2bmNPS0d3ZTdUeV9PNWd1SXRmOUE?oc=5\" target=\"_blank\">RBNZ Website Offline Due to Potential Cybersecurity Threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+      "title": "Maryland Declares Emergency as Cybersecurity Attacks Hit States - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW5tN3l3alVzNmZReDlXc0MzMGQwVVRLMVVkRzdrNkkwSGVWbnBybXdhU1FDLU1PX2RQeEhueTVTRXljSURVUzdXWFhtUWthLTZEQVFBcGdRVER5NnRleHNseGpfT0FPcmFaam9XSHRYSW16RkVyRTF5dENVQ3hhdFkwVWJQWkR4SmVoTEYxSEcwYWVaa19RZHVPcjRMOURjcEd2OVZJNWFQUllfbkNRU3dsNlpxUQ?oc=5",
+      "source": "Bloomberg",
+      "published": "Fri, 11 Dec 2026 20:28:48 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW5tN3l3alVzNmZReDlXc0MzMGQwVVRLMVVkRzdrNkkwSGVWbnBybXdhU1FDLU1PX2RQeEhueTVTRXljSURVUzdXWFhtUWthLTZEQVFBcGdRVER5NnRleHNseGpfT0FPcmFaam9XSHRYSW16RkVyRTF5dENVQ3hhdFkwVWJQWkR4SmVoTEYxSEcwYWVaa19RZHVPcjRMOURjcEd2OVZJNWFQUllfbkNRU3dsNlpxUQ?oc=5\" target=\"_blank\">Maryland Declares Emergency as Cybersecurity Attacks Hit States</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>"
     },
     {
-      "title": "Northeast Wisconsin cybersecurity professionals offer tips to protect against cyberattacks - WLUK",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3R5TG1DeVozcU5YSTE2TXZpdVhjTHZRcnJBa0tsYzFCTXhncXVDbEdGNEUwc09VcUZ0V0hVaWpxQmxxakR0bmdNUElkRklKZy1jNkFualA3N2hQb0ZuMDYwR2Z6VnNkc2I3YldMTG9jdDd6dXNVVkRvME5MTUxCU2JZMjNjNVNSVDdCcE1GSXRFbmZRUktDWkZwRUdlOUNKRTNhSVZKemsteW05SDFWSlhqdkcyY05LLTJwS3E5VGZDWHc?oc=5",
-      "source": "WLUK",
-      "published": "Fri, 11 Dec 2026 03:42:39 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3R5TG1DeVozcU5YSTE2TXZpdVhjTHZRcnJBa0tsYzFCTXhncXVDbEdGNEUwc09VcUZ0V0hVaWpxQmxxakR0bmdNUElkRklKZy1jNkFualA3N2hQb0ZuMDYwR2Z6VnNkc2I3YldMTG9jdDd6dXNVVkRvME5MTUxCU2JZMjNjNVNSVDdCcE1GSXRFbmZRUktDWkZwRUdlOUNKRTNhSVZKemsteW05SDFWSlhqdkcyY05LLTJwS3E5VGZDWHc?oc=5\" target=\"_blank\">Northeast Wisconsin cybersecurity professionals offer tips to protect against cyberattacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WLUK</font>"
+      "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmJ1am5WMjdZdnJ0S21CMmp6WlR0RmtBNVFHNjJhTEstS3o5WkUxTU5uX2lmOGYyOW44cGtyMXpWT2p0aTFRdTBjWWk0Z2ZLWVRrNTJiRE92WWNSSTM1LV8zNWlmc0Vfc055cnhXQ0k0RWRnSzBWaU82c2IwMURTUmhNTkhmaTY2X0wyMDJRODJOYndIODlaRi1EZE5vd0dKcFVrd1BPdzZiOU03X3dURHF6NNIBuAFBVV95cUxQc2U5TnRYNEFmMEFOSlg1dkJzTU54M0dwMGRYeWhEV1pvM2JtbDAtSV9RSnh0cERWTnJxYllHUUZuMzlYdVhVdXktMkJCeU1uN0F3Sm9kTXFQNzJOUmRnb3BEQ2lQWm9DMlloZnNEdE1SY2ItOGhUbmUyQnh6TUVuT1ZsNFBuZWtwcXhTQjRNMFN4OHNMVEhmVkczMWo2YXZaMDVlbm9veDRRejJZdDJ5ZUQ0ODBOMWxR?oc=5",
+      "source": "Al Jazeera",
+      "published": "Fri, 11 Dec 2026 08:25:11 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmJ1am5WMjdZdnJ0S21CMmp6WlR0RmtBNVFHNjJhTEstS3o5WkUxTU5uX2lmOGYyOW44cGtyMXpWT2p0aTFRdTBjWWk0Z2ZLWVRrNTJiRE92WWNSSTM1LV8zNWlmc0Vfc055cnhXQ0k0RWRnSzBWaU82c2IwMURTUmhNTkhmaTY2X0wyMDJRODJOYndIODlaRi1EZE5vd0dKcFVrd1BPdzZiOU03X3dURHF6NNIBuAFBVV95cUxQc2U5TnRYNEFmMEFOSlg1dkJzTU54M0dwMGRYeWhEV1pvM2JtbDAtSV9RSnh0cERWTnJxYllHUUZuMzlYdVhVdXktMkJCeU1uN0F3Sm9kTXFQNzJOUmRnb3BEQ2lQWm9DMlloZnNEdE1SY2ItOGhUbmUyQnh6TUVuT1ZsNFBuZWtwcXhTQjRNMFN4OHNMVEhmVkczMWo2YXZaMDVlbm9veDRRejJZdDJ5ZUQ0ODBOMWxR?oc=5\" target=\"_blank\">‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>"
     },
     {
-      "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents' - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpGUlJfVEZrZ2ZrZFN0ZUJOR1dsT0pCRzVPcG5IMXRnTl9wbjd3QndHazllN05tRlNVQ3VRZnZMSUpod3V1UFhpZW5FVkpWRXY3N3pjZVY4Z2ZJc19NbGRQRUdkS1hCeHIwZGZSREpZbWZvZzQydTJrU2hKaXF1NThzTDJFOXZlSFZHaER3NnE3aVZLVzBtVHpyMVhTdlVmdkswd2ozbTdiRzBDZEp0T2gwc2tkMkXSAbwBQVVfeXFMUDByTzZDQjVZQ1BSV0ZjNWtsQXg3TVJEVm1ZRnFFdkhxZE5aZEFQdmZEb1VSMy1QbTdtR09UVGJmcEtWYXNaRnZTVjVvS3dJVjc1RzVjd19ZTlA0VUFOQ2xOMDI2Rlc4LWNjdmRTNHRlaVJWc0FfNTVWYkhpbC05dmczSWlJNi14VHAyT3N0TXduSzlTQnV0c2NFbU9VZVZhMVV3dW5RZnJxNWdmOGphNVV6c19vcVpOOXFQaFE?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "Thu, 10 Dec 2026 20:13:40 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpGUlJfVEZrZ2ZrZFN0ZUJOR1dsT0pCRzVPcG5IMXRnTl9wbjd3QndHazllN05tRlNVQ3VRZnZMSUpod3V1UFhpZW5FVkpWRXY3N3pjZVY4Z2ZJc19NbGRQRUdkS1hCeHIwZGZSREpZbWZvZzQydTJrU2hKaXF1NThzTDJFOXZlSFZHaER3NnE3aVZLVzBtVHpyMVhTdlVmdkswd2ozbTdiRzBDZEp0T2gwc2tkMkXSAbwBQVVfeXFMUDByTzZDQjVZQ1BSV0ZjNWtsQXg3TVJEVm1ZRnFFdkhxZE5aZEFQdmZEb1VSMy1QbTdtR09UVGJmcEtWYXNaRnZTVjVvS3dJVjc1RzVjd19ZTlA0VUFOQ2xOMDI2Rlc4LWNjdmRTNHRlaVJWc0FfNTVWYkhpbC05dmczSWlJNi14VHAyT3N0TXduSzlTQnV0c2NFbU9VZVZhMVV3dW5RZnJxNWdmOGphNVV6c19vcVpOOXFQaFE?oc=5\" target=\"_blank\">Multiple state unemployment sites unavailable amid 'cybersecurity incidents'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>"
+      "title": "GPT-6.3 Astra System Card - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5",
+      "source": "OpenAI",
+      "published": "Fri, 11 Dec 2026 19:05:45 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5\" target=\"_blank\">GPT-6.3 Astra System Card</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>"
     },
     {
-      "title": "Indiana unemployment insurance program targeted in nationwide cybersecurity attack, takes portal down in response - WTHR",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNOGw0T3RCZVV0M3lvR2J2MFFRbFI0SVFWYnpUZ1A2VDA5a0NGQjRaYVUwdmNhRXdsZ1Z2bDBhR1U0aW04MVBOcVVDbkFDbU9oYmFfZFJZOFBPUF9DTS1HVUxCSDhpc1BtWjNvWWE4Q21wOEw3OVZ5dmwwd2hPcnhNaXVnTFEtclJLSnFkOUlJZlVvVXhVWm90aV9fRVN3Z2x5MktyQlVCMUNaamJFVW1uWGdWdmJrVDRDVkdWMS0tQXlBNVhhazJqMWpRRjNpQURGNk9UWmpleVRxOXZsNE9KM3g4dTRobzl4RmRXRVdpNkVva0VKNVh5QlRzSFFncGRveEkwZjlxYnN4VVdxa1c2OEszbVl6TkVjQnhMaE5iMnhoVjhtczlTYmdHN05lLXJrUzRnUHRGUnR5RG9Eb0E?oc=5",
-      "source": "WTHR",
-      "published": "Thu, 10 Dec 2026 18:40:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgJBVV95cUxNOGw0T3RCZVV0M3lvR2J2MFFRbFI0SVFWYnpUZ1A2VDA5a0NGQjRaYVUwdmNhRXdsZ1Z2bDBhR1U0aW04MVBOcVVDbkFDbU9oYmFfZFJZOFBPUF9DTS1HVUxCSDhpc1BtWjNvWWE4Q21wOEw3OVZ5dmwwd2hPcnhNaXVnTFEtclJLSnFkOUlJZlVvVXhVWm90aV9fRVN3Z2x5MktyQlVCMUNaamJFVW1uWGdWdmJrVDRDVkdWMS0tQXlBNVhhazJqMWpRRjNpQURGNk9UWmpleVRxOXZsNE9KM3g4dTRobzl4RmRXRVdpNkVva0VKNVh5QlRzSFFncGRveEkwZjlxYnN4VVdxa1c2OEszbVl6TkVjQnhMaE5iMnhoVjhtczlTYmdHN05lLXJrUzRnUHRGUnR5RG9Eb0E?oc=5\" target=\"_blank\">Indiana unemployment insurance program targeted in nationwide cybersecurity attack, takes portal down in response</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTHR</font>"
-    },
-    {
-      "title": "Maryland pauses new unemployment claims after cybersecurity incident - WBOC TV",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV2ZBd2tReWViUE9VR1JSMXFaMkxiQUFBV2t6ZS1hOXRONUVQajZyMzZubEd3M2wzM1B3NlA0ZWtJbTZ6eWl6eGh1dURKdk5fdGdXNUNhWUZQSjJ5ZkdoNGVRMkJQR2dBdUt1RVRlSkpxX0F3VmtuTVAzeUJ6RDRadDRpLVdnSlYtYjd0YW1CLTZzZ0FjcF9pVFFnenJKT1VEd284NlhmSmhIVmV4U3c3ZFcxWERkY1JlWWwxQ3p2ZmV6cTlwRXpKSlFzSklIczd0VG43WjNQcU5JZ2Zy?oc=5",
-      "source": "WBOC TV",
-      "published": "Thu, 10 Dec 2026 17:16:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV2ZBd2tReWViUE9VR1JSMXFaMkxiQUFBV2t6ZS1hOXRONUVQajZyMzZubEd3M2wzM1B3NlA0ZWtJbTZ6eWl6eGh1dURKdk5fdGdXNUNhWUZQSjJ5ZkdoNGVRMkJQR2dBdUt1RVRlSkpxX0F3VmtuTVAzeUJ6RDRadDRpLVdnSlYtYjd0YW1CLTZzZ0FjcF9pVFFnenJKT1VEd284NlhmSmhIVmV4U3c3ZFcxWERkY1JlWWwxQ3p2ZmV6cTlwRXpKSlFzSklIczd0VG43WjNQcU5JZ2Zy?oc=5\" target=\"_blank\">Maryland pauses new unemployment claims after cybersecurity incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBOC TV</font>"
-    },
-    {
-      "title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5",
-      "source": "C-SPAN",
-      "published": "Thu, 10 Dec 2026 17:02:58 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5\" target=\"_blank\">Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">C-SPAN</font>"
-    },
-    {
-      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history' - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTFdHQjlETGZOSEhBYzFSYWZobVlOVFJ6cXM2OU1fZ3JMVm5aaUNvM0Z0bWZnT0dMMnZGcW9yMnlQSWktZXVRZGYtYzNGN2NEcGNvVzBFcFBLbXZKSWpLeUF6T2lVb2picHBQQW8wQkRDOTBpTjF4OXlPdVZ0c2ZjVElCYkNmcHpQMG9kS2NiZHPSAZYBQVVfeXFMTzl0dWFnYVAxZk90OVAtZzF0cVNtbUF0aE9UVGkxMTZ4eGE4Zk8xSGdzS2JZUlpHZzNwV3VUWDJCY2pFSk92UnJPNGJHYWVGU2FwQ0tMV1lQenl6c2J3Y2taeFVONTFCb3JYYmFjakFzc2toeHI0UGdmU1hQNmhGa05aS0RCak5rSllMLXlpdDJSTmN1NHBR?oc=5",
-      "source": "CNBC",
-      "published": "Thu, 10 Dec 2026 21:14:53 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOTFdHQjlETGZOSEhBYzFSYWZobVlOVFJ6cXM2OU1fZ3JMVm5aaUNvM0Z0bWZnT0dMMnZGcW9yMnlQSWktZXVRZGYtYzNGN2NEcGNvVzBFcFBLbXZKSWpLeUF6T2lVb2picHBQQW8wQkRDOTBpTjF4OXlPdVZ0c2ZjVElCYkNmcHpQMG9kS2NiZHPSAZYBQVVfeXFMTzl0dWFnYVAxZk90OVAtZzF0cVNtbUF0aE9UVGkxMTZ4eGE4Zk8xSGdzS2JZUlpHZzNwV3VUWDJCY2pFSk92UnJPNGJHYWVGU2FwQ0tMV1lQenl6c2J3Y2taeFVONTFCb3JYYmFjakFzc2toeHI0UGdmU1hQNmhGa05aS0RCak5rSllMLXlpdDJSTmN1NHBR?oc=5\" target=\"_blank\">Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
+      "title": "Deloitte says US employee payroll data affected by cybersecurity incident - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5",
+      "source": "Reuters",
+      "published": "Fri, 11 Dec 2026 20:09:06 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5\" target=\"_blank\">Deloitte says US employee payroll data affected by cybersecurity incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
     },
     {
       "title": "Senators press Davies on cyber staffing, spending amid AI concerns - Federal News Network",
@@ -92,46 +64,32 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFlQNWE0NWw0SFh6dmdFUWJob1RsNW1QOGp2VTNPc2g5ME9OQmI2aU1FalpMUVAxQzJxMklVc2NwMFZid3c5NEt6T3lnT0VRVVFkYzNteGk4TVV4N2JnSi11a2NIU01GdDJPZnEzd19VcjJjSWtPTnFVbnA2cHplby1zVllNQ0lDbGh0bTdVX0t1bEVtRUVrX2VuckpZQlNCMF9OQTZocXdtSnpRV3BiVzF5TktRdlBvMlpR?oc=5\" target=\"_blank\">Senators press Davies on cyber staffing, spending amid AI concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Federal News Network</font>"
     },
     {
-      "title": "Trump cyber chief pick calls for faster information sharing, stronger federal workforce - Cybersecurity Dive",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0pXbHB6NmhMYlNDTUczdk9XN2dwcFIxVEIxZmdqSERPTWlXZERPMFJ4UW9mM0R5X1puN2xMLVotRm9NdTVHQ3dIMjhRYkc2cWhmb0JKQkM4N2NmLUN0UGJvRTNhX2xObWFZSEhqX0EtcjFzbWk3ZTgwcGE1dElqMlhMcW96MWZwendocTNTQnRfdlZWM0w4MDJNVkpfQlpyRTBzRF96RDhFM2dRNlg2cUoyNA?oc=5",
-      "source": "Cybersecurity Dive",
-      "published": "Thu, 10 Dec 2026 20:35:19 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxON0pXbHB6NmhMYlNDTUczdk9XN2dwcFIxVEIxZmdqSERPTWlXZERPMFJ4UW9mM0R5X1puN2xMLVotRm9NdTVHQ3dIMjhRYkc2cWhmb0JKQkM4N2NmLUN0UGJvRTNhX2xObWFZSEhqX0EtcjFzbWk3ZTgwcGE1dElqMlhMcW96MWZwendocTNTQnRfdlZWM0w4MDJNVkpfQlpyRTBzRF96RDhFM2dRNlg2cUoyNA?oc=5\" target=\"_blank\">Trump cyber chief pick calls for faster information sharing, stronger federal workforce</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Dive</font>"
+      "title": "CISA Opens Applications for Free Four-Week Cybersecurity Incident Response Training - Homeland Security Today",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdzYwaXVKeURqUzJlaU5CNzA5VE9SV0xVekl3Vk80X2ZSNzkzT2dLSFRGaVRuNURlWFA4aUlxeFBOVE96a3Bsa1BYRUNaNFNOdWoxc3lISHhWcmRPRjVaNUtYSVNWOFFfcy1PX2xnelhYVTZnWEtPcmxuYXlvT0VEaUJlMnNEeVNsY0FEc2NnZ3QwMjFUU1RZamVVZW96OXlIVlNSOEZKSWdObXRtV29hcVJPcHVhalQ3Xzd4anUwNThhazNHQldqNlhMc0xDVlpseTdfaGJwVEJOZw?oc=5",
+      "source": "Homeland Security Today",
+      "published": "Wed, 09 Dec 2026 11:20:15 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdzYwaXVKeURqUzJlaU5CNzA5VE9SV0xVekl3Vk80X2ZSNzkzT2dLSFRGaVRuNURlWFA4aUlxeFBOVE96a3Bsa1BYRUNaNFNOdWoxc3lISHhWcmRPRjVaNUtYSVNWOFFfcy1PX2xnelhYVTZnWEtPcmxuYXlvT0VEaUJlMnNEeVNsY0FEc2NnZ3QwMjFUU1RZamVVZW96OXlIVlNSOEZKSWdObXRtV29hcVJPcHVhalQ3Xzd4anUwNThhazNHQldqNlhMc0xDVlpseTdfaGJwVEJOZw?oc=5\" target=\"_blank\">CISA Opens Applications for Free Four-Week Cybersecurity Incident Response Training</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Homeland Security Today</font>"
     },
     {
-      "title": "Blanche says FBI Director Patel discussed cybersecurity issues during surprise Russia trip - Politico",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjVqRFl1UDVJVWZQOFpNZ1JaaHNtSjEzTVFnUW5KTkw3cVZPN21SRWNiMzB3TmItSUdWbXJYeUhxYTJZaEFQUVEyMFR4NlQ1QjlsbFc3UTN0ODNhazVLN19nWjlPTDFfeXQtWTlGUEZ6UFpvX29SVW5WQ2RRZ1ZiYmxBVGRiRU5rUUROUWx5ZVNTQQ?oc=5",
-      "source": "Politico",
-      "published": "Thu, 10 Dec 2026 01:36:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjVqRFl1UDVJVWZQOFpNZ1JaaHNtSjEzTVFnUW5KTkw3cVZPN21SRWNiMzB3TmItSUdWbXJYeUhxYTJZaEFQUVEyMFR4NlQ1QjlsbFc3UTN0ODNhazVLN19nWjlPTDFfeXQtWTlGUEZ6UFpvX29SVW5WQ2RRZ1ZiYmxBVGRiRU5rUUROUWx5ZVNTQQ?oc=5\" target=\"_blank\">Blanche says FBI Director Patel discussed cybersecurity issues during surprise Russia trip</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>"
+      "title": "Cybersecurity Stock Craze Goes Global. Some Names to Watch. - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVpMYU9ESktOd2Znb1pLVEFob1NSMEJ4UHBTQWFPcDNWUHU5anQydUI0TnRUUkJXNDgzTjR6bTdHcVlsbUlwQnZxSGwxVXlHYzVhdHZrQlFHbnZNWExJZDQ1cmxVOWJUZjgyYXVGU0J4eXlGd2dYcFVIYlowdk9BNnowQQ?oc=5",
+      "source": "Barron's",
+      "published": "Thu, 10 Dec 2026 17:00:12 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVpMYU9ESktOd2Znb1pLVEFob1NSMEJ4UHBTQWFPcDNWUHU5anQydUI0TnRUUkJXNDgzTjR6bTdHcVlsbUlwQnZxSGwxVXlHYzVhdHZrQlFHbnZNWExJZDQ1cmxVOWJUZjgyYXVGU0J4eXlGd2dYcFVIYlowdk9BNnowQQ?oc=5\" target=\"_blank\">Cybersecurity Stock Craze Goes Global. Some Names to Watch.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>"
     },
     {
-      "title": "Maine accounting system taken offline after cybersecurity incident, impacting payments - WGME",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWdvU01zZ1F0dW1RTVhBUWI5NWRwMTQ2QUhFLUZwUDVreXNxbGQzT1pPN2Utc2loRXphOXpkNHFrTmp3V0hZWmhCMlgyR1JseWZYMjBlcGs1Z2hkc2l2aUNWa2xLQzJNS0U5UDBRSk10RU1iMkpiWG5TTVdYYXJ0anBnZFpMdmNiWFVrT2c3d2t6SE8xVEpXVnRXc3lBZFpoanZQMEtRU3FSNjV2QjNJc0czTWQ?oc=5",
-      "source": "WGME",
-      "published": "Fri, 11 Dec 2026 00:03:12 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWdvU01zZ1F0dW1RTVhBUWI5NWRwMTQ2QUhFLUZwUDVreXNxbGQzT1pPN2Utc2loRXphOXpkNHFrTmp3V0hZWmhCMlgyR1JseWZYMjBlcGs1Z2hkc2l2aUNWa2xLQzJNS0U5UDBRSk10RU1iMkpiWG5TTVdYYXJ0anBnZFpMdmNiWFVrT2c3d2t6SE8xVEpXVnRXc3lBZFpoanZQMEtRU3FSNjV2QjNJc0czTWQ?oc=5\" target=\"_blank\">Maine accounting system taken offline after cybersecurity incident, impacting payments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WGME</font>"
+      "title": "Cybersecurity stocks have been on a roll amid security fears. But investors are cautious about lofty valuations - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOU9XdldfTTlnRUZWbzdEeUJ3Rm5PZm5oci1ldTBqVGNVSjlOaUp2OER2UE5sbnRwNWFFa2ZqQTY5cTZGTFAxaHlEeXdENU9ReXMxbWl1eU9GelRBNUVCYTdYTmFXM05LZmRDc0ZvZHUwNHlDSkUxY2VrV2NCYmJsdFRZcXdwa0hpblRkNUZB?oc=5",
+      "source": "CNBC",
+      "published": "Fri, 11 Dec 2026 18:02:44 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOOU9XdldfTTlnRUZWbzdEeUJ3Rm5PZm5oci1ldTBqVGNVSjlOaUp2OER2UE5sbnRwNWFFa2ZqQTY5cTZGTFAxaHlEeXdENU9ReXMxbWl1eU9GelRBNUVCYTdYTmFXM05LZmRDc0ZvZHUwNHlDSkUxY2VrV2NCYmJsdFRZcXdwa0hpblRkNUZB?oc=5\" target=\"_blank\">Cybersecurity stocks have been on a roll amid security fears. But investors are cautious about lofty valuations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
     },
     {
-      "title": "Planning for the holidays, and your next cybersecurity event - Cisco Talos Blog",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWThBS0hsX3J3NG5vMXRDeXNyQXdUOG1BNTVxb1RNR2lUckVyYkxJanBpWDNxRTZBeTJYTGJ0SnFveXBQVEMyWDlNa2pXMDJFa24zRkRTdTZRc1NCVXkyN2dmYXhGX0k2M0dpbm1fcWRpejFwMFpxT3h3Z2JHLV9JYzJkZHl0ODIzYndiWVFXY3BzdGpqXzliSDBFTQ?oc=5",
-      "source": "Cisco Talos Blog",
-      "published": "Thu, 10 Dec 2026 19:03:41 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOWThBS0hsX3J3NG5vMXRDeXNyQXdUOG1BNTVxb1RNR2lUckVyYkxJanBpWDNxRTZBeTJYTGJ0SnFveXBQVEMyWDlNa2pXMDJFa24zRkRTdTZRc1NCVXkyN2dmYXhGX0k2M0dpbm1fcWRpejFwMFpxT3h3Z2JHLV9JYzJkZHl0ODIzYndiWVFXY3BzdGpqXzliSDBFTQ?oc=5\" target=\"_blank\">Planning for the holidays, and your next cybersecurity event</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cisco Talos Blog</font>"
-    },
-    {
-      "title": "Cybersecurity breach impacted personal information of 2,400 SC workers - South Carolina Daily Gazette",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaV9HajlWYzRVSkFPVThlQUFBdkl2TmZkRW5vaVR4UU9iQnFPLTdRYjhtLXI3QVZWbElhSFhZYjdBVk1xWkhIdWZSTjZiRF9hRUtlYVA3WFhicFM4dFZRTWVyekxSclNReFpEa0dsT3M0R0V1eHZ4eEpKb3ExTkI1dVEzYmtoT0w0blFsTUZNWTNWVld0SExudE9WOWtnb3RwYVIwQkh3X1BDNTBn?oc=5",
-      "source": "South Carolina Daily Gazette",
-      "published": "Thu, 10 Dec 2026 21:12:52 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNaV9HajlWYzRVSkFPVThlQUFBdkl2TmZkRW5vaVR4UU9iQnFPLTdRYjhtLXI3QVZWbElhSFhZYjdBVk1xWkhIdWZSTjZiRF9hRUtlYVA3WFhicFM4dFZRTWVyekxSclNReFpEa0dsT3M0R0V1eHZ4eEpKb3ExTkI1dVEzYmtoT0w0blFsTUZNWTNWVld0SExudE9WOWtnb3RwYVIwQkh3X1BDNTBn?oc=5\" target=\"_blank\">Cybersecurity breach impacted personal information of 2,400 SC workers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South Carolina Daily Gazette</font>"
-    },
-    {
-      "title": "Small Business Cybersecurity: 5 Trends to Watch in 2027 and How to Prepare - Cisco Blogs",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG0ycHdhcUFFZUl2ZmdBbUp1RmxQRWVFQ2hxMnRSV0tFbTQ2MXRJbWZLbC11RGpDTjRpRjUtQjdOczBRNnBWUzAyWnFiSXJZSWhjMjlzLUZ2Zm5VRzkzWHVyT2l0YW5INUQ5NWM5bHB5bHNqdUd0ZjVmLXhITXRGb0doaXV1Y3RfZVhvY1RHUkVfbmlPT1g0UEV4RGc3bmYyNkVYRGYwSUE?oc=5",
-      "source": "Cisco Blogs",
-      "published": "Thu, 10 Dec 2026 17:01:37 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG0ycHdhcUFFZUl2ZmdBbUp1RmxQRWVFQ2hxMnRSV0tFbTQ2MXRJbWZLbC11RGpDTjRpRjUtQjdOczBRNnBWUzAyWnFiSXJZSWhjMjlzLUZ2Zm5VRzkzWHVyT2l0YW5INUQ5NWM5bHB5bHNqdUd0ZjVmLXhITXRGb0doaXV1Y3RfZVhvY1RHUkVfbmlPT1g0UEV4RGc3bmYyNkVYRGYwSUE?oc=5\" target=\"_blank\">Small Business Cybersecurity: 5 Trends to Watch in 2027 and How to Prepare</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cisco Blogs</font>"
+      "title": "Cybersecurity Stocks Ride AI’s Boom and Bust - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWndrNGoybDViRVJTeW5wNURHVjZiV2Z4aW5VOFNWMnhIT3A5dG5LTU1fMXk5cjdiNy14eE5qakJyY1ZrQzhkNE51MHc2cU1IdGVXWFpfNV96bmtJQ0pjVmZmWnVLc0t6VGw3MkxjZFlHMGo4QldkNkh2eUp2V0RDY2ZMOGlGaDFxbllUMlBXRm5ldzY0?oc=5",
+      "source": "WSJ",
+      "published": "Fri, 11 Dec 2026 20:31:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNWndrNGoybDViRVJTeW5wNURHVjZiV2Z4aW5VOFNWMnhIT3A5dG5LTU1fMXk5cjdiNy14eE5qakJyY1ZrQzhkNE51MHc2cU1IdGVXWFpfNV96bmtJQ0pjVmZmWnVLc0t6VGw3MkxjZFlHMGo4QldkNkh2eUp2V0RDY2ZMOGlGaDFxbllUMlBXRm5ldzY0?oc=5\" target=\"_blank\">Cybersecurity Stocks Ride AI’s Boom and Bust</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
     },
     {
       "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure - Cybersecurity Dive",
@@ -139,6 +97,48 @@
       "source": "Cybersecurity Dive",
       "published": "Wed, 09 Dec 2026 16:59:34 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnBNNXNza3ZMYzd4MEVSOXl4ZlhaM0lZcEROWDNlSGV1MHpkNzBqVFFJUXBvWUQtazVKUk1EVEgxYUJ0V0dpN0o3UDhqb1pLSzZ1SlhVNmUxd3pWbHZYT3JXdmVyaEd2czlzSjlPNzQwOFdYSDF5dGkzYURqSFRHVWlpVGM0LXN5dFhxdHFiWGhQbThBYWRlQU00RElHWkh1S0NpWVNoMDZyUQ?oc=5\" target=\"_blank\">Attackers pounce on critical Microsoft vulnerability within hours of disclosure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Dive</font>"
+    },
+    {
+      "title": "Microsoft discloses another vulnerability in widely used besieged system - Cybersecurity Dive",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm9od2xYNm9Qd2dFM0x3d0F3Z0ZHcGRpMlNyQ3AzSDJma3JBYTlxYzhXQnVBRGdIbmlsVU5kTExLc2Mzb2hoQmhpSTZHZnVpMHQxM05pZE1UMUY4dWJEZV85RVhQRFdRb1dBOEZhc001emVWMW9GeW42Nm1OZzBjbXNiN01sSW8zRmJzRl9Vd0lIeUtn?oc=5",
+      "source": "Cybersecurity Dive",
+      "published": "Fri, 11 Dec 2026 17:11:12 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm9od2xYNm9Qd2dFM0x3d0F3Z0ZHcGRpMlNyQ3AzSDJma3JBYTlxYzhXQnVBRGdIbmlsVU5kTExLc2Mzb2hoQmhpSTZHZnVpMHQxM05pZE1UMUY4dWJEZV85RVhQRFdRb1dBOEZhc001emVWMW9GeW42Nm1OZzBjbXNiN01sSW8zRmJzRl9Vd0lIeUtn?oc=5\" target=\"_blank\">Microsoft discloses another vulnerability in widely used besieged system</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Dive</font>"
+    },
+    {
+      "title": "How AI Is Making Cyberattacks a Bigger Threat - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDVDTHNqMkd3QjBBbWFITTd2Y2N0TDVyc1Y1QmprRkxxVVdEX2d1eWg1czNnNzlISThFdGRCWlNzek8wcE9hRWF4cEt6QTJvWmM3VHdmQ015c2pjVnZEYVM5VTRLbVQ5LWJ3OFBKWVVmbnQ0WmUxbU13endBNFZqUldlLWs2RTZ3T2hWbmlIcW05aTJaelNFcUhPaGJ3bnVObm53UU13OE9FUDNWaDlIcFlfZWRFUQ?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Thu, 10 Dec 2026 16:00:13 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDVDTHNqMkd3QjBBbWFITTd2Y2N0TDVyc1Y1QmprRkxxVVdEX2d1eWg1czNnNzlISThFdGRCWlNzek8wcE9hRWF4cEt6QTJvWmM3VHdmQ015c2pjVnZEYVM5VTRLbVQ5LWJ3OFBKWVVmbnQ0WmUxbU13endBNFZqUldlLWs2RTZ3T2hWbmlIcW05aTJaelNFcUhPaGJ3bnVObm53UU13OE9FUDNWaDlIcFlfZWRFUQ?oc=5\" target=\"_blank\">How AI Is Making Cyberattacks a Bigger Threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>"
+    },
+    {
+      "title": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion - CTech",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU?oc=5",
+      "source": "CTech",
+      "published": "Thu, 10 Dec 2026 10:49:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU?oc=5\" target=\"_blank\">Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CTech</font>"
+    },
+    {
+      "title": "Northeast Wisconsin cybersecurity professionals offer tips to protect against cyberattacks - WLUK",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3R5TG1DeVozcU5YSTE2TXZpdVhjTHZRcnJBa0tsYzFCTXhncXVDbEdGNEUwc09VcUZ0V0hVaWpxQmxxakR0bmdNUElkRklKZy1jNkFualA3N2hQb0ZuMDYwR2Z6VnNkc2I3YldMTG9jdDd6dXNVVkRvME5MTUxCU2JZMjNjNVNSVDdCcE1GSXRFbmZRUktDWkZwRUdlOUNKRTNhSVZKemsteW05SDFWSlhqdkcyY05LLTJwS3E5VGZDWHc?oc=5",
+      "source": "WLUK",
+      "published": "Fri, 11 Dec 2026 03:42:39 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3R5TG1DeVozcU5YSTE2TXZpdVhjTHZRcnJBa0tsYzFCTXhncXVDbEdGNEUwc09VcUZ0V0hVaWpxQmxxakR0bmdNUElkRklKZy1jNkFualA3N2hQb0ZuMDYwR2Z6VnNkc2I3YldMTG9jdDd6dXNVVkRvME5MTUxCU2JZMjNjNVNSVDdCcE1GSXRFbmZRUktDWkZwRUdlOUNKRTNhSVZKemsteW05SDFWSlhqdkcyY05LLTJwS3E5VGZDWHc?oc=5\" target=\"_blank\">Northeast Wisconsin cybersecurity professionals offer tips to protect against cyberattacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WLUK</font>"
+    },
+    {
+      "title": "Live updates: Vendor cybersecurity incident disrupts state payments in Illinois, other states - Pensions & Investments",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjFSN2N5OXMzU0t1bmdydml0RkFJTUkzcVJxVlVYOGVwOVhEWFJJYl90dDZEdXlqYVJJN0FjWWF5Wkp2R1lzcFBqeklqN0lNbU9xMHpuLWRIRjVud2lxdFhJUlhLRUxPdEp4S0xVT3U4VjVaS2FBOUxKV290TkpFVUplbk5EOEM4Yks1VlNOUXJia3cza2s0YlBzTzcxX2xraGhGOXpmU3oxd3dSdm5mVTVmSkExVlZRUFNJSg?oc=5",
+      "source": "Pensions & Investments",
+      "published": "Fri, 11 Dec 2026 18:29:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjFSN2N5OXMzU0t1bmdydml0RkFJTUkzcVJxVlVYOGVwOVhEWFJJYl90dDZEdXlqYVJJN0FjWWF5Wkp2R1lzcFBqeklqN0lNbU9xMHpuLWRIRjVud2lxdFhJUlhLRUxPdEp4S0xVT3U4VjVaS2FBOUxKV290TkpFVUplbk5EOEM4Yks1VlNOUXJia3cza2s0YlBzTzcxX2xraGhGOXpmU3oxd3dSdm5mVTVmSkExVlZRUFNJSg?oc=5\" target=\"_blank\">Live updates: Vendor cybersecurity incident disrupts state payments in Illinois, other states</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pensions & Investments</font>"
+    },
+    {
+      "title": "UWF Center for Cybersecurity and AI awarded sole 2026 EC-Council Academia Partner Ambassador Award - University of West Florida",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbl84NV9BdUZoeGhnRTJRTEhXV0x3WDA3cjM5Sm5XbVFEeURubUJHQWU4d2xMa1lMTjNlU1hyemVCNzFGdTI2azh1bUZWcWRUTXFXZGNLUUtwNW1Zd3NIUTBiVC01YXdHR3lBYjVuelgyTnNoWmZfSHByT1V5Y3BoTFBmei1lbU5YZ1pidU1Ubm0xc3V6NnI0ZUsxM2F1d1pLOUZtOFlzdUpQeXBnRHlsNzl4U2M5OXZSeFlkQQ?oc=5",
+      "source": "University of West Florida",
+      "published": "Fri, 11 Dec 2026 14:25:13 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPbl84NV9BdUZoeGhnRTJRTEhXV0x3WDA3cjM5Sm5XbVFEeURubUJHQWU4d2xMa1lMTjNlU1hyemVCNzFGdTI2azh1bUZWcWRUTXFXZGNLUUtwNW1Zd3NIUTBiVC01YXdHR3lBYjVuelgyTnNoWmZfSHByT1V5Y3BoTFBmei1lbU5YZ1pidU1Ubm0xc3V6NnI0ZUsxM2F1d1pLOUZtOFlzdUpQeXBnRHlsNzl4U2M5OXZSeFlkQQ?oc=5\" target=\"_blank\">UWF Center for Cybersecurity and AI awarded sole 2026 EC-Council Academia Partner Ambassador Award</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of West Florida</font>"
     }
   ],
   "Sports": [
@@ -147,56 +147,70 @@
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb3VUMktCVWc0OVprUm13ZXdJWUtxTE1yZ3ZWS09MNHBfNlJpUXR1TlpQMHBUVEo0bVdLUkEteVd2NzljaS1SNjVGYW1sUHBMb2F2T3BTazRLd1Ywb18wNlMza19LcHV2ZnVYTFBTakxpOExVXzhkWDlmMTFiSkJtM1otXzQ4clItWWZ1d2drSEFzSWFkLXdaa3pRc0NpNlBmTUpSX3p1NzkxdVd3d1RvQXVyaDZXYXhTZF91aW42YkRkY28tNkJ3djNsLXRrUE56dzNpZXRNTVd5eVJQX0RtVTgtUXV0aVBjZlVoc011ZVVPWnc1Y0lZTDRDUERnS0NvZmhpRQ?oc=5",
       "source": "Yahoo Sports",
       "published": "Thu, 10 Dec 2026 22:12:04 GMT",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxOb3VUMktCVWc0OVprUm13ZXdJWUtxTE1yZ3ZWS09MNHBfNlJpUXR1TlpQMHBUVEo0bVdLUkEteVd2NzljaS1SNjVGYW1sUHBMb2F2T3BTazRLd1Ywb18wNlMza19LcHV2ZnVYTFBTakxpOExVXzhkWDlmMTFiSkJtM1otXzQ4clItWWZ1d2drSEFzSWFkLXdaa3pRc0NpNlBmTUpSX3p1NzkxdVd3d1RvQXVyaDZXYXhTZF91aW42YkRkY28tNkJ3djNsLXRrUE56dzNpZXRNTVd5eVJQX0RtVTgtUXV0aVBjZlVoc011ZVVPWnc1Y0lZTDRDUERnS0NvZmhpRQ?oc=5\" target=\"_blank\">After 'Protect College Sports Act' bill suffers major blow, lawmakers strategizing on new approach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWptVktsWlZDdkY2WU9HV0hpRU1WcGNaYU1lWXMwWHpoVklBU0Z0QlFLaHh6NllhR0UyWU81R0g2cTRrOVBGdWVmZ2dqLVpkSVg3ZThPMW9JZU5pVGctYm1EelhabEZhMEdRa3Z6elZEWERGUXJrMUNYc1VhaXlJd3NfQVZLZ00tTmhUTmhtYWpWVmY4X1JkellKQjh6T2NmUkdQWktaaFI1QktsbDRJ?oc=5\" target=\"_blank\">Protect College Sports Act moves to House floor for key votes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESPN</font></li><li><a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGNjWFZzb0x2Sy1VZGd1WUc3c2NQNk9EOUhTeTNkQkota3hiTlNOeDlDekxyaVJ4alBISXBkeHJjRGozWDJwSVRVTVFmWUVJaXNELURjRHZncXh3WjRWS0hzUlhRdTJLc3h4cTIzQ25GcjhLMWdMRlJycU1LYjVXczBzSF9ma1ViYk5HaVhtbnJNdlBaYk9sRjdJaw?oc=5\" target=\"_blank\">Protect College Sports Act does not pass U.S. House</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font></li></ol>"
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxOb3VUMktCVWc0OVprUm13ZXdJWUtxTE1yZ3ZWS09MNHBfNlJpUXR1TlpQMHBUVEo0bVdLUkEteVd2NzljaS1SNjVGYW1sUHBMb2F2T3BTazRLd1Ywb18wNlMza19LcHV2ZnVYTFBTakxpOExVXzhkWDlmMTFiSkJtM1otXzQ4clItWWZ1d2drSEFzSWFkLXdaa3pRc0NpNlBmTUpSX3p1NzkxdVd3d1RvQXVyaDZXYXhTZF91aW42YkRkY28tNkJ3djNsLXRrUE56dzNpZXRNTVd5eVJQX0RtVTgtUXV0aVBjZlVoc011ZVVPWnc1Y0lZTDRDUERnS0NvZmhpRQ?oc=5\" target=\"_blank\">After 'Protect College Sports Act' bill suffers major blow, lawmakers strategizing on new approach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font></li><li><a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFVPdWozdjJzMzFYMV9XbmgzRzQ1bk9ndHVqZUxkOUd6WEJaN0dFTzdTMWprLTF3cVh5YURFejZBSWJHNDJZSnd4aHhCdmYyc3RjNkxSMVBoRFp1cVJMc1RjbkxKekRqNW1ucGNqeXR4MWVZY0hJQzNjUzFiRUo0T2dMVTBRNms?oc=5\" target=\"_blank\">College Sports Bill Falters in the House, Likely Sealing Its Fate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font></li><li><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEwzaDB6UTF5Q3R0ZDVHZk5XNVR6RFJfTW52MkJUSWQwS21MZ3lRcGhoM0FtU25TdUZjSVk5TjI2aDVFUWRhYXlpNnZySUliN3p0a2JfUTB4a3FMRXdtSlVBT3NER1VtRElnc3loY05zT2M5LThxVGR3UlFXemhfRkdNQlJhYXB3c2cyYURSZ1FSSDBf?oc=5\" target=\"_blank\">U.S. House votes against moving forward with Protect College Sports Act</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESPN</font></li></ol>"
     },
     {
-      "title": "Rams Could Target The 49ers' Replacement Right-Side Linemen - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTM0bVRUVXllUjR0VWF0QUNFZGlZdFZ0WWFWUThWQ2xwb2pXZzY5R190MG8taEZJYVlULTlValNiSFZSSUZCcVRRNF9FUHRzdXFmbEFNbnItb0V0aTFvNmZJd1RoQnV2UWlsOWFDVlllTWM3Y19fT2gtTkZqaFQ0YnVTRkFRYlppd0YycV9LbENNR2c2?oc=5",
+      "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034 - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3kyNlZ5QlFSZmU1Yi1qdWxfQ1NJZ2hGam5JZmxzRGstWEJ3R0pjSzE5MVRUZjFjSW1wSnVha1ZLTS1haUxXLVlqQ0MwWjBHYnoyUm9Wdlh5c3RqR2IxUFQ0MkpTOWhVUzluVmNmOE1aUnFjRnYtVktuMEY4V3dldlJJT3FLemxpN18yYThaRFV3d2tFYzFPMEpEQnRaeUJQMjVsQzc1SUFRaXFucnM2Sg?oc=5",
+      "source": "ESPN",
+      "published": "Fri, 11 Dec 2026 17:25:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3kyNlZ5QlFSZmU1Yi1qdWxfQ1NJZ2hGam5JZmxzRGstWEJ3R0pjSzE5MVRUZjFjSW1wSnVha1ZLTS1haUxXLVlqQ0MwWjBHYnoyUm9Wdlh5c3RqR2IxUFQ0MkpTOWhVUzluVmNmOE1aUnFjRnYtVktuMEY4V3dldlJJT3FLemxpN18yYThaRFV3d2tFYzFPMEpEQnRaeUJQMjVsQzc1SUFRaXFucnM2Sg?oc=5\" target=\"_blank\">AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESPN</font>"
+    },
+    {
+      "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTNORFBqTmVqenNEYlFqeVlxUzJzQldTM3lyNjZPSXZpUDFhN01XZlk0alQ0Q1lueERqYzNfQzl4c2xhTWdmcHVUVnFoSUZsM0ZNWFF4R255WVJvdEhHMGFXeUFWbEhFN3p3RWFDWDBYbUFxZmdYalFyZ2pWeWFsUjRGeHV0SkM5MnNjbVF6aC1TX2tmYXVkNTF1WFJvcXVPYkZpWTR2aG5JSkdBWVJkc9IBtgFBVV95cUxNeFNCd1UxV0VvTU5BcWd6N1JPYW4zbVU3YjlZcGZDVDl4RzhqZGxCZ19SYTNKTTE5dHdfZ2dZcWQ1cGxCN05NLVRSb1FobmctQmNCRURUUE1hLWNTMjBNcTcyWWJQd0NWSVI1MFZkM2p0WWFEdmRCallGWUpzcDBEY0cxRDBZV3FQMVJjaWxmb0lYOGFaRF9jUVFfQ0txak1henhhdDB1UHRnckc2ZlEweDItNDJMdw?oc=5",
+      "source": "Al Jazeera",
+      "published": "Fri, 11 Dec 2026 20:39:12 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTNORFBqTmVqenNEYlFqeVlxUzJzQldTM3lyNjZPSXZpUDFhN01XZlk0alQ0Q1lueERqYzNfQzl4c2xhTWdmcHVUVnFoSUZsM0ZNWFF4R255WVJvdEhHMGFXeUFWbEhFN3p3RWFDWDBYbUFxZmdYalFyZ2pWeWFsUjRGeHV0SkM5MnNjbVF6aC1TX2tmYXVkNTF1WFJvcXVPYkZpWTR2aG5JSkdBWVJkc9IBtgFBVV95cUxNeFNCd1UxV0VvTU5BcWd6N1JPYW4zbVU3YjlZcGZDVDl4RzhqZGxCZ19SYTNKTTE5dHdfZ2dZcWQ1cGxCN05NLVRSb1FobmctQmNCRURUUE1hLWNTMjBNcTcyWWJQd0NWSVI1MFZkM2p0WWFEdmRCallGWUpzcDBEY0cxRDBZV3FQMVJjaWxmb0lYOGFaRF9jUVFfQ0txak1henhhdDB1UHRnckc2ZlEweDItNDJMdw?oc=5\" target=\"_blank\">Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>"
+    },
+    {
+      "title": "2027 FIFA Women's World Cup: USWNT drawn with Philippines, Republic of Ireland, Sweden; Brazil faces New Zealand in opening match - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPV1Q0UzMzNmhmQXZKVVhUUjdQVDdMd0YxWDhwTENhZVZQS0VtSzh0VkhzN3hOaEJScXA1amNpVGg4M0E5dGEwTE5ZcWcxSVR6SWFGZFUyUG1Nbi0yUWJqTEwyZW1tZS02RlFGOXVkcWNsUTdBeURFcm1sY010WjJEU00tVmd0WXhCbXVvYV9teHN1MVR4c2xsSnFRZkpTUFZSSGFxREdFNW5GT2VJdS1ERE1CcGhHX2NjaTVKdVh6RURhWUxaaXJzRDQxdFRrdjRPMVBGX2ZjY2lXRVE3aExvR1JPWDNhNXR6bmhCTzZnUHdrOTlGcmNiZFhNOXduamVtUFgxOGFBSQ?oc=5",
       "source": "Yahoo Sports",
-      "published": "Fri, 11 Dec 2026 03:07:40 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTM0bVRUVXllUjR0VWF0QUNFZGlZdFZ0WWFWUThWQ2xwb2pXZzY5R190MG8taEZJYVlULTlValNiSFZSSUZCcVRRNF9FUHRzdXFmbEFNbnItb0V0aTFvNmZJd1RoQnV2UWlsOWFDVlllTWM3Y19fT2gtTkZqaFQ0YnVTRkFRYlppd0YycV9LbENNR2c2?oc=5\" target=\"_blank\">Rams Could Target The 49ers' Replacement Right-Side Linemen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>"
+      "published": "Fri, 11 Dec 2026 18:01:22 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxPV1Q0UzMzNmhmQXZKVVhUUjdQVDdMd0YxWDhwTENhZVZQS0VtSzh0VkhzN3hOaEJScXA1amNpVGg4M0E5dGEwTE5ZcWcxSVR6SWFGZFUyUG1Nbi0yUWJqTEwyZW1tZS02RlFGOXVkcWNsUTdBeURFcm1sY010WjJEU00tVmd0WXhCbXVvYV9teHN1MVR4c2xsSnFRZkpTUFZSSGFxREdFNW5GT2VJdS1ERE1CcGhHX2NjaTVKdVh6RURhWUxaaXJzRDQxdFRrdjRPMVBGX2ZjY2lXRVE3aExvR1JPWDNhNXR6bmhCTzZnUHdrOTlGcmNiZFhNOXduamVtUFgxOGFBSQ?oc=5\" target=\"_blank\">2027 FIFA Women's World Cup: USWNT drawn with Philippines, Republic of Ireland, Sweden; Brazil faces New Zealand in opening match</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>"
     },
     {
-      "title": "Recap: Sixers return from five-day break with blowout loss - NBC Sports Philadelphia",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFJGNXRBM1Q3N0NEYmtjU3QtMG5VN3VHSnVCcEQ0TWhNZDJTQnhFdDlqWnBHTkMtbVBYWWFVZ2EwTTVycTI1c3VLVE1USC1KbTBKV3FCYmYwQzYyRzNMT0FNenh2ejAwZkFUemVVdldBU055dTJKUGlQRWN1UFl1UDM1Vm5QbWxKdUU4cHM2UC1pUWRlOUdyN3l3NDQ2dHZfWG5HNVROS3puWDAtbU5reC1iUzhpQXVUYm5DOURyOHVsR2_SAcsBQVVfeXFMTjh0QmFmcmt0cXFYWU8zS3VaOFV0X0JfTUZsdm9fYWZMbnYyemFyNTgyY3hQRzhrRGZfc0QwUnFzUnhoaFU3T2QxN1l1ZlM5V1FlR2p2RUh0OExhanlkMC1ZY0QzY2ZwRHRxb3BpcTd5S1MzNmhWc2t1dVBtdEF1SlJjdUt4U0RnMVA4RGI4VXgxeGpXQTlYZmFIaHBTMU1lY1RyYzlVR0hXTDZsRGo2R3dmdWlkYkV5OTZZaVEzMzFCOTktX3lnb2JPcDQ?oc=5",
-      "source": "NBC Sports Philadelphia",
-      "published": "Fri, 11 Dec 2026 03:22:46 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFJGNXRBM1Q3N0NEYmtjU3QtMG5VN3VHSnVCcEQ0TWhNZDJTQnhFdDlqWnBHTkMtbVBYWWFVZ2EwTTVycTI1c3VLVE1USC1KbTBKV3FCYmYwQzYyRzNMT0FNenh2ejAwZkFUemVVdldBU055dTJKUGlQRWN1UFl1UDM1Vm5QbWxKdUU4cHM2UC1pUWRlOUdyN3l3NDQ2dHZfWG5HNVROS3puWDAtbU5reC1iUzhpQXVUYm5DOURyOHVsR2_SAcsBQVVfeXFMTjh0QmFmcmt0cXFYWU8zS3VaOFV0X0JfTUZsdm9fYWZMbnYyemFyNTgyY3hQRzhrRGZfc0QwUnFzUnhoaFU3T2QxN1l1ZlM5V1FlR2p2RUh0OExhanlkMC1ZY0QzY2ZwRHRxb3BpcTd5S1MzNmhWc2t1dVBtdEF1SlJjdUt4U0RnMVA4RGI4VXgxeGpXQTlYZmFIaHBTMU1lY1RyYzlVR0hXTDZsRGo2R3dmdWlkYkV5OTZZaVEzMzFCOTktX3lnb2JPcDQ?oc=5\" target=\"_blank\">Recap: Sixers return from five-day break with blowout loss</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Sports Philadelphia</font>"
+      "title": "USMNT defender Chris Richards calls for next national team coach to be American - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUFPMHVuVEQwdnRuZTc3MHV2YjZ0S0N0MmpLeWxwV1RaNUppZlJ0Y0JJZWtxM3J3Mjl6dUE3OTQyWHdUcW5YTXl2S3ZnS21CTGZnS0hKOVlYTXY2eTlzTmFlNHBIc2NfcnpVMTg3amVVdVdxcWpTbVhxSEc4ZlAzZVlqSXV6QVQtTnA0eVFjM1lUQQ?oc=5",
+      "source": "The New York Times",
+      "published": "Fri, 11 Dec 2026 21:08:15 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUFPMHVuVEQwdnRuZTc3MHV2YjZ0S0N0MmpLeWxwV1RaNUppZlJ0Y0JJZWtxM3J3Mjl6dUE3OTQyWHdUcW5YTXl2S3ZnS21CTGZnS0hKOVlYTXY2eTlzTmFlNHBIc2NfcnpVMTg3amVVdVdxcWpTbVhxSEc4ZlAzZVlqSXV6QVQtTnA0eVFjM1lUQQ?oc=5\" target=\"_blank\">USMNT defender Chris Richards calls for next national team coach to be American</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>"
     },
     {
-      "title": "Janis Moser with a Hit vs. Boston Bruins - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGFVWWpCVlBzNFp6c19jX1lRR2xVMGVWb2Y5RTVDdUx2d1E2elNZZjJUTGdDMEhPeGh6RUFkWTV6d3g4bmUydjBRYm0xQm0yajF2RkZpN2UtbTVjX2syWDBldVlkRnB5Q3lGc1EyVmFMN1RKcVZVZ2hiQzBJSnVHTnZmUzJoVUk?oc=5",
+      "title": "Penn State WR Koby Howard Makes Transfer Decision - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXpMWU9iWmZhSDdqd0llTEZ6YzNWdlVUQUhSTUtESXoySTAzZXR6Y0syTVdVUE9iaEpiM1ltdHY2MGlCbUduNWZlT19VRjVWTjdzT09RMkM1eVVmT09fcnk3cWZLWlQwdUhHUmIzOUVOeWRuYkRPWFZKby1BX3E3MHIxNm8tOTNoX3d5QmlqdE1ETUJXalE?oc=5",
       "source": "Yahoo Sports",
-      "published": "Fri, 11 Dec 2026 02:57:22 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGFVWWpCVlBzNFp6c19jX1lRR2xVMGVWb2Y5RTVDdUx2d1E2elNZZjJUTGdDMEhPeGh6RUFkWTV6d3g4bmUydjBRYm0xQm0yajF2RkZpN2UtbTVjX2syWDBldVlkRnB5Q3lGc1EyVmFMN1RKcVZVZ2hiQzBJSnVHTnZmUzJoVUk?oc=5\" target=\"_blank\">Janis Moser with a Hit vs. Boston Bruins</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>"
+      "published": "Fri, 11 Dec 2026 21:23:10 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXpMWU9iWmZhSDdqd0llTEZ6YzNWdlVUQUhSTUtESXoySTAzZXR6Y0syTVdVUE9iaEpiM1ltdHY2MGlCbUduNWZlT19VRjVWTjdzT09RMkM1eVVmT09fcnk3cWZLWlQwdUhHUmIzOUVOeWRuYkRPWFZKby1BX3E3MHIxNm8tOTNoX3d5QmlqdE1ETUJXalE?oc=5\" target=\"_blank\">Penn State WR Koby Howard Makes Transfer Decision</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>"
     },
     {
-      "title": "Zaire Wade, son of Dwyane Wade, charged with attempted murder, animal cruelty, per reports - CBS Sports",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWx3V0FmNHFfS2dETVd3LXFDakxtenVJTWRPazR6eVhHX2o1ejhtWk40MjJfcnM4ZXFWT0U2bHV1THRtNlVTWXhScmVmaXRuRWhlekhJeXktT2xOSXpvQ1d4VzFJc0xPMjhZQ0pKSnk1TFFaeEtLRlFVZm5HUG5oQzBDMTdqZkFlR1ZuRVFRSTBpQXkzM3RiWWVKNXhIWlE?oc=5",
+      "title": "London Knights Ink Top USHL Forward Evan Malkhassian - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWJnaGlWRjJWam5TdERlemExQzhpdWYyY2YyTVFUekU0R2tpOTZ3UGtYZm54QnVkMzJ6aEg4cWx1bWM2aW9zY0hQLXp3T0h3SWx3T1NiMkNTWXp2TzRaWFkzNzFrVkFCTURpOXpwR1FUQ19uNFhBdkNCeW5WWWQtaXJBVFI1ZXhnS0hQRmxZSzdTNG9sRnc?oc=5",
+      "source": "Yahoo Sports",
+      "published": "Fri, 11 Dec 2026 20:58:04 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWJnaGlWRjJWam5TdERlemExQzhpdWYyY2YyTVFUekU0R2tpOTZ3UGtYZm54QnVkMzJ6aEg4cWx1bWM2aW9zY0hQLXp3T0h3SWx3T1NiMkNTWXp2TzRaWFkzNzFrVkFCTURpOXpwR1FUQ19uNFhBdkNCeW5WWWQtaXJBVFI1ZXhnS0hQRmxZSzdTNG9sRnc?oc=5\" target=\"_blank\">London Knights Ink Top USHL Forward Evan Malkhassian</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>"
+    },
+    {
+      "title": "Jake Dickert will not coach in CFP: Wake Forest AD nixes coach's plan to stay after taking Michigan job - CBS Sports",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGxhNVRXQ016UTJlMFVGQ2dBOUFtUGhqeTdVTGRzbHJyd1ktR1VfdWJSQnpwdHdKVHRoQnZCS280NlpmYTlfMnVhMXVrX1RXeTlWSE9JUll5M3Ztc0RVenBnd0ZSeXNiYnlERDE2ejBtVlZHdzFHeEY4YTBla09QNE5mOVRVZl8tVXE5WWg3eE9Ybk15SEo4Y0stUHh5c0dWR1NhRmo3bU9GTzJhNHFscjVfZlk?oc=5",
       "source": "CBS Sports",
-      "published": "Fri, 11 Dec 2026 01:00:14 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWx3V0FmNHFfS2dETVd3LXFDakxtenVJTWRPazR6eVhHX2o1ejhtWk40MjJfcnM4ZXFWT0U2bHV1THRtNlVTWXhScmVmaXRuRWhlekhJeXktT2xOSXpvQ1d4VzFJc0xPMjhZQ0pKSnk1TFFaeEtLRlFVZm5HUG5oQzBDMTdqZkFlR1ZuRVFRSTBpQXkzM3RiWWVKNXhIWlE?oc=5\" target=\"_blank\">Zaire Wade, son of Dwyane Wade, charged with attempted murder, animal cruelty, per reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS Sports</font>"
+      "published": "Fri, 11 Dec 2026 17:14:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGxhNVRXQ016UTJlMFVGQ2dBOUFtUGhqeTdVTGRzbHJyd1ktR1VfdWJSQnpwdHdKVHRoQnZCS280NlpmYTlfMnVhMXVrX1RXeTlWSE9JUll5M3Ztc0RVenBnd0ZSeXNiYnlERDE2ejBtVlZHdzFHeEY4YTBla09QNE5mOVRVZl8tVXE5WWg3eE9Ybk15SEo4Y0stUHh5c0dWR1NhRmo3bU9GTzJhNHFscjVfZlk?oc=5\" target=\"_blank\">Jake Dickert will not coach in CFP: Wake Forest AD nixes coach's plan to stay after taking Michigan job</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS Sports</font>"
     },
     {
-      "title": "Judge temporarily blocks Prop 134, transgender sports law passed by voters - Colorado Public Radio",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV29BS0NLTXZzMzhqdkpKc2V6UHJMbFhZYVVpVmJ1MWhRUkx2elhEY3JqM2pBM1k5U2t0Zm9Ec0M5WjJweGVvblV5MU1wdmc0V0NLZFNvOVVkMVFqbHV2dXpXTExyd2NqLUR6WW1zSlJUTDcxb0hGdnozN3BCc1d0NkxwSDBRSTJkd3pN?oc=5",
-      "source": "Colorado Public Radio",
-      "published": "Thu, 10 Dec 2026 22:52:12 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV29BS0NLTXZzMzhqdkpKc2V6UHJMbFhZYVVpVmJ1MWhRUkx2elhEY3JqM2pBM1k5U2t0Zm9Ec0M5WjJweGVvblV5MU1wdmc0V0NLZFNvOVVkMVFqbHV2dXpXTExyd2NqLUR6WW1zSlJUTDcxb0hGdnozN3BCc1d0NkxwSDBRSTJkd3pN?oc=5\" target=\"_blank\">Judge temporarily blocks Prop 134, transgender sports law passed by voters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Colorado Public Radio</font>"
+      "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in - NPR",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95QTlWQUkxeW92bUxkVkl4Q3NXT0pWWUFkVkpMYkJ0cGhhOXdoOFRkeHpldkl1amVJZm9tQldqRXJQMDJ2bmswXzB4NzhBOWJJNzJ6V0daeThBeVBQNzBSUmFBdlhXZ25jcWhKVkFVU3J3dVE?oc=5",
+      "source": "NPR",
+      "published": "Fri, 11 Dec 2026 19:02:25 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE95QTlWQUkxeW92bUxkVkl4Q3NXT0pWWUFkVkpMYkJ0cGhhOXdoOFRkeHpldkl1amVJZm9tQldqRXJQMDJ2bmswXzB4NzhBOWJJNzJ6V0daeThBeVBQNzBSUmFBdlhXZ25jcWhKVkFVU3J3dVE?oc=5\" target=\"_blank\">Sports romance is scoring big right now — and real-life teams are trying to cash in</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>"
     },
     {
-      "title": "Judge halts enforcement of transgender sports ban passed by Colorado voters - AP News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkl5UFZXMXh0dE13SUtUZU1tcmt4V1B5azZNcGdMdzN6TkJtcDJDNXlSR1RyTXRzemUxdDFuTFM4MjhySUE5SjU2TFBoY3o5Q0tYa2ZzZk1kNnF0NlVHX3NiQ3BOTGhoZi1sdkpYalZ4amhTUXBSZXN3eTVBRlZrNll1SjJtcUZZeUhYTW5ERkpjeXZGaHpwdDNPV1VhelpieHhtMA?oc=5",
-      "source": "AP News",
-      "published": "Fri, 11 Dec 2026 02:59:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxObkl5UFZXMXh0dE13SUtUZU1tcmt4V1B5azZNcGdMdzN6TkJtcDJDNXlSR1RyTXRzemUxdDFuTFM4MjhySUE5SjU2TFBoY3o5Q0tYa2ZzZk1kNnF0NlVHX3NiQ3BOTGhoZi1sdkpYalZ4amhTUXBSZXN3eTVBRlZrNll1SjJtcUZZeUhYTW5ERkpjeXZGaHpwdDNPV1VhelpieHhtMA?oc=5\" target=\"_blank\">Judge halts enforcement of transgender sports ban passed by Colorado voters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>"
-    },
-    {
-      "title": "Judge temporarily blocks implementation of Proposition 134 - Denver Gazette",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMEpvS3ZZZk9pdmEzWmJkb1VSQkd6QzJmMkQxeVI0cnoxdmRIYUtKS19lOW54aERmN2FVb2Z2YzhqQUxxMjZNSnJXRlVGOGtmRE4wcWNnVUJ0bnpxdld6RUJZNzcwZGYwQ2dlSXI1SE9xandjWmprRnNwN0pmSmpHUXZnelhPaEpmODE2c3pHdUw2dzl4MmNZbU4zUmpOUGF0?oc=5",
-      "source": "Denver Gazette",
-      "published": "Thu, 10 Dec 2026 21:30:15 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNMEpvS3ZZZk9pdmEzWmJkb1VSQkd6QzJmMkQxeVI0cnoxdmRIYUtKS19lOW54aERmN2FVb2Z2YzhqQUxxMjZNSnJXRlVGOGtmRE4wcWNnVUJ0bnpxdld6RUJZNzcwZGYwQ2dlSXI1SE9xandjWmprRnNwN0pmSmpHUXZnelhPaEpmODE2c3pHdUw2dzl4MmNZbU4zUmpOUGF0?oc=5\" target=\"_blank\">Judge temporarily blocks implementation of Proposition 134</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Denver Gazette</font>"
+      "title": "Judge halts enforcement of transgender sports ban passed by Colorado voters - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN295Q3owTktFS1prWW1JR1JPQ3hVa3VfMDJCaFNwV2JZNGR0bWZEX2szX3IxUDh4XzRjUEVmdFlaOHA4eUhqUzB0NXoyUkdncDZVTXpVRFg0cXlQNWdaQ1ZSSURVRDRoUWoxN3pWbHVfdDBCX0FqUUpMTV9uWGppSnM3Y2FRNHpwWHZ2ODh3aGFDQkk4OU9RclF5dVNlVEc2M0pTUXdmZG7SAa4BQVVfeXFMTi0tejlmelN0UlNacmo0TmowdTNZR3ptUE9IMzZyVjNxaDBYYnhNZEZPb1ZFYkN4ZzNiSHd4RUY1NjU2U3ZYTWJwWnU1SFZDaE5fMUhaMklST1FmVWVEU2QwVHU2Wm1QRm43VVVBNngwS29xRUJTS2tPMV92ZS14S21wY1FaZ3JyWTY2ZjhTVGdGN25DNmJIbkcxR1ZvOTZWVjU2bUJDUzh2Z1VrZHpB?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Fri, 11 Dec 2026 08:36:09 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN295Q3owTktFS1prWW1JR1JPQ3hVa3VfMDJCaFNwV2JZNGR0bWZEX2szX3IxUDh4XzRjUEVmdFlaOHA4eUhqUzB0NXoyUkdncDZVTXpVRFg0cXlQNWdaQ1ZSSURVRDRoUWoxN3pWbHVfdDBCX0FqUUpMTV9uWGppSnM3Y2FRNHpwWHZ2ODh3aGFDQkk4OU9RclF5dVNlVEc2M0pTUXdmZG7SAa4BQVVfeXFMTi0tejlmelN0UlNacmo0TmowdTNZR3ptUE9IMzZyVjNxaDBYYnhNZEZPb1ZFYkN4ZzNiSHd4RUY1NjU2U3ZYTWJwWnU1SFZDaE5fMUhaMklST1FmVWVEU2QwVHU2Wm1QRm43VVVBNngwS29xRUJTS2tPMV92ZS14S21wY1FaZ3JyWTY2ZjhTVGdGN25DNmJIbkcxR1ZvOTZWVjU2bUJDUzh2Z1VrZHpB?oc=5\" target=\"_blank\">Judge halts enforcement of transgender sports ban passed by Colorado voters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>"
     },
     {
       "title": "BYU's Frozen Field Undergoing Testing For CFP First-Round Game vs. Indiana - FOX Sports",
@@ -206,105 +220,70 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNcnlvZmJyTV8wTlVCaGs3UU9HT0Eycm9TNXdhamF5ZEVLazIyekM1TVpKb1lLM29DOHRPRmx0S3E2anBWQmtSNU9rck9pR2dVQlVxX2NXczd3bkJNRDAzSTU1Z0QwY05JQmpGU29MeUVCQjJFaEphZFRCTjVuZkVKbFc2WkwwdXc2eUVpV2ZJSG8xUzRXV1NGNDQtQdIBmwFBVV95cUxNOXUwZ1VDcEVBcDRYcnFjU0NtaXM1WTlPTU1tTUdvOG03UjRHbG9xekxja3dvMHBOMF9YOTJROU1DRENienVfdkpQTEtRbjY5djZGZWwtSVpxQTVqRDAxNXRzOURjX2g4d29MYzloTXpVaHlNZGhKZUtsOVFHSzVwRWpYZF8xRmZGOWFfak92ZjNNaENEdzZJQWhaVQ?oc=5\" target=\"_blank\">BYU's Frozen Field Undergoing Testing For CFP First-Round Game vs. Indiana</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX Sports</font>"
     },
     {
-      "title": "Beat: Jahmyr Gibbs (ankle) misses another practice - NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXUxZzB2enZ5UEgwSTNwbE5RR1I0TkU5elB3bHV0U3F0eE1iTXU4WTNZZ3NBM1UxMXY3Z09Xc09sODRpcmUzN0RxblpubDVxWG9KZjFWWW90UTZsTGFzRUEzbm1rb0FJaEh5ckhuWjl0a2MzTWU3LXNBRWR6UDQ4NlRmaFd1NXdlcVU5eHVDa2xMZVV2S3JHdDZHbXlPNDQwZlRxNTVweWZGdGhfRmlBUFl6MA?oc=5",
-      "source": "NBC Sports",
-      "published": "Thu, 10 Dec 2026 23:18:09 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXUxZzB2enZ5UEgwSTNwbE5RR1I0TkU5elB3bHV0U3F0eE1iTXU4WTNZZ3NBM1UxMXY3Z09Xc09sODRpcmUzN0RxblpubDVxWG9KZjFWWW90UTZsTGFzRUEzbm1rb0FJaEh5ckhuWjl0a2MzTWU3LXNBRWR6UDQ4NlRmaFd1NXdlcVU5eHVDa2xMZVV2S3JHdDZHbXlPNDQwZlRxNTVweWZGdGhfRmlBUFl6MA?oc=5\" target=\"_blank\">Beat: Jahmyr Gibbs (ankle) misses another practice</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Sports</font>"
-    },
-    {
-      "title": "Former NBA star Malik Beasley pleads guilty in sports betting case - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JaHRQVHZwcUN1cGE4UFIwMHEwYU9WRG5nQXNPSEV0MVJGdE1LdGRNYS16WURMVzRlX0Vqa0lHNVlrTi15NVhTcnRweU55V3dWdnZkM01QeEdacjA?oc=5",
-      "source": "BBC",
-      "published": "Wed, 09 Dec 2026 20:57:24 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JaHRQVHZwcUN1cGE4UFIwMHEwYU9WRG5nQXNPSEV0MVJGdE1LdGRNYS16WURMVzRlX0Vqa0lHNVlrTi15NVhTcnRweU55V3dWdnZkM01QeEdacjA?oc=5\" target=\"_blank\">Former NBA star Malik Beasley pleads guilty in sports betting case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>"
-    },
-    {
-      "title": "Indiana football: Three Hoosiers named 2026 All-Americans by CBS Sports, The Athletic - 247Sports",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYkhNS2ZpNENqYnJCSTVvakFjT1FEMW1paGdzTUVjZDBQVmtGRGV1Qnk1TE5KLTJzS3JmcVF4bGhReS1NcVpGaVdyV1ZKRmd0Njk5Vmt3MzBCY0dFaW5YYkNtNzJVNC1ld19oa3RvRnhNemlqOXdTQTJZT3hSaHR2c1JtUFZYS3hmVmpwWGpmTUJkTEwzVF9iY3ZFbHJlT2lhT0tiWkZrZUdrQk93NFZwUlFBTklxdGx0c1k1QURhUnRWVWh4bzVkNUdpRVY3cHFxejhKaUoxYjVWbHBQRHN2X19yY1lqV3Qxamdud2hXQUZiYUtyT081SHNWdmJSeGR1WjVqSlktQnljMVFpM3ltaA?oc=5",
-      "source": "247Sports",
-      "published": "Thu, 10 Dec 2026 13:19:33 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxNYkhNS2ZpNENqYnJCSTVvakFjT1FEMW1paGdzTUVjZDBQVmtGRGV1Qnk1TE5KLTJzS3JmcVF4bGhReS1NcVpGaVdyV1ZKRmd0Njk5Vmt3MzBCY0dFaW5YYkNtNzJVNC1ld19oa3RvRnhNemlqOXdTQTJZT3hSaHR2c1JtUFZYS3hmVmpwWGpmTUJkTEwzVF9iY3ZFbHJlT2lhT0tiWkZrZUdrQk93NFZwUlFBTklxdGx0c1k1QURhUnRWVWh4bzVkNUdpRVY3cHFxejhKaUoxYjVWbHBQRHN2X19yY1lqV3Qxamdud2hXQUZiYUtyT081SHNWdmJSeGR1WjVqSlktQnljMVFpM3ltaA?oc=5\" target=\"_blank\">Indiana football: Three Hoosiers named 2026 All-Americans by CBS Sports, The Athletic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">247Sports</font>"
-    },
-    {
-      "title": "Protect College Sports Act stalls in House, another blow to plea for Congressional help - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXE2enBuS1Y2TVpOZzh4SGlieFItN042N0pUaGtrbUdXX0dMUUpzd0hxNHVhOVROQXFMeGlDbW5teFpaMUZyV2NQWm03dlJKaUJSVnlQVVJXNVVZbE41VTNtbk0wamxkUzVtZ0ZHNFA5Uk5QRlhZWHZSVWJoOHk0X3BaM2pLTXVteGN2RFhxSXRlSG96RlJPekxqaDU?oc=5",
-      "source": "The New York Times",
-      "published": "Thu, 10 Dec 2026 22:47:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXE2enBuS1Y2TVpOZzh4SGlieFItN042N0pUaGtrbUdXX0dMUUpzd0hxNHVhOVROQXFMeGlDbW5teFpaMUZyV2NQWm03dlJKaUJSVnlQVVJXNVVZbE41VTNtbk0wamxkUzVtZ0ZHNFA5Uk5QRlhZWHZSVWJoOHk0X3BaM2pLTXVteGN2RFhxSXRlSG96RlJPekxqaDU?oc=5\" target=\"_blank\">Protect College Sports Act stalls in House, another blow to plea for Congressional help</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>"
-    },
-    {
-      "title": "House blocks Trump-backed legislation aiming to overhaul college sports - PBS",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVVwUmw3TThKaFh5SUU3bVdtZkdhb3QwR1ZVMTN6MnhZb1RWZ1lDSmhBTDFKQTNVcTd2OW5hRWJVcHVFZ1NaN0pqd1pPODZfTnBfenpaX25Wallzb3BrNExnXzJZc0tYNThzZGlpX1FtTlJablo4aXpoM1NMeC1KTVFhVlVGWmJpTXU5MWZLb2ppNEdjRmtLRlBRYU0tdnZGbnBWNHFaOXNPMmhXRnc?oc=5",
-      "source": "PBS",
-      "published": "Thu, 10 Dec 2026 21:48:59 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVVwUmw3TThKaFh5SUU3bVdtZkdhb3QwR1ZVMTN6MnhZb1RWZ1lDSmhBTDFKQTNVcTd2OW5hRWJVcHVFZ1NaN0pqd1pPODZfTnBfenpaX25Wallzb3BrNExnXzJZc0tYNThzZGlpX1FtTlJablo4aXpoM1NMeC1KTVFhVlVGWmJpTXU5MWZLb2ppNEdjRmtLRlBRYU0tdnZGbnBWNHFaOXNPMmhXRnc?oc=5\" target=\"_blank\">House blocks Trump-backed legislation aiming to overhaul college sports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>"
-    },
-    {
-      "title": "Jesse Legree Named CBS Sports National Freshman Of The Year - Oregon State University Athletics",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFFjNTkxNzFBY3lvSWhMcmRRTzM1ZDAxWFNRRElxSmdmQ3J6SWZZNWdab0VrS1ZVWWVJRFRjWDFJWHRnaDQ2OTQteE9zcndwQWRkdWdTRk1pc3Nkbm91MDU0dWFlSm9MTWpUTms1UXBhcjZHYlJCVllTbUEwVWNmVzRyZzE3Ukc0ME9qZDU1ZlAwRzN0VXNQM1pzVHRyeDZnWmp3MFhObmdLaHc?oc=5",
-      "source": "Oregon State University Athletics",
-      "published": "Thu, 10 Dec 2026 23:12:42 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFFjNTkxNzFBY3lvSWhMcmRRTzM1ZDAxWFNRRElxSmdmQ3J6SWZZNWdab0VrS1ZVWWVJRFRjWDFJWHRnaDQ2OTQteE9zcndwQWRkdWdTRk1pc3Nkbm91MDU0dWFlSm9MTWpUTms1UXBhcjZHYlJCVllTbUEwVWNmVzRyZzE3Ukc0ME9qZDU1ZlAwRzN0VXNQM1pzVHRyeDZnWmp3MFhObmdLaHc?oc=5\" target=\"_blank\">Jesse Legree Named CBS Sports National Freshman Of The Year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Oregon State University Athletics</font>"
-    },
-    {
-      "title": "House fails to advance sweeping overhaul of college sports after some Republicans break ranks - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVA4d2JxTE1nRHdTZ2FlT3VhaVJIbDZNdldjOGJPZ2xKdE9oMFNwSFZybV8ydFk0WHNmdjBERU5rY0hyLUJnaW54UW5GOUh2LVpPUjUtOFNqTi02dU9Cd1VEN1ZNUElMamtWazJER1RaU1F0YTMyQXluM1Y0azhFRktkYw?oc=5",
-      "source": "CBS News",
-      "published": "Thu, 10 Dec 2026 20:26:15 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxObVA4d2JxTE1nRHdTZ2FlT3VhaVJIbDZNdldjOGJPZ2xKdE9oMFNwSFZybV8ydFk0WHNmdjBERU5rY0hyLUJnaW54UW5GOUh2LVpPUjUtOFNqTi02dU9Cd1VEN1ZNUElMamtWazJER1RaU1F0YTMyQXluM1Y0azhFRktkYw?oc=5\" target=\"_blank\">House fails to advance sweeping overhaul of college sports after some Republicans break ranks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>"
-    },
-    {
-      "title": "House kills college sports NIL bill, dealing blow to NCAA and Trump - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT1JGbnVualJMWGxTU3NvcUdGb2lXN0ZOTGZVS1gtWmYwMWg4Vm5aQXVSM1F6aHF6cTJYeWhmNjYtRl9PajltWFpsYWlzLXQ2MWRoTk9SeWZ2aUNhNnMzd1ZGNXJITGxCOVA5S3dCNGkwR2Znd0JncndJLUU4NHBEZkxxRVdSS2ZTZTdwbHNYeTBfQXfSAZgBQVVfeXFMT2xYVTdPM0JTT29LeUZqODdKWFdTRml3RlM2Q3JkVVJPbE4tV3V0RjcwTS1RWW52ZWlPeV9Nb3JKU2M1blJZVW9PYjg2Y1RTcGNOT2ttbG13bllNQV80WW05eTZLdndkeDNBSWF1MGlrV0hTOUFwS1NDal9BUGpUaW81ZlhkNFd5aG1pcUtISHUyWHNCUUNxUno?oc=5",
+      "title": "Jeffries blasts Wake Forest coach for departure, criticizes college sports bill - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkloX21hOUFiOUFtemEtNWxINWFXbUVUZm1McFNQNnFSSERQZ3VDVEhvWVZ2cHhpUmFtaWs4MGZxVkZscEJtYU00RzN4azBfcFltUnFyYWJVaEotMGJaeDVMNjB0MFprMGNzZU91UHZBaE85Zy1jcXlvVV9TMFhOaGpFS2NjanByemfSAY8BQVVfeXFMTW5nbThZQ3VNa3dvb2RGU1F2VWsyemFKZ1YwM0FjRjJ6VF81LXFJWGZFdmFQNk9NZjYyeHNGUnlmVWoxZ3d5VWVzTDlQSWtpUTdTV1lrS2VUT3NoWDdzQ2NRb29qVGZJeUllMENpTWl2RVE2Um56Tm90Z0haWFBJRjVydW1jSXcxbXc1TFFxQ2M?oc=5",
       "source": "The Hill",
-      "published": "Thu, 10 Dec 2026 20:15:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQT1JGbnVualJMWGxTU3NvcUdGb2lXN0ZOTGZVS1gtWmYwMWg4Vm5aQXVSM1F6aHF6cTJYeWhmNjYtRl9PajltWFpsYWlzLXQ2MWRoTk9SeWZ2aUNhNnMzd1ZGNXJITGxCOVA5S3dCNGkwR2Znd0JncndJLUU4NHBEZkxxRVdSS2ZTZTdwbHNYeTBfQXfSAZgBQVVfeXFMT2xYVTdPM0JTT29LeUZqODdKWFdTRml3RlM2Q3JkVVJPbE4tV3V0RjcwTS1RWW52ZWlPeV9Nb3JKU2M1blJZVW9PYjg2Y1RTcGNOT2ttbG13bllNQV80WW05eTZLdndkeDNBSWF1MGlrV0hTOUFwS1NDal9BUGpUaW81ZlhkNFd5aG1pcUtISHUyWHNCUUNxUno?oc=5\" target=\"_blank\">House kills college sports NIL bill, dealing blow to NCAA and Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>"
+      "published": "Fri, 11 Dec 2026 17:44:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkloX21hOUFiOUFtemEtNWxINWFXbUVUZm1McFNQNnFSSERQZ3VDVEhvWVZ2cHhpUmFtaWs4MGZxVkZscEJtYU00RzN4azBfcFltUnFyYWJVaEotMGJaeDVMNjB0MFprMGNzZU91UHZBaE85Zy1jcXlvVV9TMFhOaGpFS2NjanByemfSAY8BQVVfeXFMTW5nbThZQ3VNa3dvb2RGU1F2VWsyemFKZ1YwM0FjRjJ6VF81LXFJWGZFdmFQNk9NZjYyeHNGUnlmVWoxZ3d5VWVzTDlQSWtpUTdTV1lrS2VUT3NoWDdzQ2NRb29qVGZJeUllMENpTWl2RVE2Um56Tm90Z0haWFBJRjVydW1jSXcxbXc1TFFxQ2M?oc=5\" target=\"_blank\">Jeffries blasts Wake Forest coach for departure, criticizes college sports bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>"
+    },
+    {
+      "title": "Champions Blue Board Reviews Updated Vision for Sports and Entertainment District, Kroger Field Enhancements - UKAthletics",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaU1PcmJBTV9TdW1PWEFhV2M1YTAzcUVYa3BkS1E0cWh0M0w1Zm9ZNU4yZnFHR245RWQwNDN3SEFFOHFEVnY1UmtfV01CZC16alhKN0I5X2RYWHBYX1ZLVTV6ZDcwbjNlTmwxRG91WjhfaVhYdjFNX0dhczdMM2QwMERxYXdVNDhBTHAtcEpTM0NxLXF4UU51STRaMkRWd1Vfc25vOTVwYnRheVZDbDN5T1hOcGZQUGE0eG01VjRvOXNMVVI5Z3RlaU5TeE9VVTNIZjFaM0NXMDhQS1ZBUHZudnln?oc=5",
+      "source": "UKAthletics",
+      "published": "Fri, 11 Dec 2026 18:00:58 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaU1PcmJBTV9TdW1PWEFhV2M1YTAzcUVYa3BkS1E0cWh0M0w1Zm9ZNU4yZnFHR245RWQwNDN3SEFFOHFEVnY1UmtfV01CZC16alhKN0I5X2RYWHBYX1ZLVTV6ZDcwbjNlTmwxRG91WjhfaVhYdjFNX0dhczdMM2QwMERxYXdVNDhBTHAtcEpTM0NxLXF4UU51STRaMkRWd1Vfc25vOTVwYnRheVZDbDN5T1hOcGZQUGE0eG01VjRvOXNMVVI5Z3RlaU5TeE9VVTNIZjFaM0NXMDhQS1ZBUHZudnln?oc=5\" target=\"_blank\">Champions Blue Board Reviews Updated Vision for Sports and Entertainment District, Kroger Field Enhancements</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UKAthletics</font>"
+    },
+    {
+      "title": "KSU graduate credits confidence and experience for launching sports career - Kennesaw State University",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekNGT25jYUkxWXMwOEcwa29HNVg0WWoyVnZUZ3hfa0ZtZ0FRTldfQ05yOG9DTjBqS0ZVRFMyNFBkTlZKWGt4TUxreU55eW96cXZYc0x2UHlTYjVOR2lIR3pCUENldDF5d2FJcmZkVHFmQWRJLW11ODI3LTJidVZHZTJZQVVxbTVYZkhkSHVlZWRlTVBrU3htQ0k1NnhTdzg?oc=5",
+      "source": "Kennesaw State University",
+      "published": "Fri, 11 Dec 2026 14:05:57 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPekNGT25jYUkxWXMwOEcwa29HNVg0WWoyVnZUZ3hfa0ZtZ0FRTldfQ05yOG9DTjBqS0ZVRFMyNFBkTlZKWGt4TUxreU55eW96cXZYc0x2UHlTYjVOR2lIR3pCUENldDF5d2FJcmZkVHFmQWRJLW11ODI3LTJidVZHZTJZQVVxbTVYZkhkSHVlZWRlTVBrU3htQ0k1NnhTdzg?oc=5\" target=\"_blank\">KSU graduate credits confidence and experience for launching sports career</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kennesaw State University</font>"
+    },
+    {
+      "title": "Connections: Sports Edition today: Hints and answers for Dec. 11, 2026, puzzle No. 809 - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2V2aVV3OFVEQl9oUkhKdWc3ZDA5ckpFQ3ptMU9mRlA0S1FBY181WlcwWnhEZVR1cVhFeHpNdktfYWpITGl6VzdHbFNXUmZNN1NUOVZreFlPcmlzdm9HT3dBdTJKRGR1VWtPa1k3dnhWME9IM1FHVjQtRVk0UmJXMkpMMzV6dVJQVHF5UFNvYkt4NXhBdWdaekZiVEtmcFNLVlJfZDlKTng?oc=5",
+      "source": "The New York Times",
+      "published": "Fri, 11 Dec 2026 05:10:45 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2V2aVV3OFVEQl9oUkhKdWc3ZDA5ckpFQ3ptMU9mRlA0S1FBY181WlcwWnhEZVR1cVhFeHpNdktfYWpITGl6VzdHbFNXUmZNN1NUOVZreFlPcmlzdm9HT3dBdTJKRGR1VWtPa1k3dnhWME9IM1FHVjQtRVk0UmJXMkpMMzV6dVJQVHF5UFNvYkt4NXhBdWdaekZiVEtmcFNLVlJfZDlKTng?oc=5\" target=\"_blank\">Connections: Sports Edition today: Hints and answers for Dec. 11, 2026, puzzle No. 809</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>"
+    },
+    {
+      "title": "Watson Receives Promotion to Sports Performance Coach - Sports News from Washington University in St. Louis",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX0RyaG12OTVXTHlBTHRNeU5nZkZ2YzhCbDROQlMyUXNucVRUaVpONnhwc2NJQi1PWlpDWlJPRmV5OC1RY1ZkQWVURUJObWZVekkxS0ZuZnNub2xtclh5anlFcWs4TWF6ZWVzcVVLNVZ2cUt1Q3Y1eUh6UnVOanV4QUlHU283Z3dNNVhZTTE3OFpIWWZRSTRTQU4xUHFkMmFXNjlONmdCanRTNHdQY1hONHdEOW1nNzg2ZGc?oc=5",
+      "source": "Sports News from Washington University in St. Louis",
+      "published": "Fri, 11 Dec 2026 16:05:06 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPX0RyaG12OTVXTHlBTHRNeU5nZkZ2YzhCbDROQlMyUXNucVRUaVpONnhwc2NJQi1PWlpDWlJPRmV5OC1RY1ZkQWVURUJObWZVekkxS0ZuZnNub2xtclh5anlFcWs4TWF6ZWVzcVVLNVZ2cUt1Q3Y1eUh6UnVOanV4QUlHU283Z3dNNVhZTTE3OFpIWWZRSTRTQU4xUHFkMmFXNjlONmdCanRTNHdQY1hONHdEOW1nNzg2ZGc?oc=5\" target=\"_blank\">Watson Receives Promotion to Sports Performance Coach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sports News from Washington University in St. Louis</font>"
     },
     {
       "title": "Some Republicans join House Dems stopping college sports bill at goal line - Roll Call",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemh4WHhIZnptV2liZkx0elZuSC16c2R0SXNsc1JmRmMwWkYzUjFiSnd6YS1VdlNmMU11TkMyQ21Qb2lFR3NtSDUxbi14N0dSN1ZweUZsWURldFBFSmNWSHRGRkdqQ1d3eWpJcXVjRU1FRDRuUk12TEduS1haRGVBN0k2Q0ZOTWdvYUxxSFNVSld1Ujh3ZmdlS1Y5b0Y0MWFNdWlaaWs1aUFMZUJrb0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSm1zWGJGSXcxdUNRZFhFTHhnOFlNMGpCVzJKZzBaN1pnS3Zya1p1RXkwZTkyNkhEZ0tPRG55NWtFeTYyTVptcDBhSzBZUGJoWUZlWlB5anJGQkZmLUFxZjZ0NXUxWU1YYkRLVVZZUG00SXQ0b3RaWnMtaEZFUmlfUllHM19memRRbW82c1ZPM3VDUGhJMTE4Zm10YWlESVBhdDVFZm1tYWR0dDRQWW9n?oc=5",
       "source": "Roll Call",
-      "published": "Thu, 10 Dec 2026 20:22:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOemh4WHhIZnptV2liZkx0elZuSC16c2R0SXNsc1JmRmMwWkYzUjFiSnd6YS1VdlNmMU11TkMyQ21Qb2lFR3NtSDUxbi14N0dSN1ZweUZsWURldFBFSmNWSHRGRkdqQ1d3eWpJcXVjRU1FRDRuUk12TEduS1haRGVBN0k2Q0ZOTWdvYUxxSFNVSld1Ujh3ZmdlS1Y5b0Y0MWFNdWlaaWs1aUFMZUJrb0E?oc=5\" target=\"_blank\">Some Republicans join House Dems stopping college sports bill at goal line</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roll Call</font>"
+      "published": "Thu, 10 Dec 2026 23:18:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQSm1zWGJGSXcxdUNRZFhFTHhnOFlNMGpCVzJKZzBaN1pnS3Zya1p1RXkwZTkyNkhEZ0tPRG55NWtFeTYyTVptcDBhSzBZUGJoWUZlWlB5anJGQkZmLUFxZjZ0NXUxWU1YYkRLVVZZUG00SXQ0b3RaWnMtaEZFUmlfUllHM19memRRbW82c1ZPM3VDUGhJMTE4Zm10YWlESVBhdDVFZm1tYWR0dDRQWW9n?oc=5\" target=\"_blank\">Some Republicans join House Dems stopping college sports bill at goal line</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roll Call</font>"
     },
     {
-      "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining - NPR",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOElCQlBOLUQ2VmFwUXI2eUZoLUFuYXJ2ZGQ3aXFfaDRJUThjRGxSTXhlZWhBNi00Y1JiZnNfS0I1Z2tzZDdJZElpdnVrUkVXR0FnRERhUTExRFp5amJWcmpqOHhJTVRsSVJ3NmdHZ3EwLXp5ZWRkSVZJQV83VzNfZ1N5Y3QtN3JFOS1YdFRCSQ?oc=5",
-      "source": "NPR",
-      "published": "Thu, 10 Dec 2026 17:26:38 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOOElCQlBOLUQ2VmFwUXI2eUZoLUFuYXJ2ZGQ3aXFfaDRJUThjRGxSTXhlZWhBNi00Y1JiZnNfS0I1Z2tzZDdJZElpdnVrUkVXR0FnRERhUTExRFp5amJWcmpqOHhJTVRsSVJ3NmdHZ3EwLXp5ZWRkSVZJQV83VzNfZ1N5Y3QtN3JFOS1YdFRCSQ?oc=5\" target=\"_blank\">The once-unthinkable idea gaining traction in college sports: collective bargaining</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>"
+      "title": "Nebraska suing Kalshi for offering online sports wagers despite voter rejection - Nebraska Examiner",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3RQREJEeDV3YWJLUFVrWXlfb0NDSFB6R2xKM293TXotWWU4WHFiX05rVDNLem9YZVZIaTlhYzRqWnhlYTBPbGJ4aTRsRVA0TGhaNnZTSDZvdjVlRWNoQmN3T0UzQWVSWDhvNGVMTVd3aGh2V29mVE5zeDJjM29pYWxaVW9wN19tdGNtb1Z0ZXRkWjZnUWJidW1zYzZCTWk4bFQwTW50eVRxVm5wZkxKMUFXSUV1ODBTT2ZWXw?oc=5",
+      "source": "Nebraska Examiner",
+      "published": "Fri, 11 Dec 2026 19:26:07 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3RQREJEeDV3YWJLUFVrWXlfb0NDSFB6R2xKM293TXotWWU4WHFiX05rVDNLem9YZVZIaTlhYzRqWnhlYTBPbGJ4aTRsRVA0TGhaNnZTSDZvdjVlRWNoQmN3T0UzQWVSWDhvNGVMTVd3aGh2V29mVE5zeDJjM29pYWxaVW9wN19tdGNtb1Z0ZXRkWjZnUWJidW1zYzZCTWk4bFQwTW50eVRxVm5wZkxKMUFXSUV1ODBTT2ZWXw?oc=5\" target=\"_blank\">Nebraska suing Kalshi for offering online sports wagers despite voter rejection</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nebraska Examiner</font>"
     },
     {
-      "title": "U.S. House votes against moving forward with Protect College Sports Act - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEwzaDB6UTF5Q3R0ZDVHZk5XNVR6RFJfTW52MkJUSWQwS21MZ3lRcGhoM0FtU25TdUZjSVk5TjI2aDVFUWRhYXlpNnZySUliN3p0a2JfUTB4a3FMRXdtSlVBT3NER1VtRElnc3loY05zT2M5LThxVGR3UlFXemhfRkdNQlJhYXB3c2cyYURSZ1FSSDBf?oc=5",
-      "source": "ESPN",
-      "published": "Thu, 10 Dec 2026 20:16:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEwzaDB6UTF5Q3R0ZDVHZk5XNVR6RFJfTW52MkJUSWQwS21MZ3lRcGhoM0FtU25TdUZjSVk5TjI2aDVFUWRhYXlpNnZySUliN3p0a2JfUTB4a3FMRXdtSlVBT3NER1VtRElnc3loY05zT2M5LThxVGR3UlFXemhfRkdNQlJhYXB3c2cyYURSZ1FSSDBf?oc=5\" target=\"_blank\">U.S. House votes against moving forward with Protect College Sports Act</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESPN</font>"
+      "title": "Nebraska AG sues Kalshi over online sports betting - Nebraska Public Media",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRWQ2JZZFFJZ1ZIMnR4RUVUbXd4Yk1fTTRQTGVMZW4yLVJVX2pabEN1bE5UZmJhZU1xbEhUc1E4bnp4clE5WVk2QnZMM2g1UVoyTy1FSEE2NXZwbGFFME1kOG1xanh0X1VJMEJKUEZkMGtYb0ZHaWRJbzY2anJnNjFYeGlGcVprV0FITVpZZ1hoQ1NJQ0ZRTWphQVp2T2piMHF5SzNiTFA?oc=5",
+      "source": "Nebraska Public Media",
+      "published": "Fri, 11 Dec 2026 20:26:06 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRWQ2JZZFFJZ1ZIMnR4RUVUbXd4Yk1fTTRQTGVMZW4yLVJVX2pabEN1bE5UZmJhZU1xbEhUc1E4bnp4clE5WVk2QnZMM2g1UVoyTy1FSEE2NXZwbGFFME1kOG1xanh0X1VJMEJKUEZkMGtYb0ZHaWRJbzY2anJnNjFYeGlGcVprV0FITVpZZ1hoQ1NJQ0ZRTWphQVp2T2piMHF5SzNiTFA?oc=5\" target=\"_blank\">Nebraska AG sues Kalshi over online sports betting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nebraska Public Media</font>"
+    },
+    {
+      "title": "US House of Representatives blocks sweeping bill to overhaul college sports - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWRlX0l0SUNldnBuNE1Yb292a0dvcUVxdXFTNm95a0VOZ2JfV2Q5RVUwdjd0OUtjdVFqZmpfaVJZb1ZiLWFqTkZVTGdqSVZJS0pxdWFRSkFWOUhzOVBpY3RJdkJDY1p5aXA5aXM3YXJpV0lOOE55dEo0bU1ZX1FGMVRQMXgwdGViYU5fUHVGVWhmQmlqcWx1eDBqNHZCUU1IaWE1TmY4bkY5T3dpVHlJZA?oc=5",
+      "source": "Reuters",
+      "published": "Fri, 11 Dec 2026 01:37:31 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWRlX0l0SUNldnBuNE1Yb292a0dvcUVxdXFTNm95a0VOZ2JfV2Q5RVUwdjd0OUtjdVFqZmpfaVJZb1ZiLWFqTkZVTGdqSVZJS0pxdWFRSkFWOUhzOVBpY3RJdkJDY1p5aXA5aXM3YXJpV0lOOE55dEo0bU1ZX1FGMVRQMXgwdGViYU5fUHVGVWhmQmlqcWx1eDBqNHZCUU1IaWE1TmY4bkY5T3dpVHlJZA?oc=5\" target=\"_blank\">US House of Representatives blocks sweeping bill to overhaul college sports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
     }
   ],
   "Fashion": [
-    {
-      "title": "Exclusive | Princess Diana’s 'revenge dress' mystery buyer revealed after paying nearly $6M for iconic piece - Page Six",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRnVWbjh6RkxnRHJ5T3hjcDl1WmVOc3pCTUJLRU1EWTNXQmNUOU5wMVQ1cktsRUFjYjNnT3J4TmNiYlo0VWZVRHRvZmJ1QUU0bXQ3NDQwRUk4dDhncmUzV1k3S0JqcWN0ZzVyVzZkMG9keXM0NG11RHJYY3BMTi04ZnN5dDc3LVRiQm5lS2RaalRobm5ISlV4dEk4ZXo5UnMxTGJqeVkxX0s1a1AwQWFSMHBMMkRWMmJWQnZ0V0tySmJ1T1g2czZ3THRn?oc=5",
-      "source": "Page Six",
-      "published": "Thu, 10 Dec 2026 16:01:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNRnVWbjh6RkxnRHJ5T3hjcDl1WmVOc3pCTUJLRU1EWTNXQmNUOU5wMVQ1cktsRUFjYjNnT3J4TmNiYlo0VWZVRHRvZmJ1QUU0bXQ3NDQwRUk4dDhncmUzV1k3S0JqcWN0ZzVyVzZkMG9keXM0NG11RHJYY3BMTi04ZnN5dDc3LVRiQm5lS2RaalRobm5ISlV4dEk4ZXo5UnMxTGJqeVkxX0s1a1AwQWFSMHBMMkRWMmJWQnZ0V0tySmJ1T1g2czZ3THRn?oc=5\" target=\"_blank\">Exclusive | Princess Diana’s 'revenge dress' mystery buyer revealed after paying nearly $6M for iconic piece</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Page Six</font>"
-    },
-    {
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZUdzR0FjMGhDVUVucU5GTTdQa1p3YUZtOFppRWVkZnBDRUFkR0Z3clMxNmFhQkJpc3FhZ2Z3TjRVeFBfUDJiWTA3LU9wNFN2MTNSSnpOX3ptcWs?oc=5",
-      "source": "BBC",
-      "published": "Thu, 10 Dec 2026 21:05:53 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZUdzR0FjMGhDVUVucU5GTTdQa1p3YUZtOFppRWVkZnBDRUFkR0Z3clMxNmFhQkJpc3FhZ2Z3TjRVeFBfUDJiWTA3LU9wNFN2MTNSSnpOX3ptcWs?oc=5\" target=\"_blank\">Buyer of Princess Diana's $5.8m 'revenge dress' revealed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>"
-    },
-    {
-      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed | Diana, Princess of Wales - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHJYMl9CZXU3d2pHc3k4U0ZHbmFkS0l4Ums3b0ZyVjBiMkR0TVZLaEhud3Z5VklBSDNRVk5wdWQzbnZVWEV5VXdkU3BNczQzVVhmeUMyRTJUZElDVXpCTlkxY1dXbHBBM2g5TkRMSVl6eDZTb0ZnV1B5RTRHZDFnZkF4eXZscWdMZ2c?oc=5",
-      "source": "The Guardian",
-      "published": "Thu, 10 Dec 2026 20:13:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHJYMl9CZXU3d2pHc3k4U0ZHbmFkS0l4Ums3b0ZyVjBiMkR0TVZLaEhud3Z5VklBSDNRVk5wdWQzbnZVWEV5VXdkU3BNczQzVVhmeUMyRTJUZElDVXpCTlkxY1dXbHBBM2g5TkRMSVl6eDZTb0ZnV1B5RTRHZDFnZkF4eXZscWdMZ2c?oc=5\" target=\"_blank\">Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed | Diana, Princess of Wales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>"
-    },
     {
       "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NcjA0LXRscHA0aGZEcUt5ZUFaVGZzRVRvYi1ZOHVsMzd2UVpDRjZ5WFRRcVdQUmdRYnI2US1XUXNtR3ludkZaSVV1NzM4LW9QQks1TlJjMXBZWTg?oc=5",
@@ -320,6 +299,34 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3N5MGdUM3hmdmhlMFVjSHdIMXpiUmtMNHg4ZnphczNKcXZ5NmZzY3NUY2UtSGZQdnl2M0NfT3I3eC1fUGFTUFNqMDZkNDJaRmdtR1FEdFkxTTJsWlh3ZVZWU3hISlNRRzdXbDJzQVdSdGd0X2pYQjFqZDVpN1FGZzFpSnhmR2Vh?oc=5\" target=\"_blank\">I Predict These 25 Fashion Finds Will Be the First Things to Sell Out in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Who What Wear</font>"
     },
     {
+      "title": "Queen Máxima Makes a Late Bid for Best Dressed of the Year in Qatar - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0U3YmJfc3ZReTgtVmdRWXZDa1huMGg4cHlob0g1MkxrVGdHbmRaTGM4SXRTb2pRd19xejBEcWNrNVRIbjVKTDE3djRINTNfa0xVejhoWFdYWHhsQk9ob0ZzcENxUkJPYjM3al9lY19ubFhpbGlxck5jUlJnRmlRUE02Ym8wU0JFbXZNTmhDaUluY3JTVEZsYlZBUjAtMXIzbWc?oc=5",
+      "source": "Yahoo",
+      "published": "Fri, 11 Dec 2026 20:54:28 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxON0U3YmJfc3ZReTgtVmdRWXZDa1huMGg4cHlob0g1MkxrVGdHbmRaTGM4SXRTb2pRd19xejBEcWNrNVRIbjVKTDE3djRINTNfa0xVejhoWFdYWHhsQk9ob0ZzcENxUkJPYjM3al9lY19ubFhpbGlxck5jUlJnRmlRUE02Ym8wU0JFbXZNTmhDaUluY3JTVEZsYlZBUjAtMXIzbWc?oc=5\" target=\"_blank\">Queen Máxima Makes a Late Bid for Best Dressed of the Year in Qatar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>"
+    },
+    {
+      "title": "Method dressing: Zendaya shows she is fashion’s MVP in coveted McQueen look at Dune premiere - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeklTTFJvMUU1TnZVSnZDUnhXMnJ1RndqX3FLSllGQmhRZk1TZW1WZWlwSkx3SnBHTlgtRUxiMDZadkhnZ0MyWmhrZTdhSGptb1RiMU5OQ29haVpsOTZGSHM0bF9CUnFpSHlyM3BrZkh0WnhaZ1ZhNkYyV1c3TFNvNVRjRXVXRWFfbkhxZlZPTnFCMUZhdXdrWGlqa1lsOUNUZ05LN2pwVWxwXzNvaEpJb1RxUmNnM0M3dmdjVDNKOHRlNlBOc0h6UExZeU9obmRP?oc=5",
+      "source": "The Guardian",
+      "published": "Fri, 11 Dec 2026 18:36:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeklTTFJvMUU1TnZVSnZDUnhXMnJ1RndqX3FLSllGQmhRZk1TZW1WZWlwSkx3SnBHTlgtRUxiMDZadkhnZ0MyWmhrZTdhSGptb1RiMU5OQ29haVpsOTZGSHM0bF9CUnFpSHlyM3BrZkh0WnhaZ1ZhNkYyV1c3TFNvNVRjRXVXRWFfbkhxZlZPTnFCMUZhdXdrWGlqa1lsOUNUZ05LN2pwVWxwXzNvaEpJb1RxUmNnM0M3dmdjVDNKOHRlNlBOc0h6UExZeU9obmRP?oc=5\" target=\"_blank\">Method dressing: Zendaya shows she is fashion’s MVP in coveted McQueen look at Dune premiere</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>"
+    },
+    {
+      "title": "Zendaya owns red carpet fashion in 2026 - FOX 2",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ic1lJaWQ1bThKd3BlaVVNT2RDQjA4V2NjenlJbGJzeGpPcGlqQU5wbUUyLV9SdjhKVlc5UmpDdnYwd1BTN25KTXo5SnVnMTBaMUNURFAyLVdvVkVuNU43ekxCc3BITFNFbmEyaXJBRThrYk3SAXhBVV95cUxPNVZ3TXpnVUNRSGlQbnJXb2tScU9IT0xORG9Mb0dxQmxZWHlZRFJkMnJ0Mnl3VlBucFFkV3F6TllPcDFQVTJMZTBfNkc0TXNmQUlBZVRlOFNVWVRNU21ZWEk5ZmhvbldESW00c0xjZFhLaXBIOEJPQ20?oc=5",
+      "source": "FOX 2",
+      "published": "Thu, 10 Dec 2026 20:57:04 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ic1lJaWQ1bThKd3BlaVVNT2RDQjA4V2NjenlJbGJzeGpPcGlqQU5wbUUyLV9SdjhKVlc5UmpDdnYwd1BTN25KTXo5SnVnMTBaMUNURFAyLVdvVkVuNU43ekxCc3BITFNFbmEyaXJBRThrYk3SAXhBVV95cUxPNVZ3TXpnVUNRSGlQbnJXb2tScU9IT0xORG9Mb0dxQmxZWHlZRFJkMnJ0Mnl3VlBucFFkV3F6TllPcDFQVTJMZTBfNkc0TXNmQUlBZVRlOFNVWVRNU21ZWEk5ZmhvbldESW00c0xjZFhLaXBIOEJPQ20?oc=5\" target=\"_blank\">Zendaya owns red carpet fashion in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 2</font>"
+    },
+    {
+      "title": "Zendaya’s Rare McQueen Minidress and Armadillo Boots Are a Fashion History Lesson - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVlEczkyeTl2dzU0cVluY0lMZFdvZ1oxU000NzJxeWdseF9sb01PRkh6ZnNuX1NVWUoyTF82Ty1JakhWWGVlV1N4ZW4wZWM4Y08tNHNnZ0p1TGZhV2tqNFZBaWYxOHdhSDFFem9xM2lpZTVOV1lQSTRvT1l3bHJ5NldiWjFYNk9VcWdiUXQ0SE1tTDQ5R0tVUFNfS0M4dDhvOUItZGtqM0xqX2g5M0Zfd2hqeGdnbGdma3c?oc=5",
+      "source": "Yahoo",
+      "published": "Wed, 09 Dec 2026 20:55:47 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVlEczkyeTl2dzU0cVluY0lMZFdvZ1oxU000NzJxeWdseF9sb01PRkh6ZnNuX1NVWUoyTF82Ty1JakhWWGVlV1N4ZW4wZWM4Y08tNHNnZ0p1TGZhV2tqNFZBaWYxOHdhSDFFem9xM2lpZTVOV1lQSTRvT1l3bHJ5NldiWjFYNk9VcWdiUXQ0SE1tTDQ5R0tVUFNfS0M4dDhvOUItZGtqM0xqX2g5M0Zfd2hqeGdnbGdma3c?oc=5\" target=\"_blank\">Zendaya’s Rare McQueen Minidress and Armadillo Boots Are a Fashion History Lesson</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>"
+    },
+    {
       "title": "Europe’s Richest Person Hails From Fast Fashion - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMk9UZHBRQ0l1ZW52eUxldUdfZDR6ckdOaFBTMWdkaXUzRUo3UnFpT0k2cjhZTXFlRkRNcUNDU2RhSmpEZlR6d2VLZVg1Yk91OTItNW1XMUNJUFhJMXd6b0VlUVpkTWhNeVd3OVBmZmYxLURkVHNYcW9JTFlCNGRSRDFzbVZmektDcHdKeUxLVEh4NDR2UzlBRFlQNW5MWFU?oc=5",
       "source": "The New York Times",
@@ -327,32 +334,25 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPMk9UZHBRQ0l1ZW52eUxldUdfZDR6ckdOaFBTMWdkaXUzRUo3UnFpT0k2cjhZTXFlRkRNcUNDU2RhSmpEZlR6d2VLZVg1Yk91OTItNW1XMUNJUFhJMXd6b0VlUVpkTWhNeVd3OVBmZmYxLURkVHNYcW9JTFlCNGRSRDFzbVZmektDcHdKeUxLVEh4NDR2UzlBRFlQNW5MWFU?oc=5\" target=\"_blank\">Europe’s Richest Person Hails From Fast Fashion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>"
     },
     {
-      "title": "The 2027 Met Gala Co-Chairs—and the Dress Code—Have Been Announced - Vogue",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PUy00S0U3Qzc0dzhrek1wazdGV2JwNFg2THROX1Z5XzZ4RXhYQS1XRFdaYWxONDNwMkNvaXNYMGNVeEF1ZVJHRFZQSXA5a0FqTmRFVU1fc2FkSE5ZOWFLRjk4OW5IcW5YYU9YVldicXdySzVW?oc=5",
+      "title": "The Man Who Bought Princess Diana’s ‘Revenge Dress’ Says He Was Prepared to Spend Even More - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1NqM3QtVk1KV3hGcFBvWUN6Ui1fbS02c1FHUExYTUxacVZuRVlkNFZScURCSTQ2bUJfYjM0RW9jZDV6c0tZU2hCNDkxZVBIMzZjS0VGQVhaVDNuQ2puRmlFZUVBTkF1RFBrZy1WajJKRzl3TEJHcUludzJUTFl1bEVIOW1Lb1U5VTZESHAwd2VFZjFzdXVQN3ZobGF2LWk4eVE?oc=5",
+      "source": "The New York Times",
+      "published": "Fri, 11 Dec 2026 16:25:27 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1NqM3QtVk1KV3hGcFBvWUN6Ui1fbS02c1FHUExYTUxacVZuRVlkNFZScURCSTQ2bUJfYjM0RW9jZDV6c0tZU2hCNDkxZVBIMzZjS0VGQVhaVDNuQ2puRmlFZUVBTkF1RFBrZy1WajJKRzl3TEJHcUludzJUTFl1bEVIOW1Lb1U5VTZESHAwd2VFZjFzdXVQN3ZobGF2LWk4eVE?oc=5\" target=\"_blank\">The Man Who Bought Princess Diana’s ‘Revenge Dress’ Says He Was Prepared to Spend Even More</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>"
+    },
+    {
+      "title": "Who spent $7.2 million on Princess Diana’s ‘revenge dress’? Now we know. - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMlRuSzdPMU1SeDBlQW4ybkFwVkQzTVBnN3p1TFk4QkNMSy1paDFMenJGdXlVN2NwTnlCQnVDQVlzdkt2MjN1OUtJVXBGRm5uQ2VTbGVzc1p5MGZxU3dkOGo0NEhjQUlDS2pxOXZLVTdRVFVIT1Qtd2pfZzJUVElaaVFUS1A5dEFCMjltakkwNGR2aXZWTktuX2NxVWdhX0llaG94SzlKMDVranp1VkNLSHVLWW1XNDJFQ1BR?oc=5",
+      "source": "The Washington Post",
+      "published": "Fri, 11 Dec 2026 15:01:34 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMlRuSzdPMU1SeDBlQW4ybkFwVkQzTVBnN3p1TFk4QkNMSy1paDFMenJGdXlVN2NwTnlCQnVDQVlzdkt2MjN1OUtJVXBGRm5uQ2VTbGVzc1p5MGZxU3dkOGo0NEhjQUlDS2pxOXZLVTdRVFVIT1Qtd2pfZzJUVElaaVFUS1A5dEFCMjltakkwNGR2aXZWTktuX2NxVWdhX0llaG94SzlKMDVranp1VkNLSHVLWW1XNDJFQ1BR?oc=5\" target=\"_blank\">Who spent $7.2 million on Princess Diana’s ‘revenge dress’? Now we know.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>"
+    },
+    {
+      "title": "Here’s What Happened at Princess Diana’s Record-Shattering Revenge Dress Sale - Vogue",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1J0akUzT0h0VHNpNS1TeTNKcWIxaWxNZVpfVWdjcGFtNFhiRmlFZW0xak5SMWJxSllVSWNvSmtLc3JzSFpQYk5YYS0zM0JpUGlGaVpwZ01HSGZzMi1uZEdnS0s5cTliM2tXZjlyZDRpaE5NU1dPdzhaaHhLTDZQVEdWQmpLRGlWdlJPYUlvOERVdDRIWjR1SUwwRzIySElHQmc?oc=5",
       "source": "Vogue",
-      "published": "Thu, 10 Dec 2026 13:15:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5PUy00S0U3Qzc0dzhrek1wazdGV2JwNFg2THROX1Z5XzZ4RXhYQS1XRFdaYWxONDNwMkNvaXNYMGNVeEF1ZVJHRFZQSXA5a0FqTmRFVU1fc2FkSE5ZOWFLRjk4OW5IcW5YYU9YVldicXdySzVW?oc=5\" target=\"_blank\">The 2027 Met Gala Co-Chairs—and the Dress Code—Have Been Announced</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vogue</font>"
-    },
-    {
-      "title": "Zendaya’s Rare McQueen Minidress and Armadillo Boots Are a Fashion History Lesson - ELLE",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT29aNlBKTDFvcmoxcW9oUnU2c01DVmh4UkUzTGJCd0dFcURlZXAzRDhpSFc0TUJvdGFwM0dlUkJZSUg5MUdjemdneGotbDBlSkNrd1RDTXhZZjV1US1CT0g1YkliLVpkdzZqeTlmUWYwYW1RREtfS1dVME42VnNBdDNNQXZETTBQaHB1Z3FEdWd5SUJpa2lwV3VGb3BTWlUtYjY0Z2JFMEc5SUo4ekpRQ1RpTQ?oc=5",
-      "source": "ELLE",
-      "published": "Wed, 09 Dec 2026 20:55:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNT29aNlBKTDFvcmoxcW9oUnU2c01DVmh4UkUzTGJCd0dFcURlZXAzRDhpSFc0TUJvdGFwM0dlUkJZSUg5MUdjemdneGotbDBlSkNrd1RDTXhZZjV1US1CT0g1YkliLVpkdzZqeTlmUWYwYW1RREtfS1dVME42VnNBdDNNQXZETTBQaHB1Z3FEdWd5SUJpa2lwV3VGb3BTWlUtYjY0Z2JFMEc5SUo4ekpRQ1RpTQ?oc=5\" target=\"_blank\">Zendaya’s Rare McQueen Minidress and Armadillo Boots Are a Fashion History Lesson</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ELLE</font>"
-    },
-    {
-      "title": "From archival pulls to immense fashion references, admire the dystopian riot of the Dune: Part Three press tour - Vogue Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wSkRibGZ4Tl9WcDFlOENUeWhDRzI1ck55cXI1WU51dzRGTWRJMFNyNmhfcDNySUsyNy1GeDRlaXZrd0xJUGdMMWlDdTA5b09hSk1xT2JJcWQxdndmV2N0XzF3?oc=5",
-      "source": "Vogue Singapore",
-      "published": "Thu, 10 Dec 2026 05:44:49 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wSkRibGZ4Tl9WcDFlOENUeWhDRzI1ck55cXI1WU51dzRGTWRJMFNyNmhfcDNySUsyNy1GeDRlaXZrd0xJUGdMMWlDdTA5b09hSk1xT2JJcWQxdndmV2N0XzF3?oc=5\" target=\"_blank\">From archival pulls to immense fashion references, admire the dystopian riot of the Dune: Part Three press tour</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vogue Singapore</font>"
-    },
-    {
-      "title": "Zendaya Brings McQueen’s Legendary Armadillo Boots Out of the Archive - Vogue",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTc3NlEyR3dFZHlwMXcxRmtSendKMW5DV1hRRHQ0NVNSTG1sdG1BTm1JMzNndFJpLUhQM0FzLU53QUhyeTZtMGpfUjlTbUloQXhvTmFzLVNLVWZHUGd3UkItVllEOFl1dzFMUXlxLTZLampVa1RWOGhGRFBZNTNBbWVEbXNkT1htbDlpeG9wcndwMW90Qm5jY0NR?oc=5",
-      "source": "Vogue",
-      "published": "Wed, 09 Dec 2026 20:34:52 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTc3NlEyR3dFZHlwMXcxRmtSendKMW5DV1hRRHQ0NVNSTG1sdG1BTm1JMzNndFJpLUhQM0FzLU53QUhyeTZtMGpfUjlTbUloQXhvTmFzLVNLVWZHUGd3UkItVllEOFl1dzFMUXlxLTZLampVa1RWOGhGRFBZNTNBbWVEbXNkT1htbDlpeG9wcndwMW90Qm5jY0NR?oc=5\" target=\"_blank\">Zendaya Brings McQueen’s Legendary Armadillo Boots Out of the Archive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vogue</font>"
+      "published": "Wed, 09 Dec 2026 18:21:34 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1J0akUzT0h0VHNpNS1TeTNKcWIxaWxNZVpfVWdjcGFtNFhiRmlFZW0xak5SMWJxSllVSWNvSmtLc3JzSFpQYk5YYS0zM0JpUGlGaVpwZ01HSGZzMi1uZEdnS0s5cTliM2tXZjlyZDRpaE5NU1dPdzhaaHhLTDZQVEdWQmpLRGlWdlJPYUlvOERVdDRIWjR1SUwwRzIySElHQmc?oc=5\" target=\"_blank\">Here’s What Happened at Princess Diana’s Record-Shattering Revenge Dress Sale</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vogue</font>"
     },
     {
       "title": "The Black streetwear roots behind Naomi Osaka’s fashion identity - Andscape",
@@ -362,70 +362,77 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNQXFuNlgwOGk4bno3YTEwcTZ4N3psaDNlSEdIZHlZV1hmMjlwSVoxWnEySU1fT09IdEZnUHE3V2tSZlFiQ3BaUi1ZYjVvMWIxVEpZSHByMTk2NUZzQVdFS0tWV2FodDlTQ2w3UUJnYjhlejRnOXZVdTZES1BxWFB1OXozZWhVNzMtNU1hYW5JTkxYWWdz?oc=5\" target=\"_blank\">The Black streetwear roots behind Naomi Osaka’s fashion identity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Andscape</font>"
     },
     {
-      "title": "Another Day, Another Fashion Event - The Business of Fashion",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjA0STlwcXB6Zlo0TDFPQ2tTTmU2SXI5MHlGQmNQbS0xdlZnNlhsbGtQcDN0cm9scWJOVmlqV3p3eklNTmtmcHZDd1E2LUNUaHRNeU5lbnhKbFItWk1zYXd6MlQ1eVZ2c29RWDVpYUlzMmhqZnZxek9yUkkxTHNwU1E0YW5vZEZkWTd5bVlZSlRXbU9k?oc=5",
-      "source": "The Business of Fashion",
-      "published": "Thu, 10 Dec 2026 05:30:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjA0STlwcXB6Zlo0TDFPQ2tTTmU2SXI5MHlGQmNQbS0xdlZnNlhsbGtQcDN0cm9scWJOVmlqV3p3eklNTmtmcHZDd1E2LUNUaHRNeU5lbnhKbFItWk1zYXd6MlQ1eVZ2c29RWDVpYUlzMmhqZnZxek9yUkkxTHNwU1E0YW5vZEZkWTd5bVlZSlRXbU9k?oc=5\" target=\"_blank\">Another Day, Another Fashion Event</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business of Fashion</font>"
+      "title": "My Winter Wardrobe Is Already Overflowing, but These 10 Under-$10 Amazon Fashion Deals Are Too Good to Skip - People.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd1RINlJ5VDVhN1NvQi1HcWVHSHc2OWM2M3JDbWE2ZzJhSkhLUnhQQklwT1ZNTXF2Y3pjOWxUR0hBZkM5TzJRb3Vmb0YxYXpjejhDVTNJOGR1UHRLVjFodEF6REUxNG9FTjh4b0xza2RpenRoRkxhN2dTT3JrU0htdkVsSFp2b0NT?oc=5",
+      "source": "People.com",
+      "published": "Fri, 11 Dec 2026 09:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd1RINlJ5VDVhN1NvQi1HcWVHSHc2OWM2M3JDbWE2ZzJhSkhLUnhQQklwT1ZNTXF2Y3pjOWxUR0hBZkM5TzJRb3Vmb0YxYXpjejhDVTNJOGR1UHRLVjFodEF6REUxNG9FTjh4b0xza2RpenRoRkxhN2dTT3JrU0htdkVsSFp2b0NT?oc=5\" target=\"_blank\">My Winter Wardrobe Is Already Overflowing, but These 10 Under-$10 Amazon Fashion Deals Are Too Good to Skip</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">People.com</font>"
     },
     {
-      "title": "‘Fashion Police’ Returning To E! With Tan France As Host - Deadline",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdkVQTXkydDRnZno4N19ScEw1blpsRHROM1gtWWpNR2RkQUFVYTluOXFEY1VIOFBsRVpHUDAyYzFOTGR4QlFfX3dMLUlxekdpMWxQemhKZFRiWk5wMWdmQ3A0TTJ2WnhQTkFmZVVZbzAtWUNXOWJkQ3dDYnZoUQ?oc=5",
-      "source": "Deadline",
-      "published": "Thu, 10 Dec 2026 17:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdkVQTXkydDRnZno4N19ScEw1blpsRHROM1gtWWpNR2RkQUFVYTluOXFEY1VIOFBsRVpHUDAyYzFOTGR4QlFfX3dMLUlxekdpMWxQemhKZFRiWk5wMWdmQ3A0TTJ2WnhQTkFmZVVZbzAtWUNXOWJkQ3dDYnZoUQ?oc=5\" target=\"_blank\">‘Fashion Police’ Returning To E! With Tan France As Host</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deadline</font>"
+      "title": "I'm Shopping for My 2027 Wardrobe a Little Early—Nothing Is Over $350 - Marie Claire",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSEdPOTl1bkpjb0VFVDd5emEwejdldEpsM29lRU84Qk5fNTVvdnBFbHBGLVpXbjhfSmY1em9vQkpwMEFxWEhLU3k1M1BiVk9iY0FoMFY4R1hlSExGWDJFUmUzcExKUGk2V3kxNl9Qa0Jxb2tkbnRYeVU1Vk9BbmVkMlR5aVlwajNkcEFpclZNR0dHcnFfQlVZLV9lbnI?oc=5",
+      "source": "Marie Claire",
+      "published": "Fri, 11 Dec 2026 18:27:56 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQSEdPOTl1bkpjb0VFVDd5emEwejdldEpsM29lRU84Qk5fNTVvdnBFbHBGLVpXbjhfSmY1em9vQkpwMEFxWEhLU3k1M1BiVk9iY0FoMFY4R1hlSExGWDJFUmUzcExKUGk2V3kxNl9Qa0Jxb2tkbnRYeVU1Vk9BbmVkMlR5aVlwajNkcEFpclZNR0dHcnFfQlVZLV9lbnI?oc=5\" target=\"_blank\">I'm Shopping for My 2027 Wardrobe a Little Early—Nothing Is Over $350</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Marie Claire</font>"
+    },
+    {
+      "title": "Fashion experts say this is the one sweater everyone should own this winter - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWnBiMTJQV2VIaTRtSHlkQ1dMWjM2WFdYVi1XRXlVeVRkOUItdmJZNGZzbmxFdVlfU2ttV3FJVDFLZTIxa0lKSUc0WThfbGNRZ1UwZjVpemN2SjN5aXJWTUJlelZlWlFVeEdqMGYtYmw4UHNueHJRVXNHME12RjczNHIzRHBzMGFVQ2xNUWJGWEJTLU1TYzBHU0w4UjlpbnB0aEdzR1ZVcy00V0FhaHRwRmhiSHJnT1JFX3pPNGlhUU9YTVVNeW5MVGpIUWx1Tkx5UVFaR1Rkcw?oc=5",
+      "source": "Yahoo",
+      "published": "Thu, 10 Dec 2026 21:58:36 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWnBiMTJQV2VIaTRtSHlkQ1dMWjM2WFdYVi1XRXlVeVRkOUItdmJZNGZzbmxFdVlfU2ttV3FJVDFLZTIxa0lKSUc0WThfbGNRZ1UwZjVpemN2SjN5aXJWTUJlelZlWlFVeEdqMGYtYmw4UHNueHJRVXNHME12RjczNHIzRHBzMGFVQ2xNUWJGWEJTLU1TYzBHU0w4UjlpbnB0aEdzR1ZVcy00V0FhaHRwRmhiSHJnT1JFX3pPNGlhUU9YTVVNeW5MVGpIUWx1Tkx5UVFaR1Rkcw?oc=5\" target=\"_blank\">Fashion experts say this is the one sweater everyone should own this winter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>"
+    },
+    {
+      "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary” - Vogue",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5",
+      "source": "Vogue",
+      "published": "Thu, 10 Dec 2026 17:01:36 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5\" target=\"_blank\">66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vogue</font>"
+    },
+    {
+      "title": "Adam Lippes Pre-Fall 2027 Ready-to-Wear Collection - WWD",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1BXR3R1anRiMURIaTk1Z1p6XzdHUnlBNWZwVFF0dVZUU0g4dmRDM1VKUllITGdHX1UzTDFsbXRyTHV1cU43OG4tZU11NTdhR08zZlZWaS1CVUlRX2QwNW5zaTRBT1NSaTRIdlE5Rmk0TVBIUWJLakt1bGIwSGJZMUNacmNHS0QzSWpxd2lUdnlWbXVwa0RhQmpjRkIyZXhyWDlVbktTR3FuUk5PeUdkd2lFUQ?oc=5",
+      "source": "WWD",
+      "published": "Thu, 10 Dec 2026 20:37:26 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1BXR3R1anRiMURIaTk1Z1p6XzdHUnlBNWZwVFF0dVZUU0g4dmRDM1VKUllITGdHX1UzTDFsbXRyTHV1cU43OG4tZU11NTdhR08zZlZWaS1CVUlRX2QwNW5zaTRBT1NSaTRIdlE5Rmk0TVBIUWJLakt1bGIwSGJZMUNacmNHS0QzSWpxd2lUdnlWbXVwa0RhQmpjRkIyZXhyWDlVbktTR3FuUk5PeUdkd2lFUQ?oc=5\" target=\"_blank\">Adam Lippes Pre-Fall 2027 Ready-to-Wear Collection</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WWD</font>"
     },
     {
       "title": "‘Fashion Police’ Is Returning to E! - The Hollywood Reporter",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnd2RjBwTFRCZE04OVM2QXp2WkdJN25nN2NwWkhUbFU1aElyT2k5cmFycFUwczkwQUNBTlNaSjF0ZG5VNklIRFlsMEt6MVkzbm9WRUVHUDY4RnhJMjZCa3k1UlpIQWxXNlJ4TnFZZWxlZjlNZnpVSXBid0tyMnM0c3U0MklyV0VVV3hNLUhwWU5RcWVvT3dHNGNQYnNuVGV0TVZvU2l3?oc=5",
       "source": "The Hollywood Reporter",
-      "published": "Fri, 11 Dec 2026 02:31:11 GMT",
+      "published": "Fri, 11 Dec 2026 19:31:12 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxObnd2RjBwTFRCZE04OVM2QXp2WkdJN25nN2NwWkhUbFU1aElyT2k5cmFycFUwczkwQUNBTlNaSjF0ZG5VNklIRFlsMEt6MVkzbm9WRUVHUDY4RnhJMjZCa3k1UlpIQWxXNlJ4TnFZZWxlZjlNZnpVSXBid0tyMnM0c3U0MklyV0VVV3hNLUhwWU5RcWVvT3dHNGNQYnNuVGV0TVZvU2l3?oc=5\" target=\"_blank\">‘Fashion Police’ Is Returning to E!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hollywood Reporter</font>"
     },
     {
-      "title": "‘Fashion Police’ Returning to E! After Nearly a Decade Off the Air, New Celebrity Host Revealed - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZzRzcUhFcXJXdnNRV1Z4amVfN0pDa3lnbnVrYkV1VkNBM3NQeVZuWHphNzBSNU9nQUpQTHNIOGpmNkRwVDJtSUxNdExJTGc1NGFvMEpPZDVkS2hwaUhIQng2YWdlNkZwOENNOHlvRWNzRHY5XzVwZERtZGNwMUJyY3lUOUpJX3lDZTdNXzlzOVZaOXpLbE4xc0ZmUGs1SURiRmlLYUtucVlySVg5SmdyOQ?oc=5",
-      "source": "Yahoo",
-      "published": "Fri, 11 Dec 2026 00:10:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQZzRzcUhFcXJXdnNRV1Z4amVfN0pDa3lnbnVrYkV1VkNBM3NQeVZuWHphNzBSNU9nQUpQTHNIOGpmNkRwVDJtSUxNdExJTGc1NGFvMEpPZDVkS2hwaUhIQng2YWdlNkZwOENNOHlvRWNzRHY5XzVwZERtZGNwMUJyY3lUOUpJX3lDZTdNXzlzOVZaOXpLbE4xc0ZmUGs1SURiRmlLYUtucVlySVg5SmdyOQ?oc=5\" target=\"_blank\">‘Fashion Police’ Returning to E! After Nearly a Decade Off the Air, New Celebrity Host Revealed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>"
+      "title": "The 25 Most Important Fashion Moments of 2026 - Matthew Huff | Substack",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZURqMTM2Wl82eWIzdjRXSGVfLTNqX0o1SEppbHF1aWNQZS1tY2NrWS1yakdFelVyRktaLVJ0dlVYQXVTNENsMnN2XzVNZ28teXNMbjdQd0tQTEczMGdZODZNSWhyMWJsdkFWZTZydExOdUpxT2EzNEV3ZHhIQjdkTA?oc=5",
+      "source": "Matthew Huff | Substack",
+      "published": "Fri, 11 Dec 2026 13:56:23 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNZURqMTM2Wl82eWIzdjRXSGVfLTNqX0o1SEppbHF1aWNQZS1tY2NrWS1yakdFelVyRktaLVJ0dlVYQXVTNENsMnN2XzVNZ28teXNMbjdQd0tQTEczMGdZODZNSWhyMWJsdkFWZTZydExOdUpxT2EzNEV3ZHhIQjdkTA?oc=5\" target=\"_blank\">The 25 Most Important Fashion Moments of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Matthew Huff | Substack</font>"
     },
     {
-      "title": "The Most Daring Fashion Trend the Year You Were Born - Mental Floss",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmVCYmY1SkREcGxFZ3JjV2NWNkNmWW95YmZuNG9oelRsQnpqclBDMTBoS2hCUmdFMnZ0SG1SYXNweERPM1U1Z0hfTFUxaXB2S3lxOVJlZk05bkt6V2dzQlFXT3NvT2ktMTA4MHhrZ1lpRmRleWZvUlI4ajF0eXF4ZVd0bER5WnNUY2dOUFdZTnRHUWhiUVBqWkx6aw?oc=5",
-      "source": "Mental Floss",
-      "published": "Wed, 09 Dec 2026 00:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxObmVCYmY1SkREcGxFZ3JjV2NWNkNmWW95YmZuNG9oelRsQnpqclBDMTBoS2hCUmdFMnZ0SG1SYXNweERPM1U1Z0hfTFUxaXB2S3lxOVJlZk05bkt6V2dzQlFXT3NvT2ktMTA4MHhrZ1lpRmRleWZvUlI4ajF0eXF4ZVd0bER5WnNUY2dOUFdZTnRHUWhiUVBqWkx6aw?oc=5\" target=\"_blank\">The Most Daring Fashion Trend the Year You Were Born</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mental Floss</font>"
+      "title": "Anna Sui’s First Job in Fashion - Vogue",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZVNKYVNxQ3RUX0pEQ01lYUh5RUxVLVU0RWJxcmpFeTY5NlVVUFd2R0UxU0FxQU5qSUxNeXVzQkxlbEw1VGFMV0w1Z05QVGU3YjREODJtNGVNX2NCNTV4ZDRmbTdPdUZJTWtSWQ?oc=5",
+      "source": "Vogue",
+      "published": "Fri, 11 Dec 2026 05:30:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZVNKYVNxQ3RUX0pEQ01lYUh5RUxVLVU0RWJxcmpFeTY5NlVVUFd2R0UxU0FxQU5qSUxNeXVzQkxlbEw1VGFMV0w1Z05QVGU3YjREODJtNGVNX2NCNTV4ZDRmbTdPdUZJTWtSWQ?oc=5\" target=\"_blank\">Anna Sui’s First Job in Fashion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vogue</font>"
     },
     {
-      "title": "‘Fashion Police’ Returns to E! With Tan France as Host - Variety",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnFmRTRBaU9waDJZQ2Q5ZHhHUERBTVlFOXRRXzQxanVFWGhGZC1iSEM4YXlBMXp1MFA1OG50VWdka19WZkRnallRMHp1ejRmbXEwai1Sb1ZZemNJSkJRRGdIZGpQdzFFYlMtOVFrSEtqZUdNZXZRRTZwQ3FrWDQyREJ3NC1mNEE?oc=5",
-      "source": "Variety",
-      "published": "Thu, 10 Dec 2026 17:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnFmRTRBaU9waDJZQ2Q5ZHhHUERBTVlFOXRRXzQxanVFWGhGZC1iSEM4YXlBMXp1MFA1OG50VWdka19WZkRnallRMHp1ejRmbXEwai1Sb1ZZemNJSkJRRGdIZGpQdzFFYlMtOVFrSEtqZUdNZXZRRTZwQ3FrWDQyREJ3NC1mNEE?oc=5\" target=\"_blank\">‘Fashion Police’ Returns to E! With Tan France as Host</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Variety</font>"
-    },
-    {
-      "title": "Vancouver’s fashion club brings street style to cozy Pacific Northwest - Northeastern Global News",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uQWdYNzN3cVktTFFDUS14LWJtbk1kSmpwdmdDZUIxOTFLTUgxRGVaV1BZZHN4RmhjaHNXdEo2ZG9kRHdrQzg1aTFFS2ZIeFozNE0xRmlvcEI0N0draXpMRWxRVDRGVGFETk9SRS1nNEgxQQ?oc=5",
-      "source": "Northeastern Global News",
-      "published": "Thu, 10 Dec 2026 21:03:38 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9uQWdYNzN3cVktTFFDUS14LWJtbk1kSmpwdmdDZUIxOTFLTUgxRGVaV1BZZHN4RmhjaHNXdEo2ZG9kRHdrQzg1aTFFS2ZIeFozNE0xRmlvcEI0N0draXpMRWxRVDRGVGFETk9SRS1nNEgxQQ?oc=5\" target=\"_blank\">Vancouver’s fashion club brings street style to cozy Pacific Northwest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Northeastern Global News</font>"
-    },
-    {
-      "title": "Camels Doing Things Camels Don’t Typically Do: Slow Fashion - The College Voice",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3FIT3hMeGlwZG15RzdSWm1STVdTdW5FMHlDUnhOeGg1YnBSeURvdmZOUEpkNnZ5R3d1V0tHZ0kxUm52d0dISmkzeE1WZVBfYVlualJMdHdCYXZYQk5HRVlvSl9zNi1pdjJVTTBHYWdTYmdFQVZqbFFFc3JxNUFsY2lDT2N2YzBvYWpkR0tULUZGS1ZEOUJGUnJNOHV1dw?oc=5",
-      "source": "The College Voice",
-      "published": "Fri, 11 Dec 2026 00:15:27 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOR3FIT3hMeGlwZG15RzdSWm1STVdTdW5FMHlDUnhOeGg1YnBSeURvdmZOUEpkNnZ5R3d1V0tHZ0kxUm52d0dISmkzeE1WZVBfYVlualJMdHdCYXZYQk5HRVlvSl9zNi1pdjJVTTBHYWdTYmdFQVZqbFFFc3JxNUFsY2lDT2N2YzBvYWpkR0tULUZGS1ZEOUJGUnJNOHV1dw?oc=5\" target=\"_blank\">Camels Doing Things Camels Don’t Typically Do: Slow Fashion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The College Voice</font>"
-    },
-    {
-      "title": "Winter Wonderflawless Season V Fashion Show to bring designers to Savannah runway - WJCL",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXFsWEpPWk5jNW1Tb253ekx0Wjk0R1FvSUtFejZYN3Rlc3ZEeE9mdjN2cjRzOTQwSjdOejBPRjVXV2JHVjM5aHhhR2d4Y0s4bjVvc2RkTHlSbFJqY013Ukl5VWpwSFFCTXhuel8xN3B0ZVhaU0hWWm8zVjRhSGg1Sm9jNDFuSTRp?oc=5",
-      "source": "WJCL",
-      "published": "Thu, 10 Dec 2026 22:05:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXFsWEpPWk5jNW1Tb253ekx0Wjk0R1FvSUtFejZYN3Rlc3ZEeE9mdjN2cjRzOTQwSjdOejBPRjVXV2JHVjM5aHhhR2d4Y0s4bjVvc2RkTHlSbFJqY013Ukl5VWpwSFFCTXhuel8xN3B0ZVhaU0hWWm8zVjRhSGg1Sm9jNDFuSTRp?oc=5\" target=\"_blank\">Winter Wonderflawless Season V Fashion Show to bring designers to Savannah runway</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WJCL</font>"
+      "title": "Dressed to impress, not to waste: Slow Glamour Ball celebrates vintage fashion - Brooklyn Paper",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1RNMGR0M1FaXzRGek10VW1WUDhMMWZLdGRxSC1aWU1Xa0ZiNkgxUXd3LVEzZDVnQmR5MEo4NjI4NkZCT3hRTWNWalVqTUdTM1hkNlM5dXVla1VpZ2FCWngyMzlsYmlaMEM5cTU0UlVBbGdaM0E0Sloyc29oNWplSC1tQVNxRzhGRWJQN3RR?oc=5",
+      "source": "Brooklyn Paper",
+      "published": "Fri, 11 Dec 2026 14:00:34 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1RNMGR0M1FaXzRGek10VW1WUDhMMWZLdGRxSC1aWU1Xa0ZiNkgxUXd3LVEzZDVnQmR5MEo4NjI4NkZCT3hRTWNWalVqTUdTM1hkNlM5dXVla1VpZ2FCWngyMzlsYmlaMEM5cTU0UlVBbGdaM0E0Sloyc29oNWplSC1tQVNxRzhGRWJQN3RR?oc=5\" target=\"_blank\">Dressed to impress, not to waste: Slow Glamour Ball celebrates vintage fashion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Brooklyn Paper</font>"
     }
   ],
   "NationalDevelopment": [
+    {
+      "title": "OG&E earns national accreditation for economic development efforts - The Journal Record",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFRGU2g0d3lDVmlJbjZ6OUR2TktaVDcxb1NYdmx1b09hN3FQbE1vbkpUclJ4YWtkOWhqaTR6ZUhvSGhUelJuRDFlQUpNcHB2Y2VCQ1dadm1nS29JSW80MFdsRy1FOWJSZWUyVGR6SkpBYTFjbjZUeGQyWjNOSjI5RWJ3?oc=5",
+      "source": "The Journal Record",
+      "published": "Fri, 11 Dec 2026 03:20:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFRGU2g0d3lDVmlJbjZ6OUR2TktaVDcxb1NYdmx1b09hN3FQbE1vbkpUclJ4YWtkOWhqaTR6ZUhvSGhUelJuRDFlQUpNcHB2Y2VCQ1dadm1nS29JSW80MFdsRy1FOWJSZWUyVGR6SkpBYTFjbjZUeGQyWjNOSjI5RWJ3?oc=5\" target=\"_blank\">OG&amp;E earns national accreditation for economic development efforts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Journal Record</font>"
+    },
     {
       "title": "UN80 Hub Supports National Development Planning, Anticipatory Governance - SDG Knowledge Hub",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0VYMjNGaWxaWktkWjd3MGpWTXpRRVl6blZpZHJyS0JXTl80QzlkQXkxaldZd1hSSGR4aDFEMlFJck1OcjByRlVUOFBYYVdaUWo4NEkzakNhdERPSk1rb1o1cEJFWGNwMFo2WnJIcGhGZ0ZqRFd3aGJiYlBtdnZIdHBOV0NmLUdwTDFRRXlaRHU5S1lWX1FYeXdLOWkxc1E?oc=5",
@@ -434,11 +441,11 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0VYMjNGaWxaWktkWjd3MGpWTXpRRVl6blZpZHJyS0JXTl80QzlkQXkxaldZd1hSSGR4aDFEMlFJck1OcjByRlVUOFBYYVdaUWo4NEkzakNhdERPSk1rb1o1cEJFWGNwMFo2WnJIcGhGZ0ZqRFd3aGJiYlBtdnZIdHBOV0NmLUdwTDFRRXlaRHU5S1lWX1FYeXdLOWkxc1E?oc=5\" target=\"_blank\">UN80 Hub Supports National Development Planning, Anticipatory Governance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SDG Knowledge Hub</font>"
     },
     {
-      "title": "National Development Agency and Czech Embassy Discuss Mechanisms to Support Joint Investments - Libya Update News - Libya Update News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRk84WTVaZHQyVUdUMXdFa3RCQzU4b1BHd3RUd2tiM2ZnTWhXVE1ISTNTczRQbU1jTHh5eFVKb1BoeHkyRGs4TWlKOS1WLVBSWGk3OXg2YUV6WXhDMDJoRm1qanJrZUlPbVBqdndTYWZCNUdaUk54eURxYVdBYjNxNmFSbjJPTFZmRDlLVkJyUXdDekNfU2o1YjdhRG5UWFNzZVF6T1JMZ2cyWGpLX0laZFhvQzNuWW93cXc?oc=5",
-      "source": "Libya Update News - Libya Update News",
-      "published": "Thu, 10 Dec 2026 06:55:38 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNRk84WTVaZHQyVUdUMXdFa3RCQzU4b1BHd3RUd2tiM2ZnTWhXVE1ISTNTczRQbU1jTHh5eFVKb1BoeHkyRGs4TWlKOS1WLVBSWGk3OXg2YUV6WXhDMDJoRm1qanJrZUlPbVBqdndTYWZCNUdaUk54eURxYVdBYjNxNmFSbjJPTFZmRDlLVkJyUXdDekNfU2o1YjdhRG5UWFNzZVF6T1JMZ2cyWGpLX0laZFhvQzNuWW93cXc?oc=5\" target=\"_blank\">National Development Agency and Czech Embassy Discuss Mechanisms to Support Joint Investments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Libya Update News - Libya Update News</font>"
+      "title": "Gabon seeks private-sector funding for 63% of $45bn national development plan - IntelliNews",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3lmbGVXN0lXVHZTWHRUWEZnNmx3ampYRkU2cGRfSTQ5UWdVb25kZ21tcmxMRXhwd2RGcVJXQUNoZW5SaGZxNzNrcTM4Q0pqT29VWnJUYlNIUVhOZmdqcUVZeUxGQ0N2bUpmRm1nMmpOZWREaUZCZ2lVTDdOQ3ZjT1loMG5nd2I3TDN5ZFlXYndyUmVYNFBnblR6V2tCZ0NuM2xXa0lhTQ?oc=5",
+      "source": "IntelliNews",
+      "published": "Fri, 11 Dec 2026 12:03:31 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3lmbGVXN0lXVHZTWHRUWEZnNmx3ampYRkU2cGRfSTQ5UWdVb25kZ21tcmxMRXhwd2RGcVJXQUNoZW5SaGZxNzNrcTM4Q0pqT29VWnJUYlNIUVhOZmdqcUVZeUxGQ0N2bUpmRm1nMmpOZWREaUZCZ2lVTDdOQ3ZjT1loMG5nd2I3TDN5ZFlXYndyUmVYNFBnblR6V2tCZ0NuM2xXa0lhTQ?oc=5\" target=\"_blank\">Gabon seeks private-sector funding for 63% of $45bn national development plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntelliNews</font>"
     },
     {
       "title": "2027 U.S. Development Team Championships Lineup Announced - U.S. Figure Skating",
@@ -448,18 +455,25 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQU29VbXdSSUZxUVpjNEIwZl84VVVLQXdWWjU2aXFtRUNUQllHdnMyTWNYR2NnU1NUTFU5MVdVTGVPbHZWcXc4dmh0WjVhSk11M01rZ0FvcXpoM2ZnbzNwU0dXLTdoWTBnRGk1U2hsX0piUnYxUTFkLVN0OXZzRTJ3MjV0R0VxS0JWWS1KNVlvS2sta0ozSW1EVmZROGpKS1JrODZnNWUwREw0b3pKa1NmRlQ2ZG5hUQ?oc=5\" target=\"_blank\">2027 U.S. Development Team Championships Lineup Announced</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">U.S. Figure Skating</font>"
     },
     {
-      "title": "Hong Kong can be a catalyst for national innovation - chinadailyhk",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWTU5OcktMN1JWUEVQZDFOcVhvajhVelE4QTVvemlLbW5peGlzWlJqU2hlNlpHTkZBalFOWDJwVi16a3piMGo0VWNoMUVpbkJnU0VnVVJzSHI?oc=5",
-      "source": "chinadailyhk",
-      "published": "Thu, 10 Dec 2026 16:21:32 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWTU5OcktMN1JWUEVQZDFOcVhvajhVelE4QTVvemlLbW5peGlzWlJqU2hlNlpHTkZBalFOWDJwVi16a3piMGo0VWNoMUVpbkJnU0VnVVJzSHI?oc=5\" target=\"_blank\">Hong Kong can be a catalyst for national innovation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">chinadailyhk</font>"
+      "title": "7th Biomanufacturing Industry Conference Kicks Off in Shenzhen – National Biomanufacturing Industry Innovation Center Officially Fully Operational - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51WlZ3LWhveHl6azZRdmhxMXlEODhNaDBrMUZlcDIxMXk5dlNvb2w4bTlvSjlmZjh0ejk5NEcyQ3pxUU1NTkExbktUSXl1VHdQb0pN?oc=5",
+      "source": "36Kr",
+      "published": "Fri, 11 Dec 2026 09:24:31 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE51WlZ3LWhveHl6azZRdmhxMXlEODhNaDBrMUZlcDIxMXk5dlNvb2w4bTlvSjlmZjh0ejk5NEcyQ3pxUU1NTkExbktUSXl1VHdQb0pN?oc=5\" target=\"_blank\">7th Biomanufacturing Industry Conference Kicks Off in Shenzhen – National Biomanufacturing Industry Innovation Center Officially Fully Operational</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>"
     },
     {
-      "title": "Overseas Vietnamese in China seek to contribute expertise to national development - Vietnam+ (VietnamPlus)",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd29TQ0xqaXUyVUxNeDN0WHVLbGZXTzgtZVlhckxIdElDaTNtLUxJeUhReG11TWt2bXJYa1RSMzJKaXkzTjYwWEY4OFNfZEFEeElwT09hTHVSUnRaejdRbmMxekpVSldZM0ViZVNqN3lhMXFYR2tJMlhjSERDM0YzTkZ4SGExeXoyUnV6RVRaWmlrMFN0dy1fUHRWbmtFTmxRQ09lNFFUN3B1QWttUndXbFlqT1Y3aGlNUUllR0ZOOA?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "published": "Thu, 10 Dec 2026 20:40:31 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOd29TQ0xqaXUyVUxNeDN0WHVLbGZXTzgtZVlhckxIdElDaTNtLUxJeUhReG11TWt2bXJYa1RSMzJKaXkzTjYwWEY4OFNfZEFEeElwT09hTHVSUnRaejdRbmMxekpVSldZM0ViZVNqN3lhMXFYR2tJMlhjSERDM0YzTkZ4SGExeXoyUnV6RVRaWmlrMFN0dy1fUHRWbmtFTmxRQ09lNFFUN3B1QWttUndXbFlqT1Y3aGlNUUllR0ZOOA?oc=5\" target=\"_blank\">Overseas Vietnamese in China seek to contribute expertise to national development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam+ (VietnamPlus)</font>"
+      "title": "Sahiba Gafarova highlights Heydar Aliyev's legacy in Azerbaijan's national development - AzerNews",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tRDZWNE5YMHRRZTRGVC01VFBXRHFuZ2RiMnBYVmJjSUxkQ09Ea0JzTm5pU0NMS3BiblZxSjhpTjZnTlNxLW5XeVRRakt4LVBhMlNYTA?oc=5",
+      "source": "AzerNews",
+      "published": "Fri, 11 Dec 2026 07:36:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tRDZWNE5YMHRRZTRGVC01VFBXRHFuZ2RiMnBYVmJjSUxkQ09Ea0JzTm5pU0NMS3BiblZxSjhpTjZnTlNxLW5XeVRRakt4LVBhMlNYTA?oc=5\" target=\"_blank\">Sahiba Gafarova highlights Heydar Aliyev's legacy in Azerbaijan's national development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AzerNews</font>"
+    },
+    {
+      "title": "'We refuse to be puppets': First Nation leaders slam bills 140, 155 at Queen's Park - CBC",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc19PWGVLaDRTVndCRU1BUWowLWZYclRJZTQtaFZtRmVOWE5aZDEyLUFLNGhNSktsVUgwbzdaN3ZOc1F4NE5qMzJsZzlHWHNpcGdvUEYtZ1RVRl9oZDFqczhXelZ3TnBpU2VJVnRTRnJ5QlQ5cGVCT1BwdTBJcmg1bWpka1RPM2xJU0lNN2RObFY5Zw?oc=5",
+      "source": "CBC",
+      "published": "Fri, 11 Dec 2026 16:31:26 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNc19PWGVLaDRTVndCRU1BUWowLWZYclRJZTQtaFZtRmVOWE5aZDEyLUFLNGhNSktsVUgwbzdaN3ZOc1F4NE5qMzJsZzlHWHNpcGdvUEYtZ1RVRl9oZDFqczhXelZ3TnBpU2VJVnRTRnJ5QlQ5cGVCT1BwdTBJcmg1bWpka1RPM2xJU0lNN2RObFY5Zw?oc=5\" target=\"_blank\">'We refuse to be puppets': First Nation leaders slam bills 140, 155 at Queen's Park</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>"
     },
     {
       "title": "Data, experts say that despite national development challenges, 'Deals are getting done in Boise' - Boise Dev",
@@ -469,32 +483,18 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNMDBiM09qdVdkWXZZNVN1UDlvQnFHeDlHalBOLWU5S0pEM3hMUGNlREh1TEFtWVlmODA2aHJ5ZG9UalVPc0pPenh6aHhlVmd3eFVlUlkxWXNoOFg1enVRdHM1RUhza0VGWGZBU3ZaZEtTZDdBcXB5UGpSZmlyMWNkSlcyVUtfTGpVeHRCWlFjWmJoWTdaRjRnaHJTOXRCMGZ1aW1vOXpTMWZzb05aVWNnYi1XaFlpU0JaX0J0WENCT0pZVUpXaFpj?oc=5\" target=\"_blank\">Data, experts say that despite national development challenges, 'Deals are getting done in Boise'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Boise Dev</font>"
     },
     {
-      "title": "Dressing the Nation: How Africa Is Using Textiles to Drive Nationalism and Industrial Sovereignty - Fibre2Fashion",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWFpDNDZiQmp4MjU3ei0zaldwVzF3Y29CdEFKWGpUYllRczd2alVOVlpLLXhHX3luVnFqSGNlVjZHSHBDOGdOM0RBdGFVMHZNVmMwVFJjSkJCYnRvQlU0dzkySnhXa3dmZEJBV09fSkFMdjlsNGY0MklweUhvWE92RkYtQ1ZTd01kbi1yNlVKZW5NdkxRUEh4OEFwSk9BREN1eUVIZnZ5bVpFTjdvZTZvNGJ1VW8yNTNxMV9sSVhPOF8tSUQwWDVRVk1fbjJrbFJIeEgtVkhfZDhmam5UUFZUOG8xdw?oc=5",
-      "source": "Fibre2Fashion",
-      "published": "Thu, 10 Dec 2026 10:14:52 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWFpDNDZiQmp4MjU3ei0zaldwVzF3Y29CdEFKWGpUYllRczd2alVOVlpLLXhHX3luVnFqSGNlVjZHSHBDOGdOM0RBdGFVMHZNVmMwVFJjSkJCYnRvQlU0dzkySnhXa3dmZEJBV09fSkFMdjlsNGY0MklweUhvWE92RkYtQ1ZTd01kbi1yNlVKZW5NdkxRUEh4OEFwSk9BREN1eUVIZnZ5bVpFTjdvZTZvNGJ1VW8yNTNxMV9sSVhPOF8tSUQwWDVRVk1fbjJrbFJIeEgtVkhfZDhmam5UUFZUOG8xdw?oc=5\" target=\"_blank\">Dressing the Nation: How Africa Is Using Textiles to Drive Nationalism and Industrial Sovereignty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fibre2Fashion</font>"
+      "title": "NIPSS Experience Must Translate into National Development, NCoS Boss Tells Course 48 Participants - PRNigeria News",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nc2lUeGJFaEwwQnRIWG1qbDEzWkV0dHVTQWh1LUo2T1BkSG1Cbnk0SHFPb0lXWWkzbGZLc2N1WWVfTEtaTXp5SFZuVGxUVTdXdHFKUVdiM1ZoYTBuU3FocVFYd2FaUQ?oc=5",
+      "source": "PRNigeria News",
+      "published": "Fri, 11 Dec 2026 07:30:29 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nc2lUeGJFaEwwQnRIWG1qbDEzWkV0dHVTQWh1LUo2T1BkSG1Cbnk0SHFPb0lXWWkzbGZLc2N1WWVfTEtaTXp5SFZuVGxUVTdXdHFKUVdiM1ZoYTBuU3FocVFYd2FaUQ?oc=5\" target=\"_blank\">NIPSS Experience Must Translate into National Development, NCoS Boss Tells Course 48 Participants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PRNigeria News</font>"
     },
     {
-      "title": "Leveraging the resources of overseas Vietnamese in the new era of development. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3k5b0RRMU4xVUFab1JvQkotMkVSeXdDdTBVcUg3dTVBVE4tcERqMWJCdEx3d25kS1VtQmQyUlpZUFZCbDdlV2F1aHVsWWE3eld1bklGWDgyd0tVeDN1R3d4VXVDaUZRejkwN1hocUZzbVFHamhEMTlqYVRQX19kQURqUmRMdTQ0bExoMUpWb0ZOTDJfMlpsek84T25hdjlqSzl3Ni1R?oc=5",
-      "source": "Vietnam.vn",
-      "published": "Fri, 11 Dec 2026 02:27:38 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3k5b0RRMU4xVUFab1JvQkotMkVSeXdDdTBVcUg3dTVBVE4tcERqMWJCdEx3d25kS1VtQmQyUlpZUFZCbDdlV2F1aHVsWWE3eld1bklGWDgyd0tVeDN1R3d4VXVDaUZRejkwN1hocUZzbVFHamhEMTlqYVRQX19kQURqUmRMdTQ0bExoMUpWb0ZOTDJfMlpsek84T25hdjlqSzl3Ni1R?oc=5\" target=\"_blank\">Leveraging the resources of overseas Vietnamese in the new era of development.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>"
-    },
-    {
-      "title": "Challenges Should Inspire National Development – Dr. Vanderpuije - DailyGuide Network",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaTZhYjRMa0dISjEzVkVKNG5pc19UTGVINDJtTjJxWnJKd1NITllONkRrMS1paDhtZENaS0ZncHE1YjFUMnpRSjhVS0FCVExkbG40bFoxV1lmWEwyc2xzU2RHNU55S2tRaDlTc2xKS0tzMENxYzdqTTlBblk3bGpXVkJXdVJDeVFKTDNsSEZ1d0Z1MVROS3R3?oc=5",
-      "source": "DailyGuide Network",
-      "published": "Thu, 10 Dec 2026 13:14:46 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOaTZhYjRMa0dISjEzVkVKNG5pc19UTGVINDJtTjJxWnJKd1NITllONkRrMS1paDhtZENaS0ZncHE1YjFUMnpRSjhVS0FCVExkbG40bFoxV1lmWEwyc2xzU2RHNU55S2tRaDlTc2xKS0tzMENxYzdqTTlBblk3bGpXVkJXdVJDeVFKTDNsSEZ1d0Z1MVROS3R3?oc=5\" target=\"_blank\">Challenges Should Inspire National Development – Dr. Vanderpuije</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DailyGuide Network</font>"
-    },
-    {
-      "title": "Emerging Cybersecurity Attacks: Evidence, institutional risks and national development implications - GhanaWeb",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNTd2T2Q5S2l2NVFxWDNDcUF5cTlrWk1oc0c5VmtOWWRvSU1ja2RhR01wQW02cE1TNlJ4QVg0Ti12YWYySnowVzV5XzJKMERDbGpIdDZpZGUzUWN5anBlRUNJMW04aDUwOEtvVHFvVFlRSkhuYldQTVN3Q2ZjZ2FOMlpHZlphZWwxLXFFdXQxVGFvejVhZGdmMU80TVpMa0ltTC0wX09rcUM3VFZOWkZGdFExTFFrN3ByQUVIWnJlWXRjLWVERFFXWjZ4amlzTDFRUWJuNjlkOVk2MlozaEVjZG4tUi1FaFk1?oc=5",
-      "source": "GhanaWeb",
-      "published": "Mon, 07 Dec 2026 23:03:48 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNTd2T2Q5S2l2NVFxWDNDcUF5cTlrWk1oc0c5VmtOWWRvSU1ja2RhR01wQW02cE1TNlJ4QVg0Ti12YWYySnowVzV5XzJKMERDbGpIdDZpZGUzUWN5anBlRUNJMW04aDUwOEtvVHFvVFlRSkhuYldQTVN3Q2ZjZ2FOMlpHZlphZWwxLXFFdXQxVGFvejVhZGdmMU80TVpMa0ltTC0wX09rcUM3VFZOWkZGdFExTFFrN3ByQUVIWnJlWXRjLWVERFFXWjZ4amlzTDFRUWJuNjlkOVk2MlozaEVjZG4tUi1FaFk1?oc=5\" target=\"_blank\">Emerging Cybersecurity Attacks: Evidence, institutional risks and national development implications</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GhanaWeb</font>"
+      "title": "Amir Hamzah hopes to play continued role in national development - The Star",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONW9UMjJxS0xwZEQ1T2pMSDY2WXVCTXJYT21CSVkxTXRjTjlqX3ZhejdTN3MzdkROWDd5TTFSRTNUNEkxYkstUHRhSk5aYkMtOU9PcGdTZ2x5U0ZCY1pxT01vR2F4b2J3VDFrZGV6cUtlVl9BMEduYlFpbGY2NVF0NjR0NG0ycmZTeGIyeUdtdHVFSTIwdE1QVjZkNmQtWjgxSS1mOWRXRVdoa0phcWR6T3lHUGg?oc=5",
+      "source": "The Star",
+      "published": "Fri, 11 Dec 2026 12:42:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONW9UMjJxS0xwZEQ1T2pMSDY2WXVCTXJYT21CSVkxTXRjTjlqX3ZhejdTN3MzdkROWDd5TTFSRTNUNEkxYkstUHRhSk5aYkMtOU9PcGdTZ2x5U0ZCY1pxT01vR2F4b2J3VDFrZGV6cUtlVl9BMEduYlFpbGY2NVF0NjR0NG0ycmZTeGIyeUdtdHVFSTIwdE1QVjZkNmQtWjgxSS1mOWRXRVdoa0phcWR6T3lHUGg?oc=5\" target=\"_blank\">Amir Hamzah hopes to play continued role in national development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>"
     },
     {
       "title": "Rwanda Strengthens Use of Satellite Data to Support National Development - Space in Africa",
@@ -502,13 +502,6 @@
       "source": "Space in Africa",
       "published": "Tue, 01 Dec 2026 14:52:24 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNbE8xT29RZkJmcWdoUnR5RF90NHNEckxVZEdvbG5sWFYySl9BbzJjWmFtb25qWUp4b0dST1RDR0lUZW9KVG55STBra1NjLVpvMkhhajBkTVRpd09UUEdmZVRFV1FrTnY5M1JuRXhVYWM5SjdOSE5xSUdLb1MtVFBMSjA4dENyaGcyTVRjZXY3MGRtODdHdkJQdFJkSF9rajd4UDdFdGNydmxxSFRZb1JZ?oc=5\" target=\"_blank\">Rwanda Strengthens Use of Satellite Data to Support National Development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Space in Africa</font>"
-    },
-    {
-      "title": "National Development Needs Clean Hands And Clean Minds Well Done - Modern Ghana",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVhyX2pxd0hGUU1kUHF2YjNlSDlBbkhrbVF5RmtxUHV2NldUanFLQWZIU3BqT2M0dm1jbGp4d1FKZnFXNnQ0OUtFMjN6M2RSNHRxY2NHdjU0U0RiMko5ckpCejgzZ3FpOVZqUHNtZFM2dW9IY1VRRjNHUmdpRXV4Q1pJdF81Mk9HV2JJUXM4aTAxZDY1NDQtRXln0gGYAUFVX3lxTFBWNUJIMDZEalgzVmZUU1JYWlNjX1drMldCa3FFWkZzSEI4WXdzVTdsMm1tZEgteG92MlFnN1lRb3lPZ1N0ZXpLYlVFSUlrQnc2RjRhT1RSOFkzdmtuM1UyQ2VRQXkySGtFUW5GNTdIR3Z2MWMxU3kxWG9FY3JrVnFpVS1iVDBVZFRxSnRmVUcyc1ZpU3U2eGQt?oc=5",
-      "source": "Modern Ghana",
-      "published": "Tue, 08 Dec 2026 08:45:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVhyX2pxd0hGUU1kUHF2YjNlSDlBbkhrbVF5RmtxUHV2NldUanFLQWZIU3BqT2M0dm1jbGp4d1FKZnFXNnQ0OUtFMjN6M2RSNHRxY2NHdjU0U0RiMko5ckpCejgzZ3FpOVZqUHNtZFM2dW9IY1VRRjNHUmdpRXV4Q1pJdF81Mk9HV2JJUXM4aTAxZDY1NDQtRXln0gGYAUFVX3lxTFBWNUJIMDZEalgzVmZUU1JYWlNjX1drMldCa3FFWkZzSEI4WXdzVTdsMm1tZEgteG92MlFnN1lRb3lPZ1N0ZXpLYlVFSUlrQnc2RjRhT1RSOFkzdmtuM1UyQ2VRQXkySGtFUW5GNTdIR3Z2MWMxU3kxWG9FY3JrVnFpVS1iVDBVZFRxSnRmVUcyc1ZpU3U2eGQt?oc=5\" target=\"_blank\">National Development Needs Clean Hands And Clean Minds Well Done</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Modern Ghana</font>"
     },
     {
       "title": "Vietnam seeks to harness overseas Vietnamese expertise for national development - Báo VietNamNet",
@@ -525,6 +518,20 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3pLRjJWc2pUMFhuVlJLbzlKaC1pUVRzZ0hyMU5nZVdnM3VEY0x4ZGt6RW1ieWx6dkdMOG1HRW56SkljbkhteXg0RGtFX2c4TG9iR0tnQjBqYUZEM3VmMWpDcnBocDJZOHFlejh2akszSW5VamVOUEJqUjd5WXNKaEdCUTVHbllhMTR0OUVtaWhDUDNyQmprUDM2OUZiYlFQWFQ3VG1UaFBXY1FMQXdkUjg5UktVRlU?oc=5\" target=\"_blank\">UNDP Results in Support of the Kyrgyz Republic’s National Development Priorities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">United Nations Development Programme</font>"
     },
     {
+      "title": "Cabinet approves National Apprenticeship Policy to boost skills development - The Point Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjFoMlM3R1ZMcWNZUDFrUDVwUHptMEUwWG1BR0Y2UmluNmhZWmxnd2VOZlFhT3dIN2lqUVRnNnJWeUE2STdvc04wNGRIU3V6Z2psTW1KQ21zdUVScXUySFdJZWZBSDRldnhZU0lTc2dqU2xLbHZSWDIwTVBDNnRSVXFiSGV5bTBvc3lIM05ZcGhibTBIcmdqd0tIbmY2V0x4WkI4NUJ2SGFYS0RzQlIwMC0tT29FazZqWUFka2JPeHU?oc=5",
+      "source": "The Point Newspaper",
+      "published": "Fri, 11 Dec 2026 12:58:09 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjFoMlM3R1ZMcWNZUDFrUDVwUHptMEUwWG1BR0Y2UmluNmhZWmxnd2VOZlFhT3dIN2lqUVRnNnJWeUE2STdvc04wNGRIU3V6Z2psTW1KQ21zdUVScXUySFdJZWZBSDRldnhZU0lTc2dqU2xLbHZSWDIwTVBDNnRSVXFiSGV5bTBvc3lIM05ZcGhibTBIcmdqd0tIbmY2V0x4WkI4NUJ2SGFYS0RzQlIwMC0tT29FazZqWUFka2JPeHU?oc=5\" target=\"_blank\">Cabinet approves National Apprenticeship Policy to boost skills development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Point Newspaper</font>"
+    },
+    {
+      "title": "Promoting the leading role of the people in the new stage of national development. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGZNT2VDc3NNZkFlMmNqeFV5SXlnNktwWEhRVUNhZ3pqeGV0eU9pajF1Z3BnODdteXN6YW9jMEthLVJYV1RPVHVpbjZIUXIzQl9SVzdZaEdPWmdncWRpcmV5RFh0blhrQll0T3RRaW9kYUNCOVhTc1pZa3pnRno4enp0Vmk4Tjh0OWZqNVRCNFFsZ0FiOVRySld1QWJ2SWZyd2FuZ0MwdUJZdnc?oc=5",
+      "source": "Vietnam.vn",
+      "published": "Fri, 11 Dec 2026 18:54:49 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGZNT2VDc3NNZkFlMmNqeFV5SXlnNktwWEhRVUNhZ3pqeGV0eU9pajF1Z3BnODdteXN6YW9jMEthLVJYV1RPVHVpbjZIUXIzQl9SVzdZaEdPWmdncWRpcmV5RFh0blhrQll0T3RRaW9kYUNCOVhTc1pZa3pnRno4enp0Vmk4Tjh0OWZqNVRCNFFsZ0FiOVRySld1QWJ2SWZyd2FuZ0MwdUJZdnc?oc=5\" target=\"_blank\">Promoting the leading role of the people in the new stage of national development.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>"
+    },
+    {
       "title": "Overseas Vietnamese urged to contribute expertise to national development - Nhan Dan Online",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXdLdkZ3RVItbHZSUzdFR2N5bHRvYlNEVDI3MGhzRk5YVU95RmMtWnpYdEpWdXVNdjRoUGQ3UTNPYWZ4S09NM0JYS19BOXMzdWtUS1htU0xkTlM3RkprRlhKRnBObEhVZ2NxN1JnRDJhLXcxLXRxY3ZMVUFoOUVCX1VuU19WZ2phMjJyN1JsX2dvY3cySlBScnphNm51R3FjTTlwVUJ6UHZCSmY4U1RaTA?oc=5",
       "source": "Nhan Dan Online",
@@ -532,32 +539,25 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXdLdkZ3RVItbHZSUzdFR2N5bHRvYlNEVDI3MGhzRk5YVU95RmMtWnpYdEpWdXVNdjRoUGQ3UTNPYWZ4S09NM0JYS19BOXMzdWtUS1htU0xkTlM3RkprRlhKRnBObEhVZ2NxN1JnRDJhLXcxLXRxY3ZMVUFoOUVCX1VuU19WZ2phMjJyN1JsX2dvY3cySlBScnphNm51R3FjTTlwVUJ6UHZCSmY4U1RaTA?oc=5\" target=\"_blank\">Overseas Vietnamese urged to contribute expertise to national development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nhan Dan Online</font>"
     },
     {
-      "title": "National identity central to UAE's development, Culture Minister says - The National",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTRnR0VFOHFRcVJ5NE1tV2lhZW13dUtqd2ppcjlMdGc5dmpBeEZDcW5ZY1RDcHVKZlZ1c3RsQS1iTFR6ZmN2VWFJLXJXSG5mWXZVLXlLeFBVUkJka2dCRlowOXN5Ty1SX21yYUEwNVB0LUdLZzZpN1lLQ3Vob2VKV3JDbXBUTTFVTkdDTTRxQ2I4Q1QtWERzSm9PcTMtdkJPd0pRTzFKNFRteG8wa0QwQ0l6OWw3QjdMeUppQUNUTVdaZw?oc=5",
-      "source": "The National",
-      "published": "Wed, 09 Dec 2026 11:55:29 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTRnR0VFOHFRcVJ5NE1tV2lhZW13dUtqd2ppcjlMdGc5dmpBeEZDcW5ZY1RDcHVKZlZ1c3RsQS1iTFR6ZmN2VWFJLXJXSG5mWXZVLXlLeFBVUkJka2dCRlowOXN5Ty1SX21yYUEwNVB0LUdLZzZpN1lLQ3Vob2VKV3JDbXBUTTFVTkdDTTRxQ2I4Q1QtWERzSm9PcTMtdkJPd0pRTzFKNFRteG8wa0QwQ0l6OWw3QjdMeUppQUNUTVdaZw?oc=5\" target=\"_blank\">National identity central to UAE's development, Culture Minister says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>"
+      "title": "PM urges overseas Vietnamese to contribute their talents to national development - Vietnam+ (VietnamPlus)",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1k3aU5IQk5qaWxya2VVMXpGaXlrV0FSTkRIdDd1akZwMGtWcDJTRm5WbmdsdFdNajNQbzFnNG9PcXNpbGpWRTZuM0VLdm5Qc0lHWkxxcTJUMlZNOHZXRUFjSjUzV0p2NVpjbkljelZMaTFPMmpSTTVaTDlOdExTQ3FpY01uLVRlUElYOGRkSjNVMjcyZGtRclNVQnF1VnNvMnVWa1IyZXBxTlVOdzFDcWlxbXRTcWFEczRya3BR?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "published": "Tue, 08 Dec 2026 13:23:19 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1k3aU5IQk5qaWxya2VVMXpGaXlrV0FSTkRIdDd1akZwMGtWcDJTRm5WbmdsdFdNajNQbzFnNG9PcXNpbGpWRTZuM0VLdm5Qc0lHWkxxcTJUMlZNOHZXRUFjSjUzV0p2NVpjbkljelZMaTFPMmpSTTVaTDlOdExTQ3FpY01uLVRlUElYOGRkSjNVMjcyZGtRclNVQnF1VnNvMnVWa1IyZXBxTlVOdzFDcWlxbXRTcWFEczRya3BR?oc=5\" target=\"_blank\">PM urges overseas Vietnamese to contribute their talents to national development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam+ (VietnamPlus)</font>"
     },
     {
-      "title": "African leaders seek to apply lessons from Chinese development model - China Daily",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xdTNpUk5qNy1DQVJhSDZZMkNPNGRRMWRFRXJibXZ4YmdNX3ZXbmFfdEpHblB6LUI0QWxVRWxfQ1hqbzl4ci1HZFpINVl6RHQ4djNUWWZ4OWI1QzY3T2pmMXByMkVpcWZNWFF0WWdwQ0pQWXdLVXRNaW85cDJnUQ?oc=5",
-      "source": "China Daily",
-      "published": "Thu, 10 Dec 2026 01:19:12 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1xdTNpUk5qNy1DQVJhSDZZMkNPNGRRMWRFRXJibXZ4YmdNX3ZXbmFfdEpHblB6LUI0QWxVRWxfQ1hqbzl4ci1HZFpINVl6RHQ4djNUWWZ4OWI1QzY3T2pmMXByMkVpcWZNWFF0WWdwQ0pQWXdLVXRNaW85cDJnUQ?oc=5\" target=\"_blank\">African leaders seek to apply lessons from Chinese development model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">China Daily</font>"
+      "title": "Govt moves to upgrade Adult Literacy Unit to full department - Daily Monitor",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2VkR2N3Q1VCdGdkTjE4MUd6UWNERllubnB3YmlCLUJQenNPdFJta3JsYlZxYkhLemJCb1NtLVE2WFljNWtfbXpVMS1CMjhnN1JrUFRHV2xEc0UwN3M5ZGMyRktta3VDb3pzdHBmRlB0NkRfUWF4cUpUa1ZrRlphd0dpZ3VaVDA4dWZsWWVKVmtqeWxkZzBWbWdTcWVYWHdYbTdhUzA4aU5MSWgxeHd0Y3NaYUkxV2c?oc=5",
+      "source": "Daily Monitor",
+      "published": "Fri, 11 Dec 2026 14:30:48 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2VkR2N3Q1VCdGdkTjE4MUd6UWNERllubnB3YmlCLUJQenNPdFJta3JsYlZxYkhLemJCb1NtLVE2WFljNWtfbXpVMS1CMjhnN1JrUFRHV2xEc0UwN3M5ZGMyRktta3VDb3pzdHBmRlB0NkRfUWF4cUpUa1ZrRlphd0dpZ3VaVDA4dWZsWWVKVmtqeWxkZzBWbWdTcWVYWHdYbTdhUzA4aU5MSWgxeHd0Y3NaYUkxV2c?oc=5\" target=\"_blank\">Govt moves to upgrade Adult Literacy Unit to full department</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Monitor</font>"
     },
     {
-      "title": "Promoting role of cultural bridges to enhance national soft power - Nhan Dan Online",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPelJscjRIMll1X01fRGxCM1B2VDU5Q3FubWFFOTVZdTV1Rmg4ekRLcnhDR1ZPdzc3RzYxdG90OFozejJGQVV6ajBwUW5yTEVBTTRjLU1WZnkwaVFPWmNSNUFZR2Q4V3lNbFpaRUc5ekFqS0JXaTNXSWh0M2d1ZVNQOGFVY0RfWjFUSzZBNVZDaVlLUVNSZ1FoVjNLT3BldV9OUXZmT0lB?oc=5",
-      "source": "Nhan Dan Online",
-      "published": "Thu, 10 Dec 2026 13:29:20 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPelJscjRIMll1X01fRGxCM1B2VDU5Q3FubWFFOTVZdTV1Rmg4ekRLcnhDR1ZPdzc3RzYxdG90OFozejJGQVV6ajBwUW5yTEVBTTRjLU1WZnkwaVFPWmNSNUFZR2Q4V3lNbFpaRUc5ekFqS0JXaTNXSWh0M2d1ZVNQOGFVY0RfWjFUSzZBNVZDaVlLUVNSZ1FoVjNLT3BldV9OUXZmT0lB?oc=5\" target=\"_blank\">Promoting role of cultural bridges to enhance national soft power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nhan Dan Online</font>"
-    },
-    {
-      "title": "Building upon traditions in the new era of development. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLXd1LWVtTzhwUHJrY1hBczMzaEx6ZVVVNWNVQmpFb2JLekdmN3Z3MjB6WE1PT2tXMTdxR0xMX2lBRVJyTlpiWmFGNng2dm1ac0VTN1A0NnIxa1V6SThjMndlRHFLNzNUZWVXSEowWmlIeWRNWkZZTUJfdlN0ejhVTXVzVDY?oc=5",
-      "source": "Vietnam.vn",
-      "published": "Fri, 11 Dec 2026 03:10:17 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPLXd1LWVtTzhwUHJrY1hBczMzaEx6ZVVVNWNVQmpFb2JLekdmN3Z3MjB6WE1PT2tXMTdxR0xMX2lBRVJyTlpiWmFGNng2dm1ac0VTN1A0NnIxa1V6SThjMndlRHFLNzNUZWVXSEowWmlIeWRNWkZZTUJfdlN0ejhVTXVzVDY?oc=5\" target=\"_blank\">Building upon traditions in the new era of development.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>"
+      "title": "Chang praised for distinguished career, dedication to national development. | News - Jamaica Gleaner",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSF9tS0wtRTJZREdaaVRlRWFFaUpLeEFGaVg4N1Y2QmNSM2VvcXpBb2QzY1VPOUxBaWhVZEYxcjhaZHFvNUZnTHY2aTBwMDFkQ3NPVFBqWlRjVDNKSzhPT2FqVWlhbjlxQ05hTmdJbkNHTDljMTFNa0x0Y1RRb2hrUEQxOVlPRC1sMUE5dWN5b3FJZG1zRnBkOTdITDNEc3h1OFRrZ2R1LW9TZlhHSkNCaHFWQW9tQQ?oc=5",
+      "source": "Jamaica Gleaner",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNSF9tS0wtRTJZREdaaVRlRWFFaUpLeEFGaVg4N1Y2QmNSM2VvcXpBb2QzY1VPOUxBaWhVZEYxcjhaZHFvNUZnTHY2aTBwMDFkQ3NPVFBqWlRjVDNKSzhPT2FqVWlhbjlxQ05hTmdJbkNHTDljMTFNa0x0Y1RRb2hrUEQxOVlPRC1sMUE5dWN5b3FJZG1zRnBkOTdITDNEc3h1OFRrZ2R1LW9TZlhHSkNCaHFWQW9tQQ?oc=5\" target=\"_blank\">Chang praised for distinguished career, dedication to national development. | News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jamaica Gleaner</font>"
     },
     {
       "title": "Cultural development as a driver of growth and national soft power - Nhan Dan Online",
@@ -569,123 +569,46 @@
   ],
   "Education": [
     {
-      "title": "MacKenzie Scott Gives $39M to Native American Education - Native News Online",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcE9qTTBBMEZFSHVvTVY2dWt6bW5mR0hNNXEwampaOG15di1zLXRTdjJ0TWs2TGdUb2ZYYXBsaFkzTDRCcUZ0YWJKbU94QzlHZDFRUC00MlJGb2ZIcnZxTkxYTElETHZnS2U0cnFwSGlyUlpWTlA4MHhwZXhhQnBWMkZFdm1TQWVaOVZrdktSY2YtaGd0d08xSg?oc=5",
-      "source": "Native News Online",
-      "published": "Tue, 08 Dec 2026 21:28:16 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPcE9qTTBBMEZFSHVvTVY2dWt6bW5mR0hNNXEwampaOG15di1zLXRTdjJ0TWs2TGdUb2ZYYXBsaFkzTDRCcUZ0YWJKbU94QzlHZDFRUC00MlJGb2ZIcnZxTkxYTElETHZnS2U0cnFwSGlyUlpWTlA4MHhwZXhhQnBWMkZFdm1TQWVaOVZrdktSY2YtaGd0d08xSg?oc=5\" target=\"_blank\">MacKenzie Scott Gives $39M to Native American Education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Native News Online</font>"
-    },
-    {
-      "title": "Adam Weinberg: One way to restore trust in higher education? Reveal the true cost. - Chicago Tribune",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdEphb0RhT25MVWg0Tm1FQkthal9tZ21wUThaYUhYZlJyVkVFSlAxN1BMTFVlSmc1Z2dFSnE4ZUIycjZjdFI0SXp1Qy0wUnpBTHp1Mjg3VG1IUFBGNFZxdE1SVXNWa1NmdnpCSWR0aFBnT0d2Y0dId0xEY1JZVVJhVmZqSnZGM2Q1ZXpoUG9B?oc=5",
-      "source": "Chicago Tribune",
-      "published": "Wed, 09 Dec 2026 11:00:26 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNdEphb0RhT25MVWg0Tm1FQkthal9tZ21wUThaYUhYZlJyVkVFSlAxN1BMTFVlSmc1Z2dFSnE4ZUIycjZjdFI0SXp1Qy0wUnpBTHp1Mjg3VG1IUFBGNFZxdE1SVXNWa1NmdnpCSWR0aFBnT0d2Y0dId0xEY1JZVVJhVmZqSnZGM2Q1ZXpoUG9B?oc=5\" target=\"_blank\">Adam Weinberg: One way to restore trust in higher education? Reveal the true cost.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chicago Tribune</font>"
-    },
-    {
-      "title": "Education Department revokes American Bar Association’s ability to accredit law schools - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONE9YMUdFWjAxa1NDRXNKdXJFODdzWVNoZFVua0ZxOEJ5ejItTG1KdmdwWkZHNWhjYmJlblRhdjA4Z3hlbXdwME1nVmlxQnc1UmRqc2FVOFBlNDR4ekRiNnB3RHJTR0tlZHFiazNGTER1MXV4OWE1SXVQTVpodGdfTzhycHZOX3NoNFk2dzhHY1I0LTBJMEJNeWlNR3VwRmJQYW9Yc3FXb2UyWVUwaUlNWFhZREZBdnR1UGJhSWQ3b9IBxAFBVV95cUxPcEp3aElVWlZmd2NCang4TjdWNXNYUS1FZTdnSkNkbk9MdEdGLVQwbFFyaWhFS25DUDBKNU5zSHJ2YmtHNE9lRFpTOWlLZ05KLXJjT192WXFQSnZBaVdlX2JSbnVoU2hBZkpDeE5MNXA4XzVIaGxPaXRnSlM1aFY0SlpPNFNIeU1XNHo0M2xZWjRRMXctczlGdVF6WndROHRMY0p2R1pzQ1VFY3pYUTgySVAtMG9xQ3hicWRiLXZ6cWliNVRD?oc=5",
-      "source": "The Hill",
-      "published": "Wed, 09 Dec 2026 22:46:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxONE9YMUdFWjAxa1NDRXNKdXJFODdzWVNoZFVua0ZxOEJ5ejItTG1KdmdwWkZHNWhjYmJlblRhdjA4Z3hlbXdwME1nVmlxQnc1UmRqc2FVOFBlNDR4ekRiNnB3RHJTR0tlZHFiazNGTER1MXV4OWE1SXVQTVpodGdfTzhycHZOX3NoNFk2dzhHY1I0LTBJMEJNeWlNR3VwRmJQYW9Yc3FXb2UyWVUwaUlNWFhZREZBdnR1UGJhSWQ3b9IBxAFBVV95cUxPcEp3aElVWlZmd2NCang4TjdWNXNYUS1FZTdnSkNkbk9MdEdGLVQwbFFyaWhFS25DUDBKNU5zSHJ2YmtHNE9lRFpTOWlLZ05KLXJjT192WXFQSnZBaVdlX2JSbnVoU2hBZkpDeE5MNXA4XzVIaGxPaXRnSlM1aFY0SlpPNFNIeU1XNHo0M2xZWjRRMXctczlGdVF6WndROHRMY0p2R1pzQ1VFY3pYUTgySVAtMG9xQ3hicWRiLXZ6cWliNVRD?oc=5\" target=\"_blank\">Education Department revokes American Bar Association’s ability to accredit law schools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>"
-    },
-    {
-      "title": "Trump administration terminates American Bar Association’s oversight power - Politico",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVRMWnU0ZnZhM1VOdjRPNUFzazlzTlpaTmZ4d0lUMjExeERRR0lxendSQXZSOVZiNkZETnFBdXR1MWpxWjNOejRibkthN1hEaW15TEJyNFJka1M4UnVycnNFWEdhcGRhMExqVXp6SThZQXFZNGxaVmV0cVpQLWJrMUItOVZNdEJiMVNqLVFJWUdwUnpjaC1hemdn?oc=5",
-      "source": "Politico",
-      "published": "Wed, 09 Dec 2026 22:40:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVRMWnU0ZnZhM1VOdjRPNUFzazlzTlpaTmZ4d0lUMjExeERRR0lxendSQXZSOVZiNkZETnFBdXR1MWpxWjNOejRibkthN1hEaW15TEJyNFJka1M4UnVycnNFWEdhcGRhMExqVXp6SThZQXFZNGxaVmV0cVpQLWJrMUItOVZNdEJiMVNqLVFJWUdwUnpjaC1hemdn?oc=5\" target=\"_blank\">Trump administration terminates American Bar Association’s oversight power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>"
-    },
-    {
-      "title": "ABA Accreditation Loss Brings Confusion to Legal Education (1) - Bloomberg Law News",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0ZqVUVkRUZRVnJjWUJiaWZOQ3lISXpnNlhqaWlXdVM5Vy1vMHlJNS0wY2hiQ2hWbWRvZ3hKR2l5TVY1T3ozLUxmNHZJVk1ubnJaRjI0S0xJWUV5RTRmbGNxSDdkV3M5TTFqaUVDTjFmYWVyWXMyNWI0M2hYODMwTmZIUVVFRmwxWUVYdGNENWdvVjM1VjNhT05mNURSaEhQQWxvekRRMDNabm42WGd1SlRoXzJUQXc?oc=5",
-      "source": "Bloomberg Law News",
-      "published": "Thu, 10 Dec 2026 16:29:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0ZqVUVkRUZRVnJjWUJiaWZOQ3lISXpnNlhqaWlXdVM5Vy1vMHlJNS0wY2hiQ2hWbWRvZ3hKR2l5TVY1T3ozLUxmNHZJVk1ubnJaRjI0S0xJWUV5RTRmbGNxSDdkV3M5TTFqaUVDTjFmYWVyWXMyNWI0M2hYODMwTmZIUVVFRmwxWUVYdGNENWdvVjM1VjNhT05mNURSaEhQQWxvekRRMDNabm42WGd1SlRoXzJUQXc?oc=5\" target=\"_blank\">ABA Accreditation Loss Brings Confusion to Legal Education (1)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg Law News</font>"
-    },
-    {
-      "title": "School professionals write Vermont lawmakers, criticizing math errors by the education agency - VTDigger",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR1hhMV9Nd3pFWmZtWnVEZTYtMGZZWDIta3QxRXlZXzAzS3VrYkExMS1HYTdXdVJGREczNVc1dWxrQ3pLNHl3bU54Z3hVZXkyQ2ZhVmpXMWxzUTZZeEFMeXA4TDI5V0Q3YUsxaVpNZlIzdExrNDZfWkhwN3Nha3RQdG1MSGhMeHNDem1fdVdaZ1VjeVYtRHNqRHZPb3RGLTZLbExGV0FiN1B3ZncxbVYzSW8zeFFneEdoeU1jdGxwWkR0UFE?oc=5",
-      "source": "VTDigger",
-      "published": "Wed, 09 Dec 2026 23:52:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR1hhMV9Nd3pFWmZtWnVEZTYtMGZZWDIta3QxRXlZXzAzS3VrYkExMS1HYTdXdVJGREczNVc1dWxrQ3pLNHl3bU54Z3hVZXkyQ2ZhVmpXMWxzUTZZeEFMeXA4TDI5V0Q3YUsxaVpNZlIzdExrNDZfWkhwN3Nha3RQdG1MSGhMeHNDem1fdVdaZ1VjeVYtRHNqRHZPb3RGLTZLbExGV0FiN1B3ZncxbVYzSW8zeFFneEdoeU1jdGxwWkR0UFE?oc=5\" target=\"_blank\">School professionals write Vermont lawmakers, criticizing math errors by the education agency</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VTDigger</font>"
-    },
-    {
-      "title": "The University of Pittsburgh announced the naming of the Carol Z. McGrevin School of Education - University of Pittsburgh",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWswU3hEX01KS3pUY09BeDBXQnkzZlA5d0xianVJTUlmdVFyUC1naGFva3AweE1rb0ZpelZmcXduZ1ZRQ3RFR0ZkcERSUXJQa3dUOVlVTkxWWHRJTkUxVkF4NFp3ajdvTEtIVWlGUEdTR3M4bUQwM2t2M0dickFqb0IyZTZjaHBjMWoxakpXazQyeUp0?oc=5",
-      "source": "University of Pittsburgh",
-      "published": "Wed, 09 Dec 2026 12:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWswU3hEX01KS3pUY09BeDBXQnkzZlA5d0xianVJTUlmdVFyUC1naGFva3AweE1rb0ZpelZmcXduZ1ZRQ3RFR0ZkcERSUXJQa3dUOVlVTkxWWHRJTkUxVkF4NFp3ajdvTEtIVWlGUEdTR3M4bUQwM2t2M0dickFqb0IyZTZjaHBjMWoxakpXazQyeUp0?oc=5\" target=\"_blank\">The University of Pittsburgh announced the naming of the Carol Z. McGrevin School of Education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of Pittsburgh</font>"
-    },
-    {
-      "title": "Hayes tapped for House Education and Workforce gavel - Roll Call",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFlBeUZIQkdpTWxxYzh4aThRNGJhT3ZyUl9Da3J6a0lkYzFRM0V6VFd2Y0tDVmwwX3ZCekdiblc2MHBwa01VZWI4R2MzZlZkZnJmRXgyYXFfbUNadEttbWc2SXF3UWFDeFRUcHoxeWJaSF93TE9xWlBEUnN2d2ZKRzdHeTY5Z0hkZTdBNw?oc=5",
-      "source": "Roll Call",
-      "published": "Thu, 10 Dec 2026 00:35:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFlBeUZIQkdpTWxxYzh4aThRNGJhT3ZyUl9Da3J6a0lkYzFRM0V6VFd2Y0tDVmwwX3ZCekdiblc2MHBwa01VZWI4R2MzZlZkZnJmRXgyYXFfbUNadEttbWc2SXF3UWFDeFRUcHoxeWJaSF93TE9xWlBEUnN2d2ZKRzdHeTY5Z0hkZTdBNw?oc=5\" target=\"_blank\">Hayes tapped for House Education and Workforce gavel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roll Call</font>"
-    },
-    {
-      "title": "UPDATE: California ranks below national average in education funding effort, study says - EdSource",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDk3alI3U2taYWZVTmlUaXJuSmstNHFVWFp2M1pHeFJNQm5WR1E4WVJkVnNSckxOV0NvNU5EMFdKOXROMXdDb2dXVkxUTlJ4a3VQdDRqTlc4ZEo5M0xHNTM5WFN6TWhuWEVCNUlSdDNGRjE4NU1DZUZyQS1NRmxFRTQxdmxRX2NBLWxUN1NUbHIzRkJxSHdtcERmNFV4cVNkMlptbWVFNFlFMzQ?oc=5",
-      "source": "EdSource",
-      "published": "Thu, 10 Dec 2026 00:34:05 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDk3alI3U2taYWZVTmlUaXJuSmstNHFVWFp2M1pHeFJNQm5WR1E4WVJkVnNSckxOV0NvNU5EMFdKOXROMXdDb2dXVkxUTlJ4a3VQdDRqTlc4ZEo5M0xHNTM5WFN6TWhuWEVCNUlSdDNGRjE4NU1DZUZyQS1NRmxFRTQxdmxRX2NBLWxUN1NUbHIzRkJxSHdtcERmNFV4cVNkMlptbWVFNFlFMzQ?oc=5\" target=\"_blank\">UPDATE: California ranks below national average in education funding effort, study says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EdSource</font>"
-    },
-    {
-      "title": "Texas’ next governor vowed to fire him. The state education chief is still making the case for his policies. - Chalkbeat",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOG00M0FHeTdhRV9XczMtQUhuYWZiQzdRd3AxZVQ5SXA5eGo4cGVGbklfbWx2d01SUERDOFlfSTIxMEtoTlZET052eTlzbWRDMDhaNmoydTNaRzVCdDNWVVFIa2tfX3NManEzUUFEOUFmbVRmX3VSdXdSbkZQZWV4eDgxOUpwRWROUjlZY2o3dTJoTWoxaktpWA?oc=5",
-      "source": "Chalkbeat",
-      "published": "Thu, 10 Dec 2026 12:58:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPOG00M0FHeTdhRV9XczMtQUhuYWZiQzdRd3AxZVQ5SXA5eGo4cGVGbklfbWx2d01SUERDOFlfSTIxMEtoTlZET052eTlzbWRDMDhaNmoydTNaRzVCdDNWVVFIa2tfX3NManEzUUFEOUFmbVRmX3VSdXdSbkZQZWV4eDgxOUpwRWROUjlZY2o3dTJoTWoxaktpWA?oc=5\" target=\"_blank\">Texas’ next governor vowed to fire him. The state education chief is still making the case for his policies.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chalkbeat</font>"
-    },
-    {
-      "title": "Stuck Scores, Grade Inflation, and AI: 12 Charts that Defined Education in 2026 - The 74 Million",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUWhidWdwdjh0NldTaFdOZVB4ejMyX3h1ZUtnMU92ZVRmLVZZQlo5ZVRGbUF5OUQ1Sng4RkhraFlPQ05XX0V6ZU9qbUxqZHZzb1NBN2ZMR0VYTXFYNXRZT2t3U1h2aGdOZHIwYVl4YUplM3ZIWmVZTTUtdDdrbW9ZcEIwSjFLRUNKM3MzamxIdS04ZGJWTTRNeWgzQVV6V2xkb3NaN2tXTGd1M1ZsMUExMFdQRmF6dU1fRXZLbVNZUDJTRjBiN1Zj?oc=5",
-      "source": "The 74 Million",
-      "published": "Thu, 10 Dec 2026 11:30:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOUWhidWdwdjh0NldTaFdOZVB4ejMyX3h1ZUtnMU92ZVRmLVZZQlo5ZVRGbUF5OUQ1Sng4RkhraFlPQ05XX0V6ZU9qbUxqZHZzb1NBN2ZMR0VYTXFYNXRZT2t3U1h2aGdOZHIwYVl4YUplM3ZIWmVZTTUtdDdrbW9ZcEIwSjFLRUNKM3MzamxIdS04ZGJWTTRNeWgzQVV6V2xkb3NaN2tXTGd1M1ZsMUExMFdQRmF6dU1fRXZLbVNZUDJTRjBiN1Zj?oc=5\" target=\"_blank\">Stuck Scores, Grade Inflation, and AI: 12 Charts that Defined Education in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The 74 Million</font>"
-    },
-    {
-      "title": "Connecticut Supreme Court hears million-dollar dispute over special education funding - NBC Connecticut",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa0ZRZm90Q1RWUURHUmhRV0tOb2VQcUFadm1Ta0lFeDN6SVgxYW5kLU82dWZCaWdMemNWdUlXQzlDUWptT05BaVlSOHNpT0tZZ09acTRySVB6LXZSakpYMlEyUkhBOVhaeDBhS3c4aU9pbjcwVGdYY2ZZUlI4RnVzbTB2eUlYa0dJcE1Mek0zLTRGNUtONFF1YWNfNXNuQm5JNmY4WG94ZE9tWDRiUEFEd3V3dnZNX0tTLTFhb0hOa0VKdlZOT1M5U2VFSmVPMXB3clHSAdoBQVVfeXFMT3Vya0M1OVJfcUVTTk82ZjI4by1wLTJzTk1ReFR4M25fWkJhMUhjZVl6cklEOFZ4TVZHOVRyYUQ4dmpmOUdxUHF4SDBZd09SRkdkOG05YnIzMzkxempBNndjMUo5Q3dWcHhsa3FWbWU4TEpkd1JuMmd4LWpKRUZlRG43V0RETWlCOEx2V1lWYWRvZjJNQzJfYWYzV0hWR25uNUdlYWVaMUFzS0kyd2dzeTFnRU5yN0RXeGpDeWpUeVBTY2VFTVp6c0wtSVh0cnFFZ0RrdDVxUi1ZY1E?oc=5",
-      "source": "NBC Connecticut",
-      "published": "Thu, 10 Dec 2026 22:50:54 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa0ZRZm90Q1RWUURHUmhRV0tOb2VQcUFadm1Ta0lFeDN6SVgxYW5kLU82dWZCaWdMemNWdUlXQzlDUWptT05BaVlSOHNpT0tZZ09acTRySVB6LXZSakpYMlEyUkhBOVhaeDBhS3c4aU9pbjcwVGdYY2ZZUlI4RnVzbTB2eUlYa0dJcE1Mek0zLTRGNUtONFF1YWNfNXNuQm5JNmY4WG94ZE9tWDRiUEFEd3V3dnZNX0tTLTFhb0hOa0VKdlZOT1M5U2VFSmVPMXB3clHSAdoBQVVfeXFMT3Vya0M1OVJfcUVTTk82ZjI4by1wLTJzTk1ReFR4M25fWkJhMUhjZVl6cklEOFZ4TVZHOVRyYUQ4dmpmOUdxUHF4SDBZd09SRkdkOG05YnIzMzkxempBNndjMUo5Q3dWcHhsa3FWbWU4TEpkd1JuMmd4LWpKRUZlRG43V0RETWlCOEx2V1lWYWRvZjJNQzJfYWYzV0hWR25uNUdlYWVaMUFzS0kyd2dzeTFnRU5yN0RXeGpDeWpUeVBTY2VFTVp6c0wtSVh0cnFFZ0RrdDVxUi1ZY1E?oc=5\" target=\"_blank\">Connecticut Supreme Court hears million-dollar dispute over special education funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Connecticut</font>"
-    },
-    {
-      "title": "Education Department revokes federal recognition of ABA’s accreditation arm - Higher Ed Dive",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDNKU2hJWHlrVmpIY0NrdnNLd0ZfRnVEWHdtSzhkWUpmWWtKWWhEYmRZOUlOdFV6Q25neHp1c3hORjlyZFljRXhoZEZvU1JUVHdIcFk0MUFjNVJfR0xDS3lWa0lQS21DMzBsUzlYdUdHa3NEMEUwMmo4dUhSdlpDc0RMb0tKaFczZ041MnBYdE43RUFlajRMVW9kQk1CUUxzS0xsQlhYclpwNHFpRVBCb0J6OVdmdEk?oc=5",
-      "source": "Higher Ed Dive",
-      "published": "Thu, 10 Dec 2026 23:34:07 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDNKU2hJWHlrVmpIY0NrdnNLd0ZfRnVEWHdtSzhkWUpmWWtKWWhEYmRZOUlOdFV6Q25neHp1c3hORjlyZFljRXhoZEZvU1JUVHdIcFk0MUFjNVJfR0xDS3lWa0lQS21DMzBsUzlYdUdHa3NEMEUwMmo4dUhSdlpDc0RMb0tKaFczZ041MnBYdE43RUFlajRMVW9kQk1CUUxzS0xsQlhYclpwNHFpRVBCb0J6OVdmdEk?oc=5\" target=\"_blank\">Education Department revokes federal recognition of ABA’s accreditation arm</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Higher Ed Dive</font>"
-    },
-    {
-      "title": "Education Dept. targets American Bar Association’s ability to accredit law schools - NPR",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2lteWF6VmhqeDU5VU9PTl9zZEtVWS1XNVlQNFJxWWxGNmt1SVdFNXNmbk1OajR4TXhWTDRiN0ZzVnhYU05NVHJtS3hqSlB0QzJucDFtY2VEd3Z5RlZpOTRDS3FrM05lU3FCOFNJcUVYSExEZko1MHcxWmtxeGc4MnFPQlh1RTJlZDRLaDlfQkFlTXhjT0ZmYkNfNDhFZDNvQ2tva2dMR0FZemgtX1F0YTdWSXA0cnFiRy14bDl1QUh5MDA?oc=5",
+      "title": "Trump administration turns to AI to screen civil rights complaints - NPR",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5",
       "source": "NPR",
-      "published": "Thu, 10 Dec 2026 22:41:11 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2lteWF6VmhqeDU5VU9PTl9zZEtVWS1XNVlQNFJxWWxGNmt1SVdFNXNmbk1OajR4TXhWTDRiN0ZzVnhYU05NVHJtS3hqSlB0QzJucDFtY2VEd3Z5RlZpOTRDS3FrM05lU3FCOFNJcUVYSExEZko1MHcxWmtxeGc4MnFPQlh1RTJlZDRLaDlfQkFlTXhjT0ZmYkNfNDhFZDNvQ2tva2dMR0FZemgtX1F0YTdWSXA0cnFiRy14bDl1QUh5MDA?oc=5\" target=\"_blank\">Education Dept. targets American Bar Association’s ability to accredit law schools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>"
+      "published": "Fri, 11 Dec 2026 10:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5\" target=\"_blank\">Trump administration turns to AI to screen civil rights complaints</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>"
     },
     {
-      "title": "Education board releases two eastern Arkansas school districts from state control - Arkansas Advocate",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWWxpZXE1VDNMUWgxMVJ3cGd0cVVrLXlNeXlGaTg4RmFXY3dlVWtDT1pPNzBRbk5HZmVLOHdzZDc2Skw5X0lXem05eHpNeFJUOGVrX1J6WE4wZ2lNMzVkVmNpd2V2Q2NhazRyNnJCdzFnSG9VUXNYd2VYVDB6X3Vha3Q1bExOZm1QaUpoNXlxbHlkdmN6dlN1SWhwUU1NQU9VWk5qcjRvRnNyUjUtcjRiYy1KUjU0aVJRRHR6dGcyMA?oc=5",
-      "source": "Arkansas Advocate",
-      "published": "Thu, 10 Dec 2026 22:24:36 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPWWxpZXE1VDNMUWgxMVJ3cGd0cVVrLXlNeXlGaTg4RmFXY3dlVWtDT1pPNzBRbk5HZmVLOHdzZDc2Skw5X0lXem05eHpNeFJUOGVrX1J6WE4wZ2lNMzVkVmNpd2V2Q2NhazRyNnJCdzFnSG9VUXNYd2VYVDB6X3Vha3Q1bExOZm1QaUpoNXlxbHlkdmN6dlN1SWhwUU1NQU9VWk5qcjRvRnNyUjUtcjRiYy1KUjU0aVJRRHR6dGcyMA?oc=5\" target=\"_blank\">Education board releases two eastern Arkansas school districts from state control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arkansas Advocate</font>"
+      "title": "Illinois and higher education institutions sued again for in-state tuition residency requirements - Chicago Tribune",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTFBMF8tNWFtVFV2UVN1UTV5b1JVVGMzc3F5eDh3aWpXMWRfMVlGM1lianl1UjE5aDM3SmxMcTVtaWp6UmJoaThWZ21ERWlOcGJBSVVrZkhzRWlVUTFnU0NaQlhudkl5SGZ2emZWUU9IMS1uekx2aVVNUEhkZ3hzV0tSUW43TG5TMElMMDl6Vm5Pc1h4cldYeTkzTDZwUlZqRkNtbVBR?oc=5",
+      "source": "Chicago Tribune",
+      "published": "Fri, 11 Dec 2026 11:00:32 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTFBMF8tNWFtVFV2UVN1UTV5b1JVVGMzc3F5eDh3aWpXMWRfMVlGM1lianl1UjE5aDM3SmxMcTVtaWp6UmJoaThWZ21ERWlOcGJBSVVrZkhzRWlVUTFnU0NaQlhudkl5SGZ2emZWUU9IMS1uekx2aVVNUEhkZ3hzV0tSUW43TG5TMElMMDl6Vm5Pc1h4cldYeTkzTDZwUlZqRkNtbVBR?oc=5\" target=\"_blank\">Illinois and higher education institutions sued again for in-state tuition residency requirements</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chicago Tribune</font>"
     },
     {
-      "title": "Fermilab to expand quantum education program for students across Illinois - Fermilab (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalI4bHM5U2FBY2ZYRmZYdmV0ZDM0RjZFVzBUbUVjakhxb3laTEk4TnZQUmc4U1BEbUNuSm9fTEs0ZURONWdzeWsyTlBsTkZaNVhsdy1hOEFHbmd2QlF1UURDLWhzcDg1c0IwcGpmdUUzNWdDaU5RODhzNTNjSnVjVDVTc1lPRm93d2RZMTBvZURSM0pkYTB0OUxZNHFkZEdyZHdLQ2NwUQ?oc=5",
-      "source": "Fermilab (.gov)",
-      "published": "Thu, 10 Dec 2026 16:46:38 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNalI4bHM5U2FBY2ZYRmZYdmV0ZDM0RjZFVzBUbUVjakhxb3laTEk4TnZQUmc4U1BEbUNuSm9fTEs0ZURONWdzeWsyTlBsTkZaNVhsdy1hOEFHbmd2QlF1UURDLWhzcDg1c0IwcGpmdUUzNWdDaU5RODhzNTNjSnVjVDVTc1lPRm93d2RZMTBvZURSM0pkYTB0OUxZNHFkZEdyZHdLQ2NwUQ?oc=5\" target=\"_blank\">Fermilab to expand quantum education program for students across Illinois</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fermilab (.gov)</font>"
+      "title": "Sterling Institute to build on college’s educational legacy - VTDigger",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGQyLThKX2hqcXNSdi1mRFZBbjJDSFptX0oyMUp2aXV4S0ZsbFFQWGIxdEcwNldfZ0VqcTMwWklVaFFpUTc0dmVnVmpWbTN4VkhzblBLRjZzV2VoY2lsVi05SmcyMWl0TC01U0owajNoVEtyWjhWMFVabHh1OUlxV0h3cVdyMUh1TWd3QUU3TklJbzRTSnc?oc=5",
+      "source": "VTDigger",
+      "published": "Thu, 10 Dec 2026 20:08:46 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGQyLThKX2hqcXNSdi1mRFZBbjJDSFptX0oyMUp2aXV4S0ZsbFFQWGIxdEcwNldfZ0VqcTMwWklVaFFpUTc0dmVnVmpWbTN4VkhzblBLRjZzV2VoY2lsVi05SmcyMWl0TC01U0owajNoVEtyWjhWMFVabHh1OUlxV0h3cVdyMUh1TWd3QUU3TklJbzRTSnc?oc=5\" target=\"_blank\">Sterling Institute to build on college’s educational legacy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VTDigger</font>"
     },
     {
-      "title": "CSUMB joins $29.9 million effort to transform education in South County - California State University Monterey Bay",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVVsWHV5cXFKZkdpZWhpRmRBUnFrQ2VmVmJqSm1JdFNMMl8yaTg1TEp5YVg3Tkg1YkFsRjd1QWVWcThTU0REeDZWdGMzNFduN3JDSHRiM1M0ZzF2OFdYTUxWbjkxcHBaTkZ0NzNXN0k0OGtVYWtQSDB5SXFBcTg0cmJDbDRqUUZmWEp3TW5lVWZ0YTVOdU9FbmZpQ1ViVDNZU1FYT3VadzBldGhLeUJuUVpvNFQ?oc=5",
-      "source": "California State University Monterey Bay",
-      "published": "Fri, 11 Dec 2026 00:24:49 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVVsWHV5cXFKZkdpZWhpRmRBUnFrQ2VmVmJqSm1JdFNMMl8yaTg1TEp5YVg3Tkg1YkFsRjd1QWVWcThTU0REeDZWdGMzNFduN3JDSHRiM1M0ZzF2OFdYTUxWbjkxcHBaTkZ0NzNXN0k0OGtVYWtQSDB5SXFBcTg0cmJDbDRqUUZmWEp3TW5lVWZ0YTVOdU9FbmZpQ1ViVDNZU1FYT3VadzBldGhLeUJuUVpvNFQ?oc=5\" target=\"_blank\">CSUMB joins $29.9 million effort to transform education in South County</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">California State University Monterey Bay</font>"
+      "title": "Missouri higher education board approves plan to shift state aid among public colleges - Missouri Independent",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWdpMGZpNmtsVlpSaXRkNlh5TlZmMFpjb0lXak9yWWlvZnBiRlpRb2I3VGs4Z3hCMm1Rb2VKZmJYN0VSdTRPX2xNdE1xd09Ta0QzV2FjMGx2Y0R5RUFrTzAweGVCdl9MelFLZmVoZG50T2tleHlTMnh0WGhWU25nZG9DMVhJemdJRHZjck85Z1l5LTh0QVUtT3F3M1kydlJpY3RzeV9ULS01RHlEOVdQLWVVdnNnZEhTT2lmWkFyTW93ckdlRkROcmR3?oc=5",
+      "source": "Missouri Independent",
+      "published": "Thu, 10 Dec 2026 11:59:37 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWdpMGZpNmtsVlpSaXRkNlh5TlZmMFpjb0lXak9yWWlvZnBiRlpRb2I3VGs4Z3hCMm1Rb2VKZmJYN0VSdTRPX2xNdE1xd09Ta0QzV2FjMGx2Y0R5RUFrTzAweGVCdl9MelFLZmVoZG50T2tleHlTMnh0WGhWU25nZG9DMVhJemdJRHZjck85Z1l5LTh0QVUtT3F3M1kydlJpY3RzeV9ULS01RHlEOVdQLWVVdnNnZEhTT2lmWkFyTW93ckdlRkROcmR3?oc=5\" target=\"_blank\">Missouri higher education board approves plan to shift state aid among public colleges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Missouri Independent</font>"
+    },
+    {
+      "title": "How Trump’s Move Against Bar Association Accreditation Could Affect Law Education - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTVGWHA5LTFfRGVaSzl0ZE1SR1V6bGlJbUhrN3ZZcUhNNnlDSDRSdHBrTWdHd1JNSnBWX2NSeng5LTVoZ0UxZ0djUi1QUkZyMUl1REJRNkZRbW04U055cDdWWExfWkREWHhkR0dfTndzZ3k1aGJyT0o0bkFZcENBYXNRaHQ5Vi1DSUE0SnZpeUhSRllLRXROSERQbUQzaW8yOHh2Rw?oc=5",
+      "source": "The New York Times",
+      "published": "Fri, 11 Dec 2026 17:18:24 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTVGWHA5LTFfRGVaSzl0ZE1SR1V6bGlJbUhrN3ZZcUhNNnlDSDRSdHBrTWdHd1JNSnBWX2NSeng5LTVoZ0UxZ0djUi1QUkZyMUl1REJRNkZRbW04U055cDdWWExfWkREWHhkR0dfTndzZ3k1aGJyT0o0bkFZcENBYXNRaHQ5Vi1DSUE0SnZpeUhSRllLRXROSERQbUQzaW8yOHh2Rw?oc=5\" target=\"_blank\">How Trump’s Move Against Bar Association Accreditation Could Affect Law Education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>"
+    },
+    {
+      "title": "Trump administration strips ABA's authority to accredit law schools - NPR",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFpjSjlzaWVQQmRueEpXSlhfZUV2MlRGNWJuaktiN0RvemlSVEFUbThlNnJ6Qm1TVkxGbFBlZkVIZTRicS0xU29WR0Y5YVVYLVdRU25HQWtQMThNMkZPUnhhYmV5cktSOVN1SlRZNWZYSmtVWHZlUXJ3Q1hMa3lVZFpUTGVBNldlT1Q4dTJJR20xU2xIRHZvWUpOa05RenRYazhTYkVvekRyaWk0ZjBkZA?oc=5",
+      "source": "NPR",
+      "published": "Thu, 10 Dec 2026 16:24:06 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFpjSjlzaWVQQmRueEpXSlhfZUV2MlRGNWJuaktiN0RvemlSVEFUbThlNnJ6Qm1TVkxGbFBlZkVIZTRicS0xU29WR0Y5YVVYLVdRU25HQWtQMThNMkZPUnhhYmV5cktSOVN1SlRZNWZYSmtVWHZlUXJ3Q1hMa3lVZFpUTGVBNldlT1Q4dTJJR20xU2xIRHZvWUpOa05RenRYazhTYkVvekRyaWk0ZjBkZA?oc=5\" target=\"_blank\">Trump administration strips ABA's authority to accredit law schools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>"
     },
     {
       "title": "Ohio Supreme Court Responds to Department of Education Action Regarding ABA Council - Court News Ohio (.gov)",
@@ -695,18 +618,95 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE82b2ZqUVU3VnBBLUxqWFVKeEZ4NVpKN1hqUC1OenpmeF9VcDBmaUF1SVZJV2FZRFhCS0RaYmRnVjJfMDZtTm4xV2pCdDZkUGRRQURmTWhVZHVzMTktaEVxcUFYenJMTHN0SXZOUjNEcDFfUy1o?oc=5\" target=\"_blank\">Ohio Supreme Court Responds to Department of Education Action Regarding ABA Council</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Court News Ohio (.gov)</font>"
     },
     {
-      "title": "Nine higher education institutions partner to discuss the impact of generative AI - Illinois State University News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa3pnQkJuVnpsOGVjMDVfMEItREdwQjhzQ2dPbl9wS19nVVlWb1BZdHFwMG93NnMtQzF4Sm43NEh2NGd4MmpySy1ET0VMdVBrU3E2Z1ROeDZaaVhxb2JpLVRDSExrSUlTbHl6eVNtTmRTMXpCdzRjYW42MmtmaGhUQ2p5cmhncm0zdmpEMWVIR3kxbDJaamF1NFMtaVYzcFhUTWowZWUwN196dWtqN1FWNXZvejRQM1B5QU9ndkx3?oc=5",
-      "source": "Illinois State University News",
-      "published": "Thu, 10 Dec 2026 21:54:56 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOa3pnQkJuVnpsOGVjMDVfMEItREdwQjhzQ2dPbl9wS19nVVlWb1BZdHFwMG93NnMtQzF4Sm43NEh2NGd4MmpySy1ET0VMdVBrU3E2Z1ROeDZaaVhxb2JpLVRDSExrSUlTbHl6eVNtTmRTMXpCdzRjYW42MmtmaGhUQ2p5cmhncm0zdmpEMWVIR3kxbDJaamF1NFMtaVYzcFhUTWowZWUwN196dWtqN1FWNXZvejRQM1B5QU9ndkx3?oc=5\" target=\"_blank\">Nine higher education institutions partner to discuss the impact of generative AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Illinois State University News</font>"
+      "title": "Pentagon weighs cuts to tuition program used by 300,000 troops - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNrNFdxcGttT2pBbnFPeVluQmc0MnFZNHNvYXNSLWdzclYxRzcxczE3QVowWFJsZkZwYTVxemdCVk0xS1RlSFg1NTAtdjZRZm5JZG5xOEFhaTREUEtMMUMyZE1sRjlnWFRpLUs5YklSRkdOSTBZQW9xeGs1V0FlNUFhenRfUjJQYTU5Xy1qeHViel8yZFpGRkxORUs4MlHSAaQBQVVfeXFMTnBGX2UxM0pLN21fTkpOUFdIVWNXeU51Nk1YSTZqdU5ZZVQzdWdVeUVZeG1rZXNRZm1zdXk2QmttaE90eEVwak0wMkVzZ0NjdUpaaTRIUXpHTV9kNkNRQlhGeW1oNDFqVFgyQmpxV3E1cVY2MDJORTRKQjhNbVNBYmhoNVZlcnpvYXFpNDhKWjNCMWtIQ3V2ekFya2k0Z1NLVE44dVQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Thu, 10 Dec 2026 21:42:35 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNrNFdxcGttT2pBbnFPeVluQmc0MnFZNHNvYXNSLWdzclYxRzcxczE3QVowWFJsZkZwYTVxemdCVk0xS1RlSFg1NTAtdjZRZm5JZG5xOEFhaTREUEtMMUMyZE1sRjlnWFRpLUs5YklSRkdOSTBZQW9xeGs1V0FlNUFhenRfUjJQYTU5Xy1qeHViel8yZFpGRkxORUs4MlHSAaQBQVVfeXFMTnBGX2UxM0pLN21fTkpOUFdIVWNXeU51Nk1YSTZqdU5ZZVQzdWdVeUVZeG1rZXNRZm1zdXk2QmttaE90eEVwak0wMkVzZ0NjdUpaaTRIUXpHTV9kNkNRQlhGeW1oNDFqVFgyQmpxV3E1cVY2MDJORTRKQjhNbVNBYmhoNVZlcnpvYXFpNDhKWjNCMWtIQ3V2ekFya2k0Z1NLVE44dVQ?oc=5\" target=\"_blank\">Pentagon weighs cuts to tuition program used by 300,000 troops</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>"
     },
     {
-      "title": "Dozens of education groups have told Google: Please knock it off - Chalkbeat",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOanNIbUxuY0lWZmxkcFZYczhWdUU2UDBwOUIwWG9YcHI4NmFZUC00em1pUHFQbFFVaUw3aTNjSFh6dEJJYXhQN0lyME0tX0VOTmg4SFNrZTd5YS15ZTRZT2w4d0QtdzNudE10TlhTZ2h5anVSTGhhOXBCRmxCM3FTUVhoeFB6X0I5TTlUYmotUDRTbGFDZkJEWFZ0ZENPZUFkVV9N?oc=5",
-      "source": "Chalkbeat",
-      "published": "Thu, 10 Dec 2026 19:37:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOanNIbUxuY0lWZmxkcFZYczhWdUU2UDBwOUIwWG9YcHI4NmFZUC00em1pUHFQbFFVaUw3aTNjSFh6dEJJYXhQN0lyME0tX0VOTmg4SFNrZTd5YS15ZTRZT2w4d0QtdzNudE10TlhTZ2h5anVSTGhhOXBCRmxCM3FTUVhoeFB6X0I5TTlUYmotUDRTbGFDZkJEWFZ0ZENPZUFkVV9N?oc=5\" target=\"_blank\">Dozens of education groups have told Google: Please knock it off</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chalkbeat</font>"
+      "title": "Jahana Hayes wins race to lead House education, labor committee - CT Mirror",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVE5KZXdUandla09VYXdMM0tOd2Q0LVNCVTBVVFZpU0o0QjZhZ3hIR1NwN0UwOUkzeDFHb2JhWkpYYk1Bc3Y3NUJ2azMyQjdHb3pPR1N0el9aTW41OUZjMHE4YXAwcHNIZGZnRVh2QlVWTmRJZW51bnBTYWZoeG12dlJRWDhxZEdSa1VB?oc=5",
+      "source": "CT Mirror",
+      "published": "Thu, 10 Dec 2026 16:26:25 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVE5KZXdUandla09VYXdMM0tOd2Q0LVNCVTBVVFZpU0o0QjZhZ3hIR1NwN0UwOUkzeDFHb2JhWkpYYk1Bc3Y3NUJ2azMyQjdHb3pPR1N0el9aTW41OUZjMHE4YXAwcHNIZGZnRVh2QlVWTmRJZW51bnBTYWZoeG12dlJRWDhxZEdSa1VB?oc=5\" target=\"_blank\">Jahana Hayes wins race to lead House education, labor committee</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CT Mirror</font>"
+    },
+    {
+      "title": "Hayes wins fight to lead House education committee - Politico",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDJlVkkwWkxMbVNrSm9HNE1PM29nR0RLS0lZRTNtc25UWUp3eHN1YThLMXduVmVLdVpHcUVIWDBrM0hBMjllWENOTUVQc1JHaHJTY3IzZWhWVU1GMXV1blNEZUtCVkhPcmR6bkdQVThNT2dla3FCNHlfczU1Q2ZZVGhtM3NrSHlSZDNaQWdPbC05ZjFhV0VQck1SNjdJT2lTR3Uw?oc=5",
+      "source": "Politico",
+      "published": "Thu, 10 Dec 2026 16:22:17 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDJlVkkwWkxMbVNrSm9HNE1PM29nR0RLS0lZRTNtc25UWUp3eHN1YThLMXduVmVLdVpHcUVIWDBrM0hBMjllWENOTUVQc1JHaHJTY3IzZWhWVU1GMXV1blNEZUtCVkhPcmR6bkdQVThNT2dla3FCNHlfczU1Q2ZZVGhtM3NrSHlSZDNaQWdPbC05ZjFhV0VQck1SNjdJT2lTR3Uw?oc=5\" target=\"_blank\">Hayes wins fight to lead House education committee</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>"
+    },
+    {
+      "title": "Dems' fight to save the Education Dept. from Trump has a new leader - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdEx0bjh1YmdLdGhkX0JKMzZqcGNxVnBuYmt5ZVlOb19UaDdaTE1ta05HUkE3YVlWb0h2RDBpcWFHZUU1VDVvaDBCVmpqQTh4ODdrMHc4OWlKTHhJNDNLY3FIak1Nb2pDNWF4VmpmbjRYNzgzdGdXTmt5QzZOTXphcWgtUXRKaHRvT3VpR0RuSjNxMUFuSklHTUNlb2t5NUdGMkhLN1NYLTY2bDY4RkFJZm93?oc=5",
+      "source": "USA Today",
+      "published": "Thu, 10 Dec 2026 23:28:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPdEx0bjh1YmdLdGhkX0JKMzZqcGNxVnBuYmt5ZVlOb19UaDdaTE1ta05HUkE3YVlWb0h2RDBpcWFHZUU1VDVvaDBCVmpqQTh4ODdrMHc4OWlKTHhJNDNLY3FIak1Nb2pDNWF4VmpmbjRYNzgzdGdXTmt5QzZOTXphcWgtUXRKaHRvT3VpR0RuSjNxMUFuSklHTUNlb2t5NUdGMkhLN1NYLTY2bDY4RkFJZm93?oc=5\" target=\"_blank\">Dems' fight to save the Education Dept. from Trump has a new leader</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>"
+    },
+    {
+      "title": "EXCLUSIVE: Cape Henlopen School District faces federal lawsuit over special education services - WBOC TV",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdENmMEpxZG9vNzJBVERlUXhnbGtzOTRka3VuTlcxeHA5VkpwVUlUMXpjejk5Z01aY0pSb1VEb3VEY0JrVi0xSm1UcV9Bd1IyUDAtcnZfaFRGa0xvamprYzVWN2lkTW9KSkhCSjJvcHBud040NVVobE5rbDZrRnNKOU01Vy1JZFJEeFNYOTlNY1NXTno2ZUdaeUtsZzZTbkRBaVh3MkZaamFjaHB4VGNObnVaSUZCRGptdWZZXzVRcFZET2tJRnpJWFlxbXpBaU1ncElSckVTc2wzRFpvWVBmZWkxU3lvS1k2Q0NrZHkxS05rVk5oMlc3cG9VTUpqZw?oc=5",
+      "source": "WBOC TV",
+      "published": "Fri, 11 Dec 2026 17:30:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdENmMEpxZG9vNzJBVERlUXhnbGtzOTRka3VuTlcxeHA5VkpwVUlUMXpjejk5Z01aY0pSb1VEb3VEY0JrVi0xSm1UcV9Bd1IyUDAtcnZfaFRGa0xvamprYzVWN2lkTW9KSkhCSjJvcHBud040NVVobE5rbDZrRnNKOU01Vy1JZFJEeFNYOTlNY1NXTno2ZUdaeUtsZzZTbkRBaVh3MkZaamFjaHB4VGNObnVaSUZCRGptdWZZXzVRcFZET2tJRnpJWFlxbXpBaU1ncElSckVTc2wzRFpvWVBmZWkxU3lvS1k2Q0NrZHkxS05rVk5oMlc3cG9VTUpqZw?oc=5\" target=\"_blank\">EXCLUSIVE: Cape Henlopen School District faces federal lawsuit over special education services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBOC TV</font>"
+    },
+    {
+      "title": "Education Department Resumes Student Loan Forgiveness Processing, But PSLF Credit Disappears - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWGdqUTBWaXlwR2pEM0NpdExZVnJCNFFfbmVIb2dnTktHNVZDMng2enpkV1F0QjFOT3pCUGp1Q25ZOTNmUkFleXdac1JwcHhxbjIyUmhqOXIxb2d4US1nZW1BMnpmTk9mT0prZVlxMjYzTS1TY2tISVJuZ2cyeWd2M2JSLVFKWTZZRXN5aFhWR285VlpaMjJnckFqMDBuOW5VVk0zOThoZFQ2Mm1WdXZNMGVEY2g5dGhjX2FXSzhTVDZfNnIxdjBwNl9KZmxoX0JfeFJoY0NhSjY3Zw?oc=5",
+      "source": "Forbes",
+      "published": "Thu, 10 Dec 2026 23:06:33 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWGdqUTBWaXlwR2pEM0NpdExZVnJCNFFfbmVIb2dnTktHNVZDMng2enpkV1F0QjFOT3pCUGp1Q25ZOTNmUkFleXdac1JwcHhxbjIyUmhqOXIxb2d4US1nZW1BMnpmTk9mT0prZVlxMjYzTS1TY2tISVJuZ2cyeWd2M2JSLVFKWTZZRXN5aFhWR285VlpaMjJnckFqMDBuOW5VVk0zOThoZFQ2Mm1WdXZNMGVEY2g5dGhjX2FXSzhTVDZfNnIxdjBwNl9KZmxoX0JfeFJoY0NhSjY3Zw?oc=5\" target=\"_blank\">Education Department Resumes Student Loan Forgiveness Processing, But PSLF Credit Disappears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>"
+    },
+    {
+      "title": "My School District Can’t Meet My Child’s Special Education Needs. Now What? - New York Focus",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOazdzY01tMWVrWGZ3WTdEbXpJNjJLdFg2azBnWC1DdWIySWZUUFRyM2RILUladGl0TnpCYkd5ZTFIMjdyRGczNUNOdlRteWZhUzFDbjdsckF0YlV5VDR1akwxdV9LVXVQSXlGM3FONjJlYURaMEtrZVZCNjRlOVg2Z3pkUEpGQ21aNkE?oc=5",
+      "source": "New York Focus",
+      "published": "Fri, 11 Dec 2026 10:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOazdzY01tMWVrWGZ3WTdEbXpJNjJLdFg2azBnWC1DdWIySWZUUFRyM2RILUladGl0TnpCYkd5ZTFIMjdyRGczNUNOdlRteWZhUzFDbjdsckF0YlV5VDR1akwxdV9LVXVQSXlGM3FONjJlYURaMEtrZVZCNjRlOVg2Z3pkUEpGQ21aNkE?oc=5\" target=\"_blank\">My School District Can’t Meet My Child’s Special Education Needs. Now What?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Focus</font>"
+    },
+    {
+      "title": "Data error shakes school districts’ confidence in Agency of Education - Vermont Public",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3VHSHdUcF9lTlE1V2hOVDdDNlJ1Ui1SWVlHUTlzSmNjT2NjbEh0TVpyUW52ckxLaDg2QmthM2ZrRFFtOGdNSmRmd3FzRWpIbk1hY1dTRkptQmtwX3hBVFJYb0pLSlNpdnl6cnZtUWgzVnppQ0pUT2F1RC1vblZFV1FYRHQ4emZBYUppMW51SGtqQWpycmtXUU1KdlBvelVHc01EOGNMdnRVMEU4cERoY2VkVXI?oc=5",
+      "source": "Vermont Public",
+      "published": "Thu, 10 Dec 2026 18:55:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3VHSHdUcF9lTlE1V2hOVDdDNlJ1Ui1SWVlHUTlzSmNjT2NjbEh0TVpyUW52ckxLaDg2QmthM2ZrRFFtOGdNSmRmd3FzRWpIbk1hY1dTRkptQmtwX3hBVFJYb0pLSlNpdnl6cnZtUWgzVnppQ0pUT2F1RC1vblZFV1FYRHQ4emZBYUppMW51SGtqQWpycmtXUU1KdlBvelVHc01EOGNMdnRVMEU4cERoY2VkVXI?oc=5\" target=\"_blank\">Data error shakes school districts’ confidence in Agency of Education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vermont Public</font>"
+    },
+    {
+      "title": "Pope to Christmas Concert artists: ‘Supporting education is sign of peace' - Vatican News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONjVFMDFEOFNyLVU0bzZoS0xTWTZ3eFRWeTRGSk16a0JvT1I0bjRzTDFOcEYyQm5wQ0pNRkNuT1FxSGRTY05JWUVlSlRjdE9LRldsbzAyQzJMY0x5YXM0azZLa3BrN0prVWRCdFhrTGY4b3JGZ0N4aVZMVGk4eEo1UFpJSm9XWHU5TUprUDJoay1aZC1nZEo1WGpnYk1KUVQ1YldUR3BIWkluZEo0MkZIZEo4UXdfZw?oc=5",
+      "source": "Vatican News",
+      "published": "Fri, 11 Dec 2026 20:31:56 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxONjVFMDFEOFNyLVU0bzZoS0xTWTZ3eFRWeTRGSk16a0JvT1I0bjRzTDFOcEYyQm5wQ0pNRkNuT1FxSGRTY05JWUVlSlRjdE9LRldsbzAyQzJMY0x5YXM0azZLa3BrN0prVWRCdFhrTGY4b3JGZ0N4aVZMVGk4eEo1UFpJSm9XWHU5TUprUDJoay1aZC1nZEo1WGpnYk1KUVQ1YldUR3BIWkluZEo0MkZIZEo4UXdfZw?oc=5\" target=\"_blank\">Pope to Christmas Concert artists: ‘Supporting education is sign of peace'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vatican News</font>"
+    },
+    {
+      "title": "Defining success in agricultural education - AgriLife Today",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUdnLVpmQVRRTFVXelEwSzZnSlR0Mnpwa0pMQWk0UkxjbzQ2T0RVTUNwMzgxOXFzeGtfRXloWDVocFhCWTFvcVZsY3QzTEhhWGdMQmd4cnZ1eEs1bWNSRVN6SU54QkhPUUJ2UU1nRjNhWTFOMEEtMmlvdnVIUEduTzZiX0Z1VDZCVFRyQ2tB?oc=5",
+      "source": "AgriLife Today",
+      "published": "Fri, 11 Dec 2026 15:06:45 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUdnLVpmQVRRTFVXelEwSzZnSlR0Mnpwa0pMQWk0UkxjbzQ2T0RVTUNwMzgxOXFzeGtfRXloWDVocFhCWTFvcVZsY3QzTEhhWGdMQmd4cnZ1eEs1bWNSRVN6SU54QkhPUUJ2UU1nRjNhWTFOMEEtMmlvdnVIUEduTzZiX0Z1VDZCVFRyQ2tB?oc=5\" target=\"_blank\">Defining success in agricultural education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AgriLife Today</font>"
+    },
+    {
+      "title": "West Virginia Education Spending Proposal Puts Taxpayers At Risk - Americans for Tax Reform",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkpqelN5aFFHZmhSTUd6TXF4QVg2TVRCUHFhVDNaRW5qR0xFTUY5WkxkT3ZLSnRpVjJobFFqQlBMajI1d1lvTzlWVWZqSHM5X1dnZHVzNWk5aXZEd1A5YS1CZXdYbUFBWm9raDhteTNyMUpRVHUyWEQ0RWRpWnNMeWsxa3VuQUVq?oc=5",
+      "source": "Americans for Tax Reform",
+      "published": "Fri, 11 Dec 2026 20:07:16 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkpqelN5aFFHZmhSTUd6TXF4QVg2TVRCUHFhVDNaRW5qR0xFTUY5WkxkT3ZLSnRpVjJobFFqQlBMajI1d1lvTzlWVWZqSHM5X1dnZHVzNWk5aXZEd1A5YS1CZXdYbUFBWm9raDhteTNyMUpRVHUyWEQ0RWRpWnNMeWsxa3VuQUVq?oc=5\" target=\"_blank\">West Virginia Education Spending Proposal Puts Taxpayers At Risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Americans for Tax Reform</font>"
+    },
+    {
+      "title": "2027 AIA/ACSA Topaz Medallion for Excellence in Architectural Education awarded to Dan Rockhill, Assoc. AIA - The American Institute of Architects: AIA",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmFuQjluOHNSM3NVN0lzU2xoTEZFZ1lrUU5mcGo5YXM2cUoteS1ZcUZJUllxS3kxWVBYRWxDU0NsclI0azAwSE5kbUh3Sno4YTZQdWsydlFlUFZvdnVhYnZ3Ujhjdk52S0I3ZE84S0FyYzgxalQ1UlpMc0lyMUlYVGhpVzNZWDYtRkI0elBoR2tMMmJNQnhBQnE0cXlHQVlmTWJGMlVfUHJaZ1RseGUxVA?oc=5",
+      "source": "The American Institute of Architects: AIA",
+      "published": "Fri, 11 Dec 2026 14:21:38 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmFuQjluOHNSM3NVN0lzU2xoTEZFZ1lrUU5mcGo5YXM2cUoteS1ZcUZJUllxS3kxWVBYRWxDU0NsclI0azAwSE5kbUh3Sno4YTZQdWsydlFlUFZvdnVhYnZ3Ujhjdk52S0I3ZE84S0FyYzgxalQ1UlpMc0lyMUlYVGhpVzNZWDYtRkI0elBoR2tMMmJNQnhBQnE0cXlHQVlmTWJGMlVfUHJaZ1RseGUxVA?oc=5\" target=\"_blank\">2027 AIA/ACSA Topaz Medallion for Excellence in Architectural Education awarded to Dan Rockhill, Assoc. AIA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The American Institute of Architects: AIA</font>"
+    },
+    {
+      "title": "Friday Feature: Education Defense & Innovation Network (EDIN) - Cato Institute",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYVFQNVhVa2NrYXk5REdldll1c0hGWWkzOEFHWXg0d1VTcFZPSHJUdndhcW56dmowOG9LYl83NGdYY1Axa3p3dXNlQU9IN2YzeFNhYzZYeGJ4WjE2T1JIN0JvTkVpN3JVd1BSSllnUnI2dHdvcDJHOVotWHVXOTZoWElkT01iUm1pOHc?oc=5",
+      "source": "Cato Institute",
+      "published": "Fri, 11 Dec 2026 15:27:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPYVFQNVhVa2NrYXk5REdldll1c0hGWWkzOEFHWXg0d1VTcFZPSHJUdndhcW56dmowOG9LYl83NGdYY1Axa3p3dXNlQU9IN2YzeFNhYzZYeGJ4WjE2T1JIN0JvTkVpN3JVd1BSSllnUnI2dHdvcDJHOVotWHVXOTZoWElkT01iUm1pOHc?oc=5\" target=\"_blank\">Friday Feature: Education Defense & Innovation Network (EDIN)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cato Institute</font>"
     }
   ]
 }
